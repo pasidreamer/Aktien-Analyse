@@ -1,0 +1,146 @@
+{
+ "datum": "2026-11-29",
+ "ticker": "BKNG",
+ "name": "Booking",
+ "thema": "Ampel-Check",
+ "stand": "27.11.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "BOOKING · AMPEL-CHECK",
+   "titel": "Minus 31.9 % seit dem Hoch: Was ist los bei Booking?",
+   "text": "Booking.com kennt fast jeder. Die Aktie hat seit Dezember 2025 fast ein Drittel verloren, obwohl die Firma weiter wächst. Heute ein ruhiger Blick auf das Geschäft und den Chart.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "150.39 $"
+    },
+    {
+     "label": "UNTER DEM HOCH",
+     "wert": "−31.9 %",
+     "ton": "rot"
+    },
+    {
+     "label": "QUALITÄT",
+     "wert": "89 / 100",
+     "ton": "gruen"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Provision für jede Buchung",
+   "text": "Booking betreibt Buchungsseiten für Hotels und Ferienwohnungen, dazu kommen Flüge und Mietautos. Die bekannteste Seite ist Booking.com. Eigene Hotels besitzt die Firma keine, sie verdient an jeder Buchung eine Provision.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Norwalk, USA"
+    },
+    {
+     "label": "Übernachtungen Q3",
+     "wert": "345 Mio."
+    },
+    {
+     "label": "Buchungswert Q3",
+     "wert": "54.5 Mrd. $"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Das Geschäft wächst weiter",
+   "quelle": "Quelle: Booking Holdings, 03.11.2026",
+   "zeilen": [
+    {
+     "k": "Übernachtungen",
+     "sub": "345 statt 323 Mio.",
+     "wert": "+6.7 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Buchungswert",
+     "sub": "54.5 statt 49.7 Mrd. $",
+     "wert": "+9.6 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Umsatz bereinigt",
+     "sub": "9.79 statt 9.01 Mrd. $",
+     "wert": "+8.7 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn pro Aktie",
+     "sub": "bereinigt, 4.66 $ statt 3.98 $",
+     "wert": "+17 %",
+     "ton": "gruen"
+    }
+   ],
+   "erklaerung": "Ausgewiesen sank der Umsatz um 1 %. Grund ist ein Abzug von 900 Mio. $ wegen eines Falls bei der US-Behörde FTC."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Sehr profitabel, günstig bewertet",
+   "name": "Qualität",
+   "wert": 89,
+   "punkte": [
+    "Von 100 $ bereinigtem Umsatz bleiben 47 $ Betriebsgewinn vor Abschreibungen. Das ist sehr viel.",
+    "In neun Monaten hat Booking für 9.9 Mrd. $ eigene Aktien zurückgekauft. Die Zahl der Aktien sank in einem Jahr um 7.5 %.",
+    "Die Aktie kostet rund 17 Jahresgewinne (KGV). Im Schnitt der letzten Jahre waren es rund 29."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Abwärtstrend am Range-Boden",
+   "name": "Timing",
+   "wert": 63,
+   "punkte": [
+    "Die Hochs werden tiefer, zuletzt 217.32 $ im August und 174.30 $ Anfang November.",
+    "Seit Ende August läuft eine Range zwischen 144.91 $ und 173.92 $. Am 20. November schloss die Woche unter dem Oktober-Tief von 146.28 $.",
+    "Jetzt steht der Kurs wieder bei 150.39 $. Ob das ein Fehlausbruch war, ist noch offen."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Der Wochenschluss vom 20. November",
+   "text": "Der tiefste Wochenschluss seit August 2024. Heute liegt der Kurs 3.8 % darüber.",
+   "marke_label": "WOCHENSCHLUSS 20.11.",
+   "marke": "144.91 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Schliesst eine Woche darunter, geht der Abwärtstrend weiter. Haltestellen sind die Range von Ende 2023 bei 122.97 $ bis 131.00 $, danach 109.32 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Die Range seit August bleibt intakt. Ein Wochenschluss über 173.92 $ wäre für mich ein Zeichen für eine Bodenbildung."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starke Firma, schwacher Chart",
+   "absaetze": [
+    "Booking verdient sehr gut und ist mit rund 17 Jahresgewinnen günstiger als im Schnitt. Sorgen macht mir der Ausblick: Im vierten Quartal sollen die Übernachtungen nur um 1 bis 3 % wachsen.",
+    "Im Chart läuft der Abwärtstrend noch. Erst ein Ausbruch über 173.92 $ würde das Bild für mich drehen."
+   ],
+   "frage": "Buchst du über Booking.com oder direkt beim Hotel? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Booking hat seit dem Hoch im Dezember 2025 31.9 % verloren, obwohl die Übernachtungen um 6.7 % wachsen. Der bereinigte Gewinn pro Aktie stieg im dritten Quartal um 17 %, der Ausblick für das vierte Quartal ist aber schwach. Im Chart entscheidet jetzt der Wochenschluss vom 20. November bei 144.91 $.",
+ "hashtags": [
+  "#bookingholdings",
+  "#aktien",
+  "#börse",
+  "#ampelcheck",
+  "#bkng"
+ ]
+}
