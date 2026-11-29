@@ -1,6 +1,16 @@
 {
  "karussells": [
   {
+   "datum": "2026-11-29",
+   "ticker": "BKNG",
+   "name": "Booking",
+   "thema": "Ampel-Check",
+   "titel": "Minus 31.9 % seit dem Hoch: Was ist los bei Booking?",
+   "bilder": 7,
+   "caption": "Booking hat seit dem Hoch im Dezember 2025 31.9 % verloren, obwohl die Übernachtungen um 6.7 % wachsen. Der bereinigte Gewinn pro Aktie stieg im dritten Quartal um 17 %, der Ausblick für das vierte Quartal ist aber schwach. Im Chart entscheidet jetzt der Wochenschluss vom 20. November bei 144.91 $.\n\nPersönliche Meinung, keine Anlageberatung. Mach deine eigene Recherche.\n\n#bookingholdings #aktien #börse #ampelcheck #bkng",
+   "eigene_position": false
+  },
+  {
    "datum": "2026-11-28",
    "ticker": "R3NK",
    "name": "Renk",
