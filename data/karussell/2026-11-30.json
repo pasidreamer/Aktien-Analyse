@@ -1,0 +1,92 @@
+{
+ "datum": "2026-11-30",
+ "ticker": "APP",
+ "name": "AppLovin",
+ "thema": "Kursbewegung",
+ "stand": "27.11.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "APPLOVIN · KURSBEWEGUNG",
+   "titel": "Plus 5.4 % am Freitag: Kommt AppLovin zurück?",
+   "text": "Am verkürzten Handelstag nach Thanksgiving stieg AppLovin um 5.35 %. Eine neue Meldung gab es nicht, der ganze Markt war fest. Seit dem Tag der Zahlen Anfang November liegt die Aktie 46.9 % höher.",
+   "kpis": [
+    {"label": "KURS", "wert": "399.21 $"},
+    {"label": "AM FREITAG", "wert": "+5.35 %", "ton": "gruen"},
+    {"label": "UNTER DEM HOCH", "wert": "−45.9 %", "ton": "rot"}
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Die Maschine hinter Handy-Werbung",
+   "text": "AppLovin verkauft Software, die Werbung in Handy-Apps platziert. Firmen zahlen dafür, dass ihre Apps und Shops neue Kunden finden. Eine KI namens Axon entscheidet, wer welche Anzeige sieht.",
+   "fakten": [
+    {"label": "Sitz", "wert": "Palo Alto, USA"},
+    {"label": "Umsatz im Quartal", "wert": "2.18 Mrd. $"},
+    {"label": "Börsenwert", "wert": "rund 132 Mrd. $"}
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Das letzte Quartal war stark",
+   "quelle": "Quelle: AppLovin Q3 2026, 04.11.2026",
+   "zeilen": [
+    {"k": "Umsatz", "sub": "2.18 Mrd. $, erwartet 2.08 Mrd. $", "wert": "+55 %", "ton": "gruen"},
+    {"k": "Gewinn pro Aktie", "sub": "erwartet waren 4.04 $", "wert": "4.30 $", "ton": "gruen"},
+    {"k": "EBITDA-Marge", "sub": "Betriebsgewinn 1.84 Mrd. $", "wert": "84 %", "ton": "gruen"},
+    {"k": "Prognose Q4 über Schätzung", "sub": "2.37 bis 2.40 Mrd. $, erwartet 2.25", "wert": "+6 %", "ton": "gruen"}
+   ],
+   "erklaerung": "Die Zahlen sind vom 4. November. Am Freitag gab es keine neue Meldung."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Top-Firma, wilde Aktie",
+   "name": "Qualität",
+   "wert": 96,
+   "punkte": [
+    "84 % EBITDA-Marge: Von 100 $ Umsatz bleiben 84 $ Betriebsgewinn vor Abschreibungen.",
+    "Im dritten Quartal flossen 1.4 Mrd. $ in eigene Aktien. Die Schulden sind fast ganz durch Bargeld gedeckt.",
+    "Die Schwachstelle: Lohn in Aktien stieg auf 84 Mio. $ nach 34 Mio. $. Das verwässert die Aktionäre."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Erholung im Abwärtstrend",
+   "name": "Timing",
+   "wert": 61,
+   "punkte": [
+    "Seit dem Hoch bei 738.01 $ im Dezember 2025 macht die Aktie tiefere Hochs und Tiefs. Das letzte Tief lag Ende Oktober bei 225.19 $.",
+    "Nach den Zahlen sprang der Kurs über 400 $. Bis zum 20. November fiel er zurück auf 348.29 $, unter das Tief von Ende März.",
+    "Jetzt steht er mit 399.21 $ wieder darüber."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief von Ende März",
+   "text": "Vor zehn Tagen schloss die Woche darunter. Jetzt liegt der Kurs 9.5 % darüber.",
+   "marke_label": "TIEF ENDE MÄRZ 2026",
+   "marke": "364.64 $",
+   "szenarien": [
+    {"art": "bruch", "titel": "Bricht sie", "text": "Schliesst eine Woche wieder darunter, bleibt der Abwärtstrend in Kraft. Haltestellen sind die Range von August und September bei 305.77 $ bis 323.96 $, danach 260.25 $ bis 277.04 $."},
+    {"art": "halten", "titel": "Hält sie", "text": "Dann kann sich ein erstes höheres Tief bilden. Widerstand ist die Range von April und Mai bei 448.29 $ bis 501.00 $."}
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starke Firma, Chart noch offen",
+   "absaetze": [
+    "Das Geschäft überzeugt mich: 55 % mehr Umsatz bei 84 % Marge. Der Sprung am Freitag kam aber ohne Meldung an einem halben Handelstag. Viel lese ich da nicht hinein.",
+    "Im Wochenchart zählt für mich jetzt die 364.64 $. Hält sie in den nächsten Wochen, beobachte ich die Zone ab 448 $."
+   ],
+   "frage": "Echte Wende oder nur eine Erholung im Abwärtstrend? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "AppLovin stieg am Freitag um 5.35 % auf 399.21 $, ohne neue Meldung und an einem verkürzten Handelstag. Seit dem Hoch im Dezember 2025 fehlen aber noch 45.9 %. Im Chart entscheidet jetzt das Tief von Ende März bei 364.64 $.",
+ "hashtags": ["#applovin", "#aktien", "#börse", "#kursbewegung", "#app"]
+}
