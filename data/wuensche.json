@@ -158,6 +158,13 @@
    "eingang": "2026-12-01T11:40Z",
    "status": "offen",
    "hinweis": "Von Pascal im Chat gewünscht. Taiwan Semiconductor, US-Notierung (ADR) TSM nehmen, nicht 2330.TW; 1 ADR = 5 Taiwan-Aktien. Themen: KI-Nachfrage (Nvidia, Apple, AMD), Kapazität für moderne Chips (2 nm, CoWoS-Packaging), Investitionen und Free Cashflow, Fabriken in USA/Japan/Deutschland, Taiwan-China-Risiko, US-Zölle und Exportregeln. Dividende quartalsweise in TWD, Quellensteuer Taiwan beachten. Sell the News / Buy the Dip prüfen (ereignis-Feld), Marktstruktur mit Haltestellen."
+  },
+  {
+   "id": "chat-2026-12-01-TKO",
+   "text": "TKO Group Holdings (TKO)",
+   "eingang": "2026-12-01T11:42Z",
+   "status": "offen",
+   "hinweis": "Von Pascal im Chat gewünscht. TKO Group, NYSE TKO: UFC, WWE und seit 2025 Teile von Endeavor (PBR, IMG). Themen: Medienrechte-Verträge (UFC bei Paramount ab 2026, WWE Raw bei Netflix, ESPN), Preissteigerungsmacht bei Rechten, Free Cashflow und Aktienrückkäufe, Schulden, Kontrolle durch Endeavor/Silver Lake, Boxen-Projekt. Dividende quartalsweise prüfen. Sell the News / Buy the Dip prüfen (ereignis-Feld), Marktstruktur mit Haltestellen."
   }
  ],
  "stand": "2026-11-11T01:22Z"
