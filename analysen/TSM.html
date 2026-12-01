@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TSMC (Taiwan Semiconductor) Aktien-Check</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#F3F5F7; --surface:#FFFFFF; --ink:#141B24; --muted:#5A6573; --line:#DDE2E8; --grid:#E9EDF1;
+  --accent:#2F45B5; --accent-soft:#E6E9F8; --chip:#EBEEF2;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a;
+  --good:#1D7A4B; --good-bg:#E3F3EA; --warn:#9A6200; --warn-bg:#FBF0DC; --bad:#B2362A; --bad-bg:#FBE6E3;
+  --zone-sup:rgba(29,122,75,.10); --zone-res:rgba(178,54,42,.09);
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#10151C; --surface:#18202A; --ink:#E8ECF1; --muted:#9AA6B4; --line:#2A3441; --grid:#232C38;
+    --accent:#8C9DF2; --accent-soft:#252E52; --chip:#222B37;
+    --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+    --good:#6FD39B; --good-bg:#16342A; --warn:#F0BC5E; --warn-bg:#3A2C12; --bad:#F2897D; --bad-bg:#3E1D1A;
+    --zone-sup:rgba(111,211,155,.12); --zone-res:rgba(242,137,125,.11);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#10151C; --surface:#18202A; --ink:#E8ECF1; --muted:#9AA6B4; --line:#2A3441; --grid:#232C38;
+  --accent:#8C9DF2; --accent-soft:#252E52; --chip:#222B37;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+  --good:#6FD39B; --good-bg:#16342A; --warn:#F0BC5E; --warn-bg:#3A2C12; --bad:#F2897D; --bad-bg:#3E1D1A;
+  --zone-sup:rgba(111,211,155,.12); --zone-res:rgba(242,137,125,.11);
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55;padding-inline:16px;padding-block:24px 56px}
+.wrap{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:32px}
+h1,h2,h3{font-family:var(--display);font-stretch:85%;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,7vw,48px);font-weight:800;line-height:1}
+h2{font-size:24px;font-weight:700}
+h3{font-size:17px;font-weight:700;font-stretch:95%}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.muted{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+section{display:flex;flex-direction:column;gap:14px}
+.lead{max-width:68ch;color:var(--muted)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:stretch}
+.hero .id{display:flex;flex-direction:column;gap:10px;justify-content:space-between}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price b{font-family:var(--display);font-size:34px;font-weight:700}
+.meta{font-size:13px;color:var(--muted)}
+.verdict{font-size:15px;padding:12px 14px;border-radius:10px;background:var(--chip)}
+.scales{display:flex;flex-direction:column;gap:18px}
+.scale-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.scale-h span{font-size:13px;color:var(--muted)}
+.scale-h b{font-family:var(--display);font-size:28px;line-height:1}
+.track{position:relative;height:12px;border-radius:6px;background:linear-gradient(90deg,#C8412F 0%,#E0892F 30%,#E3B63A 50%,#8BBF4B 68%,#2E9A5B 100%);margin-top:8px}
+.pin{position:absolute;top:-5px;width:4px;height:22px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 2px var(--surface);transform:translateX(-2px)}
+.ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-family:var(--mono);margin-top:6px}
+.state{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;margin-top:8px}
+.st-good{background:var(--good-bg);color:var(--good)}
+.st-warn{background:var(--warn-bg);color:var(--warn)}
+.st-bad{background:var(--bad-bg);color:var(--bad)}
+/* tables */
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;color:var(--muted);font-weight:500;font-family:var(--mono);text-transform:uppercase;letter-spacing:.05em}
+td.num,th.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.total td{font-weight:700;border-bottom:none}
+.pts{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:6px;border-radius:3px;background:var(--chip);min-width:60px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:3px}
+/* grids */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;border-left:4px solid var(--line)}
+.kpi.g{border-left-color:var(--good)}.kpi.w{border-left-color:var(--warn)}.kpi.b{border-left-color:var(--bad)}
+.kpi span{font-size:12px;color:var(--muted)}
+.kpi b{font-family:var(--mono);font-size:19px;font-weight:500;font-variant-numeric:tabular-nums}
+.kpi em{font-style:normal;font-size:12.5px;color:var(--muted)}
+/* charts */
+.chart{position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:3px;border-radius:2px;display:inline-block}
+.swb{width:12px;height:10px;border-radius:2px;display:inline-block}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12.5px;box-shadow:0 4px 14px rgba(0,0,0,.12);white-space:nowrap;z-index:2}
+.tip b{font-family:var(--mono);font-weight:500}
+.tip .d{font-family:var(--mono);color:var(--muted);font-size:11.5px}
+.note{font-size:13.5px;color:var(--muted)}
+ul.clean{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.pro li::marker{color:var(--good)} .con li::marker{color:var(--bad)}
+.zones{display:flex;flex-direction:column;gap:8px}
+.zone{display:grid;grid-template-columns:120px 1fr;gap:10px;align-items:baseline;padding:10px 12px;border-radius:10px;background:var(--chip);font-size:14px}
+.zone b{font-family:var(--mono);font-weight:500}
+.zone.r{border-left:4px solid var(--bad)} .zone.s{border-left:4px solid var(--good)} .zone.t{border-left:4px solid var(--accent)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px;color:var(--muted);max-width:70ch}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+footer{font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:6px;max-width:80ch}
+footer a{color:var(--accent)}
+@media (max-width:760px){.hero,.two{grid-template-columns:1fr}.zone{grid-template-columns:1fr;gap:2px}}
+</style>
+
+<a href="../index.html#/aktie/TSM" style="display:inline-block;margin:max(12px,env(safe-area-inset-top)) 0 0 16px;background:#1f3a5f;color:#fff;font:600 14px system-ui;padding:8px 12px;border-radius:20px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.25)">Zurück zur App</a>
+<div class="wrap">
+
+<header class="hero">
+  <div class="card id">
+    <div>
+      <div class="eyebrow">Aktien-Check · 01.12.2026</div>
+      <h1>TSMC (Taiwan Semiconductor)</h1>
+      <p class="meta">Taiwan Semiconductor Manufacturing Company · NYSE: TSM (ADR, 1 ADR = 5 Aktien), Heimatbörse Taipeh 2330.TW · Auftragsfertiger für Chips (Foundry) · Hsinchu, Taiwan</p>
+    </div>
+    <div class="price"><b>378.32 $</b><span class="meta">Schluss 01.12.2026 · 52 Wochen: 275.08 – 487.47 $ · Allzeithoch: 487.47 $ am 5.10.2026</span></div>
+    <p class="verdict"><b>Kurz gesagt:</b> TSMC baut die Chips für Nvidia, Apple, AMD und fast alle anderen grossen Chipfirmen. Das Geschäft läuft so stark wie nie: Im 3. Quartal 2026 stieg der Umsatz auf 46.72 Mrd. $ (+41 %, über der eigenen Prognose von 44.6 bis 45.8 Mrd. $), der Gewinn pro Aktie um 68.7 %. Für das 4. Quartal erwartet TSMC 52.3 bis 54.3 Mrd. $, für das ganze Jahr 2026 rund 44 % Wachstum in Dollar. Der Oktober-Umsatz lag 59.7 % über dem Vorjahr. Trotzdem fiel die Aktie vom Hoch bei 487.47 $ (5.10.) bis auf 318.48 $ (20.11.), also um 35 %. Gründe sind Angst vor einer KI-Blase, ein Ausverkauf bei Chipaktien nach den US-Zwischenwahlen (5.11.: −10.8 %) und der überraschende Rücktritt von Nvidia-Chef Jensen Huang (11.11.). Seither hat sich der Kurs um 19 % erholt. Qualität grün (88): Weltspitze bei Marge, Kapitalrendite und Wachstum, mehr Cash als Schulden. Timing orange (43): Wochen- und Tagesstruktur sind nach unten gebrochen, die Verkäufer haben noch nicht aufgegeben. Der Termin der nächsten Zahlen ist noch nicht bestätigt (üblich ist Mitte Januar). Keine Anlageberatung.</p>
+  </div>
+  <div class="card scales">
+    <div>
+      <div class="scale-h"><span>Qualität · Ist die Firma kaufenswert?</span><b id="q-val">88</b></div>
+      <div class="track"><i class="pin" id="q-pin"></i></div>
+      <div class="ticks"><span>0</span><span>30</span><span>45</span><span>60</span><span>75</span><span>100</span></div>
+      <span class="state st-good">● Stark: Fundament intakt</span>
+    </div>
+    <div>
+      <div class="scale-h"><span>Timing · Ist jetzt der Zeitpunkt?</span><b id="t-val">43</b></div>
+      <div class="track"><i class="pin" id="t-pin"></i></div>
+      <div class="ticks"><span>0</span><span>30</span><span>45</span><span>60</span><span>75</span><span>100</span></div>
+      <span class="state st-warn">▲ Beobachten: Trigger noch nicht erreicht</span>
+    </div>
+    <p class="note">Skala: unter 30 rot · 30–45 orange · 45–60 gelb · 60–75 hellgrün · ab 75 grün. Beide Werte setzen sich aus festen Kriterien zusammen, siehe unten.</p>
+  </div>
+</header>
+
+<section>
+  <h2>Was die Firma macht</h2>
+  <p class="lead">TSMC wurde 1987 von Morris Chang in Taiwan gegründet und erfand das Modell des reinen Auftragsfertigers (Foundry): TSMC entwirft keine eigenen Chips, sondern stellt sie für andere her. Chef ist C.C. Wei. Kunden sind unter anderem Nvidia, Apple, AMD, Broadcom und Qualcomm. Bei den modernsten Chips hat TSMC kaum Konkurrenz (Samsung und Intel liegen technisch zurück). Die Chips für KI-Rechenzentren (HPC) sind der grösste Bereich. Die neueste Technik heisst <b>N2</b> (2 Nanometer): Sie brachte im 2. Quartal 2026 erst 3 % des Wafer-Umsatzes, im 3. Quartal schon 8 %. Chips mit 7 nm und kleiner machten im 2. Quartal 77 % aus. Wichtig ist auch <b>CoWoS</b>, eine Verpackungstechnik, die mehrere Chips und Speicher zu einem KI-Prozessor verbindet. Hier ist TSMC seit Jahren ausverkauft. Gefertigt wird vor allem in Taiwan, neue Fabriken entstehen in Arizona (USA), Kumamoto (Japan) und Dresden (Deutschland). An der NYSE handelst du ein ADR: ein Zertifikat, das 5 Taiwan-Aktien vertritt, in Dollar.</p>
+  <p class="lead">2026 stieg die Aktie von 319.61 $ (Ende 2025) bis auf 487.47 $ am 5.10.2026. Am 15.10. meldete TSMC Rekordzahlen (Umsatz 46.72 Mrd. $, Gewinn pro Aktie +68.7 %), die Bruttomarge fiel aber von 67.7 % auf 66.4 % und die operative Marge von 60.3 % auf 58.7 %. Die Aktie fiel trotzdem, weil die ganze Chipbranche unter Druck kam (Angst, dass die KI-Investitionen zu hoch sind). Am 5.11. verlor die ADR 10.8 %, nachdem die Demokraten bei den US-Zwischenwahlen gewonnen hatten und Chipaktien weltweit einbrachen. In Taipeh eröffnete TSMC am Limit nach unten. Am 11.11. trat Nvidia-Chef Jensen Huang zurück (Nvidia-Meldung an die SEC). Nvidia ist einer der wichtigsten Kunden. Am 20.11. fiel die ADR erneut um 9.5 % auf 318.71 $ (Schluss) mitten in einem breiten Ausverkauf von KI-Aktien. Das Geschäft selbst ist bis zum letzten Bericht nicht schlechter geworden: Der Oktober-Umsatz (586.9 Mrd. NT$, +59.7 %) war ein Rekord für 2026. Es ist vor allem eine Frage der Stimmung und der Bewertung der ganzen KI-Branche.</p>
+</section>
+
+<section>
+  <h2>Fundamental: die Zahlen</h2>
+  <div class="kpis">
+<div class="kpi g"><span>Umsatzwachstum</span><b>+36 %</b><em>Letzte 12 Monate (Oktober 2025 bis September 2026) 4'945 Mrd. NT$ (Taiwan-Dollar) gegenüber 3'631 Mrd. NT$ ein Jahr davor (eigene Rechnung). Im 3. Quartal 2026 +50.9 % in NT$ und +41.2 % in Dollar. Für das ganze Jahr 2026 erwartet TSMC rund +44 % in Dollar.</em></div>
+<div class="kpi g"><span>Operative Marge</span><b>58.7 %</b><em>Von 100 $ Umsatz bleiben im 3. Quartal 2026 58.70 $ Betriebsgewinn. Das ist Weltspitze für einen Hersteller. 2021 waren es 40.95 %. Im 2. Quartal waren es 60.3 %, für das 4. Quartal erwartet TSMC 56.5 bis 58.5 %.</em></div>
+<div class="kpi g"><span>Gewinn pro Aktie (EPS)</span><b>98.26 NT$</b><em>Summe der letzten 4 Quartale pro Taiwan-Aktie (19.50 + 22.08 + 27.25 + 29.43 NT$). Pro ADR das Fünffache, im 3. Quartal 4.60 $. Im 3. Quartal +68.7 % gegenüber dem Vorjahr.</em></div>
+<div class="kpi g"><span>ROIC</span><b>37 %</b><em>Auf 100 $ investiertes Kapital rund 37 $ Gewinn (App-Daten). Sehr gut, obwohl TSMC jedes Jahr riesige Summen in neue Fabriken steckt.</em></div>
+<div class="kpi g"><span>Free Cashflow</span><b>476.6 Mrd. NT$</b><em>Im 3. Quartal 2026, ein Rekord (Vorjahr 139.4 Mrd. NT$). Das ist das Geld, das nach den Investitionen übrig bleibt. Allein im 3. Quartal investierte TSMC 443.2 Mrd. NT$ in Fabriken. 2025: 1'002.6 Mrd. NT$.</em></div>
+<div class="kpi g"><span>Schulden</span><b>Netto-Cash</b><em>Bargeld und Wertschriften 4'017 Mrd. NT$, langfristige Schulden nur 818 Mrd. NT$. TSMC hat also rund 3'200 Mrd. NT$ mehr Geld als Schulden.</em></div>
+<div class="kpi w"><span>KGV</span><b>24.6</b><em>Du zahlst rund 25 Jahresgewinne (eigene Rechnung: 98.26 NT$ × 5 = 491.3 NT$ pro ADR, umgerechnet mit 31.98 NT$ pro $ aus den Zahlen zum 3. Quartal = 15.36 $; 378.32 / 15.36). Mit dem erwarteten Gewinn 2027 rund 14.6 (MarketScreener). Einen geprüften eigenen 5-Jahres-Schnitt habe ich nicht.</em></div>
+<div class="kpi w"><span>Dividende</span><b>1.2 %</b><em>7.00 NT$ pro Aktie und Quartal, also 35 NT$ pro ADR (zuletzt rund 1.11 $). Hochgerechnet rund 4.44 $ im Jahr. Nächster Ex-Tag für ADR: 10.12.2026, Zahltag 7.1.2027. Taiwan zieht Quellensteuer ab.</em></div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <h3>Umsatz pro Quartal (Mrd. NT$)</h3>
+      <p class="note">TSMC berichtet in Taiwan-Dollar (NT$). Alle 4 letzten Quartale lagen klar über dem Vorjahr: +20.5 %, +35.1 %, +36.0 % und +50.9 %. Das Wachstum beschleunigt sich. In Dollar: 3. Quartal 2026 46.72 Mrd. $ (+41.2 %), Prognose 4. Quartal 52.3 bis 54.3 Mrd. $.</p>
+      <div class="chart" id="c-rev"></div>
+    </div>
+    <div class="card">
+      <h3>Operative Marge pro Jahr</h3>
+      <p class="note">Betriebsgewinn pro 100 Einheiten Umsatz. 2023 sank die Marge, weil die Chipbranche eine Flaute hatte (Umsatz −4.5 %). Seither steigt sie Jahr für Jahr, getrieben von KI-Chips mit hohen Preisen. Letzter Balken: 3. Quartal 2026.</p>
+      <div class="chart" id="c-margin"></div>
+    </div>
+  </div>
+  <div class="card tbl">
+    <table>
+      <thead><tr><th>Jahr</th><th class="num">Umsatz Mrd. NT$</th><th class="num">Wachstum</th><th class="num">Op. Marge</th><th class="num">EPS NT$</th><th class="num">Free Cashflow</th><th class="num">ROIC</th><th class="num">KGV</th></tr></thead>
+      <tbody id="fin-rows"></tbody>
+    </table>
+  </div>
+  <p class="note"><b>Hinweis:</b> Umsatz und Free Cashflow in Mrd. NT$ (Taiwan-Dollar, 1 $ entsprach im 3. Quartal 2026 rund 31.98 NT$). EPS pro Taiwan-Aktie in NT$, ein ADR sind 5 Aktien. Jahre 2021 bis 2025 laut MarketScreener, Quartale laut TSMC. Letzte 12 Monate: Oktober 2025 bis September 2026, eigene Rechnung aus den Quartalen. ROIC laut App-Daten, für frühere Jahre nicht geprüft. KGV früherer Jahre nicht geprüft, darum leer.</p>
+</section>
+
+<section>
+  <h2>Qualität: 88 von 100</h2>
+  <div class="card tbl"><table id="q-tbl"></table></div>
+</section>
+
+<section>
+  <h2>Technik: Wochenchart (2 Jahre)</h2>
+  <div class="card">
+    <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Kurs</span><span><i class="sw" style="background:var(--s2)"></i>EMA 50</span><span><i class="sw" style="background:var(--s3)"></i>EMA 200</span><span><i class="swb" style="background:var(--zone-sup);border:1px solid var(--good)"></i>Unterstützung</span><span><i class="swb" style="background:var(--zone-res);border:1px solid var(--bad)"></i>Widerstand</span></div>
+    <div class="chart" id="c-week"></div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <h3>A/D-Linie, Woche</h3>
+      <p class="note">Steigt, wenn die Kurse eher nahe am Wochenhoch schliessen (Käufer), fällt bei Schluss nahe am Tief (Verkäufer). Werte in Mio. Aktien. Negativ in der Woche: Die Wochen-A/D erreichte im Mai 2026 rund 642 und Ende September 613. Seither fällt sie mit dem Kurs auf 331 und liegt deutlich unter dem Sommertief (404). Beim Absturz wurde also mit viel Volumen verkauft.</p>
+      <div class="chart" id="c-adw"></div>
+    </div>
+    <div class="card">
+      <h3>RSI, Woche</h3>
+      <p class="note">Unter 30 überverkauft, über 70 überkauft. 46, neutral. Am 20.11. noch 34, im Juni 2026 bei 79 (überkauft).</p>
+      <div class="chart" id="c-rsiw"></div>
+    </div>
+  </div>
+
+  <h2>Technik: Tageschart (1 Jahr)</h2>
+  <div class="two">
+    <div class="card">
+      <h3>Kurs, Tag</h3>
+      <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Kurs</span><span><i class="sw" style="background:var(--s2)"></i>EMA 50</span><span><i class="sw" style="background:var(--s3)"></i>EMA 200</span></div>
+      <div class="chart" id="c-day"></div>
+    </div>
+    <div class="card">
+      <h3>A/D-Linie, Tag</h3>
+      <p class="note">Die Tages-A/D fiel vom Hoch am 5.10. (132) bis auf −35.6 am 23.11. Seither steigt sie leicht auf 1.5. Beim Tief vom 20.11. (318.48 $) stand sie bei −8.8, beim etwas höheren Tief vom 25.11. (321.10 $) bei −13.0. Eine echte Bodenbildung zeigt die A/D noch nicht, der Verkaufsdruck lässt aber nach.</p>
+      <div class="chart" id="c-add"></div>
+    </div>
+  </div>
+
+  <div class="card tbl">
+    <table>
+      <thead><tr><th>Indikator</th><th>Tag</th><th>Woche</th><th>Bedeutung</th></tr></thead>
+      <tbody>
+<tr><td>Kurs vs. EMA 50</td><td class="pts">378.32 &lt; 397.40</td><td class="pts">378.32 &gt; 377.77</td><td>Im Tageschart unter der mittelfristigen Linie, in der Woche genau darauf (Wochenschluss 23.11. noch darunter).</td></tr>
+<tr><td>Kurs vs. EMA 200</td><td class="pts">378.32 &lt; 391.19</td><td class="pts">378.32 &gt; 253.05</td><td>Im Tageschart unter der langfristigen Linie, in der Woche klar darüber.</td></tr>
+<tr><td>EMA 50 vs. EMA 200</td><td class="pts">50 über 200 (Golden Cross am 12.6.2025)</td><td class="pts">50 über 200 (seit Dezember 2016)</td><td>Beide noch im Aufwärtstrend, die Tages-EMA 50 fällt aber seit Ende Oktober.</td></tr>
+<tr><td>RSI (14)</td><td class="pts">49.1</td><td class="pts">46.4</td><td>Tag am 20.11. bei 28.3 überverkauft, jetzt neutral. Kleine positive Divergenz: Tief am 20.11. tiefer als am 5.11., RSI aber höher (28.3 statt 26.4).</td></tr>
+<tr><td>A/D</td><td class="pts">seit 23.11. leicht steigend</td><td class="pts">fällt seit Mai mit dem Kurs</td><td>Woche klar negativ, Tag zeigt erste Entlastung.</td></tr>
+<tr><td>Volumen</td><td colspan="2">Ø 20 Tage 19.1 Mio. vs. Ø 100 Tage 13.1 Mio. ADR</td><td>Der Absturz kam mit rund 46 % mehr Handel als üblich. Das passt zu echtem Verkaufsdruck.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>Struktur und Zonen (Smart Money Concept)</h2>
+  <p class="lead">Im Wochenchart lief TSMC seit April 2025 in einer klaren Aufwärtsstruktur: Tiefs bei 134.25 $ (April 2025), 223.70 $ (August 2025), 266.82 $ (November 2025), 313.80 $ (März 2026) und 372.72 $ (Juli 2026), Hochs bei 390.21 $ (Februar), 479.00 $ (Juni) und 487.47 $ (5.10.2026). In der Woche vom 16.11. fiel der Kurs unter das letzte höhere Tief von 372.72 $ (Schluss 318.71 $). Das ist ein Bruch der Struktur nach unten. Im Tageschart sind die Hochs (440.88 $ am 28.10., 416.80 $ am 11.11., 386.90 $ am 23.11.) und die Tiefs (351.19 $ am 5.11., 318.48 $ am 20.11.) tiefer geworden. Am 25.11. hielt das Tief bei 321.10 $, knapp über dem 20.11.: Das könnte ein doppelter Boden werden, bestätigt ist er erst mit einem Tagesschluss über 386.90 $. Die Hälfte des Anstiegs von 313.80 auf 487.47 $ liegt bei 400.60 $: Der Kurs steht im günstigen Bereich (Discount). <b>Haltestellen darunter</b> (aus den Strukturdaten der App): die Umverteilungs-Range vom 15.9. bis 22.12.2025 (14 Wochen) zwischen 273.36 und 302.84 $, danach die Range vom 16.6. bis 25.8.2025 (11 Wochen) zwischen 228.57 und 245.60 $. <b>Widerstand darüber</b>: die Range vom 15.6. bis 7.9.2026 (13 Wochen) zwischen 398.37 und 434.67 $ mit dem Hoch vom 11.11. (416.80 $).</p>
+  <div class="zones">
+<div class="zone r"><b>398.40–434.70 $</b><span>Widerstand: frühere Range vom Sommer 2026 (15.6. bis 7.9.) mit dem Hoch vom 11.11. (416.80 $). Darüber das Allzeithoch 487.47 $.</span></div>
+<div class="zone r"><b>386.90–397.40 $</b><span>Widerstand: Hoch vom 23.11. (386.90 $), Tages-EMA 200 (391.19 $) und Tages-EMA 50 (397.40 $).</span></div>
+<div class="zone t"><b>386.90 $</b><span><b>Trigger:</b> Tagesschluss über 386.90 $ (letztes tieferes Hoch vom 23.11.), am besten mit steigender Tages-A/D. Eine starke Bestätigung wäre ein Wochenschluss über 416.80 $.</span></div>
+<div class="zone s"><b>318.50–331.90 $</b><span><b>Kaufzone 1:</b> Doppeltief vom 20.11. (318.48 $) und 25.11. (321.10 $), dazu das Tief vom 9.3.2026 (331.92 $).</span></div>
+<div class="zone s"><b>273.40–302.80 $</b><span><b>Kaufzone 2:</b> Umverteilungs-Range vom 15.9. bis 22.12.2025 (273.36 bis 302.84 $) und 52-Wochen-Tief (275.08 $). Der 61.8-%-Rücklauf des ganzen Anstiegs seit April 2025 liegt bei 269 $.</span></div>
+<div class="zone r"><b>313.80 $</b><span>Abbruch: Wochenschluss unter 313.80 $, dem höheren Wochentief vom 30.3.2026. Dann wäre auch das Doppeltief gebrochen.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Smart Money, Insider und Saisonalität</h2>
+  <div class="two">
+    <div class="card">
+      <h3>Wer kauft, wer verkauft?</h3>
+      <ul class="clean" style="margin-top:8px">
+<li><b>Insider:</b> TSMC ist eine Firma aus Taiwan. Insider melden dort nach taiwanischen Regeln, US-Daten wie bei amerikanischen Firmen gibt es nicht. Für die letzten 6 Monate fand ich keine gemeldeten freien Käufe am Markt (nicht vollständig prüfbar).</li>
+<li><b>Rückkäufe:</b> TSMC kauft kaum eigene Aktien zurück. Die Zahl der Aktien bleibt gleich (App-Daten: 0.0 % pro Jahr). Das Geld fliesst in Fabriken und in die Dividende.</li>
+<li><b>Analysten:</b> 20 Analysten, Urteil «Stark kaufen», Kursziel im Schnitt 586.69 $ (App-Daten, Stand Ende November). Die Gewinnschätzungen für das laufende Jahr stiegen in 90 Tagen um 3.6 %.</li>
+<li><b>App-Ampel:</b> Laut App-Ampel für alle Firmen (30.11.): «Gewinnschätzungen steigen», Struktur «Test eines Strukturtiefs».</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Saisonalität seit 1997</h3>
+      <p class="note">Durchschnittliche Monatsrendite in %. Daten seit 1997. Stark sind Januar (+6.0 %, 68 % positive Jahre) und September (+5.2 %, 76 %). Schwach ist Juni (−0.9 %, 45 %). Dezember +2.0 % (60 %), Januar +6.0 % (68 %), Februar +0.8 % (55 %). Für November zählt die Datei nur 10 Jahre.</p>
+      <div class="chart" id="c-seas"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Timing: 43 von 100</h2>
+  <div class="card tbl"><table id="t-tbl"></table></div>
+</section>
+
+<section>
+  <h2>Worauf du achten solltest: Unterbewertung und Wachstumsschub</h2>
+  <div class="card"><h3>Was die Börse befürchtet</h3><p class="note" style="margin:4px 0">Vor allem Stimmung: Das Geschäft wächst so schnell wie nie (Oktober-Umsatz +59.7 %, Prognose 4. Quartal +58 %). Gefallen ist vor allem die Stimmung für die ganze KI-Branche.</p><ul class="clean"><li>Angst vor einer KI-Blase: Die Börse fürchtet, dass Nvidia und die grossen Cloud-Firmen ihre Milliarden-Investitionen bald kürzen. Die TSMC-ADR fiel vom 5.10. (487.47 $) bis zum 20.11. (318.48 $) um 35 %.</li><li>Nach den US-Zwischenwahlen brachen Chipaktien weltweit ein, TSMC verlor am 5.11. an einem Tag 10.8 %.</li><li>Am 11.11. trat Nvidia-Chef Jensen Huang zurück. Nvidia ist einer der wichtigsten Kunden von TSMC.</li><li>Die Bruttomarge sank im 3. Quartal von 67.7 % auf 66.4 %, die operative Marge von 60.3 % auf 58.7 %. Für das 4. Quartal erwartet TSMC 65 bis 67 % Bruttomarge. Dazu bleibt das Risiko eines Konflikts zwischen China und Taiwan.</li></ul><h3 style="margin-top:12px">Was die Sorgen beenden könnte</h3><ul class="clean"><li>Monatsumsatz November: Bleibt das Wachstum über 50 %? <span class="muted">(um den 10.12.2026)</span></li><li>Zahlen 4. Quartal im Rahmen von 52.3 bis 54.3 Mrd. $ und Ausblick sowie Investitionsbudget für 2027 <span class="muted">(Januar 2027 (Termin noch nicht bestätigt))</span></li><li>Investitionspläne der grossen Cloud-Firmen für 2027 (Microsoft, Alphabet, Amazon, Meta) <span class="muted">(Ende Januar bis Anfang Februar 2027)</span></li><li>Klarheit über die neue Führung bei Nvidia und deren Bestellungen <span class="muted">(Nvidia-Zahlen Ende Februar 2027)</span></li></ul><h3 style="margin-top:12px">Wachstumsschub: Starker Wachstumsschub möglich</h3><ul class="clean"><li><b>2-Nanometer-Chips (N2):</b> Die neueste Technik N2 brachte im 2. Quartal 2026 erst 3 % des Wafer-Umsatzes, im 3. Quartal schon 8 %. TSMC plant laut Berichten mindestens vier weitere 2-nm-Fabriken. Neue Techniken bringen höhere Preise pro Wafer. <span class="muted">(2026 bis 2028)</span></li><li><b>KI-Chips und CoWoS-Packaging:</b> Fast alle KI-Prozessoren (Nvidia, AMD, eigene Chips von Google und Amazon) werden bei TSMC gebaut und mit CoWoS verpackt. Im 3. Quartal 2026 stieg der Umsatz um 50.9 % in NT$, für das ganze Jahr 2026 erwartet TSMC rund 44 % Wachstum in Dollar. <span class="muted">(laufend)</span></li><li><b>Fabriken in den USA, Japan und Deutschland:</b> Neue Werke in Arizona, Kumamoto und Dresden machen TSMC für Kunden und Regierungen sicherer. Das Handelsabkommen USA-Taiwan vom Januar 2026 stellt TSMC ins Zentrum von 250 Mrd. $ Investitionen. <span class="muted">(2026 bis 2030)</span></li></ul><p style="margin:10px 0 0"><b>Woran du es erkennst:</b> Achte auf den Monatsumsatz (jeweils um den 10.) und auf die Bruttomarge im 4. Quartal: Hält sie die Prognose von 65 bis 67 % trotz N2 und Auslandfabriken, ist der Preisvorteil intakt.</p><p style="margin:10px 0 0"><b>Das Chancen-Szenario:</b> Wie bei Google 2023 könnte die Börse eine Firma bestrafen, deren Geschäft gerade beschleunigt. Bestätigen die Januar-Zahlen und die Investitionsbudgets 2027 die KI-Nachfrage, kann sich die Bewertung schnell wieder dem Hoch nähern. Das grösste Risiko: Die grossen Kunden kürzen 2027 wirklich, dann sinken Auslastung und Marge, und die neuen Fabriken werden zur Last.</p><p class="note" style="margin:10px 0 0">Quellen: <a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm" target="_blank" rel="noopener">TSMC: Zahlen 3. Quartal 2026 und Prognose (SEC)</a>, <a href="https://www.tikr.com/blog/tsmc-sinks-10-umc-down-16-as-chip-rout-deepens-after-democrats-midterm-wins" target="_blank" rel="noopener">TIKR: Chip-Absturz nach den Zwischenwahlen</a>, <a href="https://fourweekmba.com/ai-tsmcs-october-sales-jump-59-7-to-a-2026-high-of-nt586-9b/" target="_blank" rel="noopener">Oktober-Umsatz 586.9 Mrd. NT$ (+59.7 %)</a>, <a href="https://www.techspot.com/news/113141-tsmc-plans-least-four-more-2nm-fabs-100.html" target="_blank" rel="noopener">TechSpot: Mindestens vier weitere 2-nm-Fabriken</a>, <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm" target="_blank" rel="noopener">Nvidia: Wechsel an der Spitze (SEC, 11.11.2026)</a>, <a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000451/a2q26e_withguidancexfinal.htm" target="_blank" rel="noopener">TSMC: Zahlen 2. Quartal 2026 (SEC)</a></p></div>
+</section>
+
+<section>
+  <h2>Dividende</h2>
+  <div class="card tbl"><table><tr><td style="white-space:nowrap;color:var(--muted)">Wie oft</td><td>4× pro Jahr (quartalsweise)</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Ex-Tag im</td><td>März, Juni, September, Dezember</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Geld auf dem Konto im</td><td>Januar, April, Juli, Oktober</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Zahltage</td><td>jeweils rund drei bis vier Wochen nach dem Ex-Tag, im Januar, April, Juli und Oktober (nächste: Ex-Tag ADR 10.12.2026, Zahltag 7.1.2027; davor Ex-Tag 16.9.2026, Zahltag 8.10.2026)</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Letzte Zahlung</td><td>1.11 $ pro Aktie</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Rendite</td><td>1.2 %</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">System</td><td>Taiwanisches Quartalssystem: Der Verwaltungsrat beschliesst jede Quartalsdividende einzeln in Taiwan-Dollar. Für das 1. und 2. Quartal 2026 je 7.00 NT$ pro Aktie, also 35 NT$ pro ADR (1 ADR = 5 Aktien). Für ADR-Halter in Dollar umgerechnet, zuletzt rund 1.11 $ pro ADR. Der Dollar-Betrag schwankt mit dem Wechselkurs. Ausländische Aktionäre können neu eine Auszahlung in Dollar wählen.</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Form</td><td>Bar in US-Dollar aufs Konto (ADR an der NYSE). Taiwan zieht auf Dividenden an Ausländer Quellensteuer ab. Wie viel davon du in der Schweiz anrechnen oder zurückfordern kannst, mit Saxo oder dem Steueramt prüfen.</td></tr></table><p class="note" style="margin:10px 0 0"><b>Ex-Tag:</b> Du bekommst die Dividende nur, wenn du die Aktie am Abend vor dem Ex-Tag besitzt. <b>Zahltag:</b> An diesem Tag kommt das Geld aufs Konto (in der Währung der Aktie, abzüglich Quellensteuer). Die nächsten genauen Termine zeigt die App unter «Termine».</p></div>
+</section>
+
+<section>
+  <h2>Pro und Contra</h2>
+  <div class="two">
+    <div class="card pro"><h3>Spricht dafür</h3><ul class="clean" style="margin-top:8px">
+<li>Rekordwachstum: 3. Quartal 2026 Umsatz 46.72 Mrd. $ (über der eigenen Prognose von 44.6 bis 45.8 Mrd. $), Gewinn pro Aktie +68.7 %. Prognose 4. Quartal 52.3 bis 54.3 Mrd. $, ganzes Jahr 2026 rund +44 % in Dollar. Oktober-Umsatz +59.7 %.</li>
+<li>Fast ein Monopol bei den modernsten Chips. Die neue N2-Technik bringt schon 8 % des Wafer-Umsatzes. Laut Chef C.C. Wei übersteigt die KI-Nachfrage weiterhin das Angebot.</li>
+<li>Weltspitze bei Marge (58.7 % im 3. Quartal) und Kapitalrendite (37 % laut App-Daten). Rund 3'200 Mrd. NT$ mehr Geld als Schulden. Free Cashflow im 3. Quartal 476.6 Mrd. NT$.</li>
+<li>Nach dem Absturz um bis zu 35 % ist die Aktie mit rund 14.6-mal dem erwarteten Gewinn 2027 (MarketScreener) nicht mehr teuer. Analysten-Kursziel im Schnitt 586.69 $ (App-Daten).</li>
+<li>Fabriken in den USA, Japan und Deutschland verringern das Risiko, dass alles in Taiwan steht. Das Handelsabkommen USA-Taiwan vom Januar 2026 senkte die Zölle von 20 auf 15 %.</li>
+    </ul></div>
+    <div class="card con"><h3>Spricht dagegen</h3><ul class="clean" style="margin-top:8px">
+<li>Klumpenrisiko Taiwan: Ein Konflikt mit China oder eine Blockade würde TSMC direkt treffen. Dieses Risiko lässt sich nicht wegrechnen.</li>
+<li>Hängt stark am KI-Boom: Kürzen Nvidia und die grossen Cloud-Firmen ihre Investitionen, sinken Umsatz und Auslastung. Genau diese Angst hat den Kurs seit Oktober gedrückt.</li>
+<li>Die Bruttomarge sinkt leicht (67.7 % auf 66.4 %, Prognose 4. Quartal 65 bis 67 %), weil die Fabriken im Ausland teurer sind und N2 am Anfang weniger abwirft.</li>
+<li>Sehr hohe Investitionen (Plan 2026 laut Januar-Meldung 56 Mrd. $, allein im 3. Quartal 443.2 Mrd. NT$). Fällt die Nachfrage, stehen teure Fabriken leer.</li>
+<li>Politik: US-Zölle und Exportregeln für Chips nach China können sich rasch ändern. Nach den Zwischenwahlen vom November ist die US-Politik unsicherer. Quellensteuer aus Taiwan auf die Dividende.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>Was jetzt zu tun ist</h2>
+  <div class="zones">
+<div class="zone t"><b>Beobachten</b><span>Alarm bei 331.90 $ (Oberkante Kaufzone 1), 386.90 $ (Trigger) und 416.80 $ (Bestätigung).</span></div>
+<div class="zone s"><b>Timing grün</b><span>Tagesschluss über 386.90 $ mit steigender Tages-A/D, danach ein höheres Tief über 321 $. Oder ein Rücksetzer in 318.50 bis 331.90 $, der hält. Fundamental: November-Umsatz am 10.12.2026 und Zahlen zum 4. Quartal im Rahmen von 52.3 bis 54.3 Mrd. $, dazu ein Investitionsbudget 2027, das die KI-Nachfrage bestätigt.</span></div>
+<div class="zone r"><b>Abbruch</b><span>Wochenschluss unter 313.80 $.</span></div>
+<div class="zone "><b>Nächste Zahlen</b><span>Monatsumsatz November: um den 10.12.2026. Zahlen zum 4. Quartal und Ausblick 2027: Termin noch nicht bestätigt, üblich ist Mitte Januar. Dividende: Ex-Tag ADR 10.12.2026, Zahltag 7.1.2027.</span></div>
+  </div>
+</section>
+
+<footer>
+  <span>Kursdaten und Indikatoren (EMA, RSI 14, A/D) selbst berechnet aus Yahoo-Finance-Tages-, Wochen- und Monatsdaten, Stand 01.12.2026. <a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm" target="_blank" rel="noopener">TSMC: Zahlen 3. Quartal 2026 und Prognose (SEC, 15.10.2026)</a>, <a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26presentatione.htm" target="_blank" rel="noopener">TSMC: Präsentation 3. Quartal 2026</a>, <a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000451/a2q26e_withguidancexfinal.htm" target="_blank" rel="noopener">TSMC: Zahlen 2. Quartal 2026 (16.7.2026)</a>, <a href="https://www.marketscreener.com/quote/stock/TSMC-TAIWAN-SEMICONDUCTOR-6492349/finances/" target="_blank" rel="noopener">MarketScreener: Jahreszahlen und Schätzungen</a>, <a href="https://pr.tsmc.com/english/news/3332" target="_blank" rel="noopener">TSMC: Dividende 7 NT$</a>, <a href="https://pr.tsmc.com/english/news/3311" target="_blank" rel="noopener">TSMC: Verwaltungsrat und Dividende</a>, <a href="https://investor.cld.tsmc.com/english/dividends/1q26" target="_blank" rel="noopener">TSMC: Dividendentermine</a>, <a href="https://456xresearch.substack.com/p/tsmc-q3-2026-in-depth-467b-revenue" target="_blank" rel="noopener">N2-Anteil 8 % im 3. Quartal</a>, <a href="https://fourweekmba.com/ai-tsmcs-october-sales-jump-59-7-to-a-2026-high-of-nt586-9b/" target="_blank" rel="noopener">Oktober-Umsatz 586.9 Mrd. NT$</a>, <a href="https://www.heygotrade.com/en/news/tsmc-tsm-stock-news-november-6-2026/" target="_blank" rel="noopener">Kurssturz 5.11.2026</a>, <a href="https://www.tikr.com/blog/tsmc-sinks-10-umc-down-16-as-chip-rout-deepens-after-democrats-midterm-wins" target="_blank" rel="noopener">TIKR: Chip-Absturz nach den Zwischenwahlen</a>, <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm" target="_blank" rel="noopener">Nvidia: Wechsel an der Spitze (11.11.2026)</a>, <a href="https://datacenterdynamics.com/en/news/tsmc-announces-2026-capex-spend-of-56bn-after-posting-eighth-consecutive-quarter-of-growth/" target="_blank" rel="noopener">Investitionen 2026</a>, <a href="https://www.trendforce.com/news/2026/01/16/news-taiwan-u-s-trade-deal-cuts-tariffs-from-20-to-15-secures-250b-investment-with-tsmc-at-center/" target="_blank" rel="noopener">Handelsabkommen USA-Taiwan (16.1.2026)</a>. Branchenvergleich der App: Note 3.2 von 5 (Rang 94 von 180), fairer Wert rund 307 $ (13 % unter dem Kurs vom 23.11.), Unsicherheit hoch. Das KGV-Modell der App rechnet mit einem falschen historischen KGV (5.2) und zählt darum nicht. Ampeln der App für alle Firmen (30.11.): Qualität 65, Timing 44. ROIC, Analysten-Kursziel und Free-Cashflow-Quote: App-Daten.</span>
+  <span>Persönliche Analyse, keine Anlageberatung. Vergangene Kurse und Saisonalität sagen nichts Sicheres über die Zukunft.</span>
+</footer>
+</div>
+
+<script>
+const Q=[["Umsatztrend", "4 von 4 Quartalen über Vorjahr (+20.5 %, +35.1 %, +36.0 %, +50.9 % in NT$), das Wachstum beschleunigt sich", 15, 15], ["Wachstumstempo", "Letzte 12 Monate +36.2 %, Ziel 2026 rund +44 % in Dollar", 10, 10], ["Operative Marge", "58.7 % im 3. Quartal (9 Pkt.), steigend von 40.95 % (2021) über 50.83 % (2025) (6 Pkt.)", 15, 15], ["Gewinnwachstum (EPS)", "Von 32.34 NT$ (2023) auf 66.25 NT$ (2025), im 3. Quartal 2026 +68.7 %", 10, 10], ["Free Cashflow", "Immer positiv, aber schwankend wegen der Bauphasen: 2023 fast halbiert (292 statt 528 Mrd. NT$), seither stark gestiegen", 6, 10], ["ROIC", "37.3 % laut App-Daten, über 30 %", 15, 15], ["Schulden", "Netto-Cash: rund 3'200 Mrd. NT$ mehr Geld als Schulden", 10, 10], ["Bewertung vs. eigene Historie", "Daten fehlen: KGV heute 24.6, ein geprüfter eigener 5-Jahres-Schnitt liegt nicht vor. Halbe Punkte", 7, 15]];
+const T=[["Trend Woche (EMA 50/200)", "Kurs genau auf der EMA 50 (378.32 zu 377.77), klar über der EMA 200, EMA 50 über 200: Rücksetzer im Aufwärtstrend", 13, 20], ["Trend Tag (EMA 50/200)", "Kurs unter EMA 50 (397.40) und EMA 200 (391.19), die EMA 50 liegt aber noch über der EMA 200", 3, 10], ["Struktur (SMC)", "Bruch nach unten in Woche und Tag (tiefere Hochs und Tiefs). Erst ein möglicher doppelter Boden bei 318 bis 321 $, Kurs im Discount", 4, 20], ["RSI Tag/Woche", "Tag: kleine positive Divergenz (Tief 20.11. tiefer, RSI 28.3 statt 26.4) und Drehung aus der Überverkauft-Zone auf 49. Woche 46 neutral", 11, 15], ["A/D Tag/Woche", "Woche fällt deutlich mit dem Kurs, Tag fiel ebenfalls und dreht erst leicht", 4, 20], ["Smart Money", "Start 3. Keine gemeldeten Insider-Käufe, kein grosser Rückkauf", 3, 10], ["Saisonalität", "Dezember 60 %, Januar 68 %, Februar 55 % positive Jahre, im Schnitt klar positiv", 5, 5]];
+const FIN=[["2021", 1587.4, "–", "41.0 %", 23.01, 273.0, "–", "–"], ["2022", 2263.9, "+42.6 %", "49.5 %", 39.2, 527.9, "–", "–"], ["2023", 2161.7, "−4.5 %", "42.6 %", 32.34, 292.2, "–", "–"], ["2024", 2894.3, "+33.9 %", "45.7 %", 45.25, 870.2, "–", "–"], ["2025", 3809.1, "+31.6 %", "50.8 %", 66.25, 1002.6, "–", "–"], ["Letzte 12 Mt.", 4944.8, "+36.2 %", "–", 98.26, "–", "37.3 %", "24.6"]];
+const HALF=[["Q4 24", 868.5], ["Q1 25", 839.3], ["Q2 25", 933.8], ["Q3 25", 989.9], ["Q4 25", 1046.1], ["Q1 26", 1134.1], ["Q2 26", 1270.4], ["Q3 26", 1494.2]];
+const MARGIN=[["2021", 41.0], ["2022", 49.5], ["2023", 42.6], ["2024", 45.7], ["2025", 50.8], ["Q3 26", 58.7]];
+const SEAS=[6.0, 0.8, 2.2, 0.7, 1.5, -0.9, 0.1, -0.2, 5.2, 2.1, 6.4, 2.0];
+const SEASHIT=[68.0, 55.0, 61.0, 61.0, 55.0, 45.0, 55.0, 61.0, 76.0, 50.0, 80.0, 60.0];
+const MON=["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"];
+const W=`2024-11-25,184.66,158.47,114.94,55,225.5;2024-12-02,203.02,160.22,115.81,62,268.6;2024-12-09,200.99,161.82,116.66,61,309.5;2024-12-16,197.21,163.21,117.46,59,294.1;2024-12-23,201.63,164.71,118.3,61,275;2024-12-30,208.61,166.43,119.2,63,312.6;2025-01-06,208.37,168.08,120.09,63,279.7;2025-01-13,211.5,169.78,121,64,291.6;2025-01-20,221.88,171.82,122,68,313.2;2025-01-27,209.32,173.29,122.87,60,397.9;2025-02-03,206.12,174.58,123.7,58,402.3;2025-02-10,203.9,175.73,124.49,56,404.1;2025-02-17,198.24,176.61,125.23,53,375.4;2025-02-24,180.53,176.77,125.78,44,317.3;2025-03-09,174.09,176.66,126.26,41,333.1;2025-03-16,176.73,176.67,126.76,43,360.9;2025-03-23,165.25,176.22,127.14,38,300.9;2025-03-30,146.8,175.06,127.34,32,212.8;2025-04-06,157.08,174.36,127.64,38,334.7;2025-04-13,151.74,173.47,127.88,36,305.2;2025-04-20,165.1,173.14,128.25,43,377.7;2025-04-27,179.28,173.38,128.75,50,443.1;2025-05-04,176.52,173.51,129.23,49,455.4;2025-05-11,194.22,174.32,129.88,56,503.8;2025-05-18,191.98,175.01,130.49,55,494.2;2025-05-25,193.32,175.73,131.12,55,471.4;2025-06-01,205.18,176.89,131.86,60,514.6;2025-06-08,211.1,178.23,132.64,62,508.9;2025-06-15,209.51,179.45,133.41,61,478.1;2025-06-22,228.57,181.38,134.36,67,529.3;2025-06-29,234.8,183.47,135.36,69,555.1;2025-07-06,230.4,185.31,136.3,66,556;2025-07-13,240.4,187.48,137.34,69,579.6;2025-07-20,245.6,189.75,138.41,71,629.3;2025-07-27,235.21,191.54,139.38,64,598;2025-08-03,241.83,193.51,140.4,66,618.6;2025-08-10,238.88,195.29,141.38,65,594.2;2025-08-17,232.99,196.77,142.29,61,592.5;2025-08-24,230.87,198.1,143.17,60,544.5;2025-08-31,243.41,199.88,144.17,64,580.9;2025-09-07,259.33,202.21,145.31,69,615.5;2025-09-14,264.87,204.67,146.5,71,621.7;2025-09-21,273.36,207.36,147.77,73,606.5;2025-09-28,292.19,210.69,149.2,77,638.3;2025-10-05,280.66,213.43,150.51,70,564.8;2025-10-12,295.08,216.64,151.95,73,501.1;2025-10-19,294.96,219.71,153.37,73,506.9;2025-10-26,300.43,222.87,154.84,75,503.1;2025-11-03,286.5,225.37,156.15,66,474.4;2025-11-10,284.82,227.7,157.43,65,472.7;2025-11-17,275.06,229.56,158.6,60,447.1;2025-11-24,291.51,231.99,159.92,65,486.2;2025-12-01,294.72,234.45,161.26,66,500.1;2025-12-08,292.04,236.7,162.56,64,432.2;2025-12-15,288.95,238.75,163.82,63,454;2025-12-22,302.84,241.27,165.2,67,473;2025-12-29,319.61,244.34,166.74,72,505.3;2026-01-05,323.63,247.45,168.3,73,497.4;2026-01-12,342.4,251.17,170.03,77,536.7;2026-01-19,334.87,254.45,171.67,72,544.3;2026-01-26,330.56,257.44,173.25,69,502.2;2026-02-02,348.85,261.02,175,74,572.9;2026-02-09,366.36,265.15,176.9,77,612.7;2026-02-16,370.54,269.29,178.83,78,638.6;2026-02-23,374.58,273.42,180.78,78,620.4;2026-03-08,338.31,275.96,182.35,60,581.8;2026-03-15,329.24,278.05,183.81,57,537.9;2026-03-22,326.74,279.96,185.23,56,492.2;2026-03-29,339.04,282.28,186.76,59,518.2;2026-04-05,370.6,285.74,188.59,67,551.7;2026-04-12,370.5,289.06,190.4,67,545.2;2026-04-19,402.46,293.51,192.51,73,594.6;2026-04-26,397.67,297.6,194.55,71,586.2;2026-05-03,411.68,302.07,196.71,73,615.4;2026-05-10,404.35,306.08,198.78,70,616.7;2026-05-17,404.52,309.94,200.83,70,641.6;2026-05-24,418.45,314.2,202.99,73,633.4;2026-05-31,415.17,318.16,205.1,71,573.2;2026-06-07,423.93,322.3,207.28,73,582.1;2026-06-14,462.12,327.79,209.81,79,631.9;2026-06-21,432.35,331.89,212.03,67,590.2;2026-06-28,434.16,335.9,214.24,67,535.9;2026-07-05,434.11,339.75,216.43,67,498.4;2026-07-12,398.37,342.05,218.24,54,450.4;2026-07-19,403.41,344.45,220.08,56,404.2;2026-07-26,404.25,346.8,221.91,56,432.5;2026-08-02,420.04,349.67,223.88,60,465.3;2026-08-09,426.35,352.68,225.9,61,466.8;2026-08-16,418.95,355.28,227.82,59,456.6;2026-08-23,417.52,357.72,229.71,58,457.1;2026-08-30,428.91,360.51,231.69,61,494.8;2026-09-06,433.24,363.36,233.69,62,491.1;2026-09-13,434.67,366.16,235.69,63,549.9;2026-09-20,450.61,369.47,237.83,67,573.8;2026-09-27,472.78,373.52,240.17,72,613;2026-10-04,453.31,376.65,242.29,63,573;2026-10-11,412.61,378.06,243.99,50,517.9;2026-10-18,418.51,379.65,245.72,51,497.3;2026-10-25,406.13,380.69,247.32,48,457;2026-11-02,375.44,380.48,248.59,41,432.4;2026-11-09,398.73,381.2,250.09,47,433;2026-11-16,318.71,378.75,250.77,34,321.4;2026-11-23,353.34,377.75,251.79,41,319.8;2026-12-01,378.32,377.77,253.05,46,331.2`.split(";").map(r=>{const a=r.split(",");return [a[0],...a.slice(1).map(Number)]});
+const DD=`2025-11-18,277.91,282.14,240.22,84.2;2025-11-19,282.37,282.15,240.63,89.5;2025-11-20,277.5,281.97,241,75.8;2025-11-21,275.06,281.7,241.34,83.9;2025-11-24,284.64,281.81,241.77,96.6;2025-11-25,284.68,281.93,242.2,108.7;2025-11-26,289.96,282.24,242.67,107.2;2025-11-28,291.51,282.6,243.16,109.2;2025-12-01,287.68,282.8,243.6,110.2;2025-12-02,292.09,283.17,244.08,111.2;2025-12-03,295.45,283.65,244.6,118.7;2025-12-04,292.93,284.01,245.08,121.6;2025-12-05,294.72,284.43,245.57,115.3;2025-12-08,301.87,285.12,246.13,127.7;2025-12-09,303.41,285.83,246.7,134.4;2025-12-10,310.14,286.79,247.33,138.5;2025-12-11,304.85,287.5,247.9,148.7;2025-12-12,292.04,287.67,248.34,132.5;2025-12-15,287.74,287.68,248.74,121;2025-12-16,286.87,287.65,249.12,125.3;2025-12-17,276.96,287.23,249.39,113;2025-12-18,284.68,287.13,249.74,113.9;2025-12-19,288.95,287.2,250.13,112.5;2025-12-22,293.28,287.44,250.56,113.1;2025-12-23,296.95,287.81,251.02,117.6;2025-12-24,298.8,288.24,251.5,119.6;2025-12-26,302.84,288.81,252.01,123.6;2025-12-29,300.92,289.29,252.5,122.2;2025-12-30,299.58,289.69,252.97,116.4;2025-12-31,303.89,290.25,253.47,110.1;2026-01-02,319.61,291.4,254.13,121.2;2026-01-05,322.25,292.61,254.81,106.4;2026-01-06,327.43,293.97,255.53,101.3;2026-01-07,318.68,294.94,256.16,90;2026-01-08,318.01,295.85,256.77,84;2026-01-09,323.63,296.94,257.44,92;2026-01-12,331.77,298.3,258.18,101.1;2026-01-13,331.21,299.59,258.91,91.3;2026-01-14,327.11,300.67,259.58,90.3;2026-01-15,341.64,302.28,260.4,71.5;2026-01-16,342.4,303.85,261.22,57.4;2026-01-20,327.16,304.77,261.87,35.3;2026-01-21,326.12,305.6,262.51,20.4;2026-01-22,327.37,306.46,263.16,9.1;2026-01-23,334.87,307.57,263.87,11.8;2026-01-26,332.71,308.56,264.56,12;2026-01-27,338.34,309.73,265.29,13.4;2026-01-28,342.3,311,266.06,14.2;2026-01-29,339.55,312.12,266.79,20.6;2026-01-30,330.56,312.85,267.42,11.8;2026-02-02,341.36,313.96,268.16,19.6;2026-02-03,335.75,314.82,268.83,15.5;2026-02-04,325.74,315.25,269.4,9.6;2026-02-05,330.73,315.85,270.01,16.8;2026-02-06,348.85,317.15,270.79,31.6;2026-02-09,355.41,318.65,271.63,35.8;2026-02-10,361.91,320.34,272.53,40.5;2026-02-11,374.09,322.45,273.54,40.8;2026-02-12,368.1,324.24,274.48,50.7;2026-02-13,366.36,325.89,275.4,51.6;2026-02-17,364.2,327.4,276.28,57.6;2026-02-18,362.26,328.76,277.14,52.9;2026-02-19,360.39,330,277.97,53.5;2026-02-20,370.54,331.59,278.89,60.3;2026-02-23,370.04,333.1,279.79,60.5;2026-02-24,385.75,335.17,280.85,66.9;2026-02-25,387.73,337.23,281.91,67.7;2026-02-26,376.81,338.78,282.86,65.5;2026-02-27,374.58,340.18,283.77,69.9;2026-03-02,369.11,341.32,284.62,70.6;2026-03-03,353.13,341.78,285.3,80.2;2026-03-04,357.44,342.4,286.02,78.8;2026-03-05,353.86,342.84,286.69,83.4;2026-03-06,338.89,342.69,287.21,74.7;2026-03-09,348.7,342.93,287.82,92.3;2026-03-10,347.09,343.09,288.41,87.2;2026-03-11,354.56,343.54,289.07,89.4;2026-03-12,336.71,343.27,289.55,72.9;2026-03-13,338.31,343.08,290.03,64.3;2026-03-16,340.23,342.96,290.53,55.1;2026-03-17,345.98,343.08,291.08,64.4;2026-03-18,339.57,342.95,291.56,52.4;2026-03-19,338.79,342.78,292.03,65.5;2026-03-20,329.24,342.25,292.4,58;2026-03-23,338.45,342.1,292.86,61.1;2026-03-24,343.25,342.15,293.36,67.9;2026-03-25,347.75,342.37,293.9,70.6;2026-03-26,326.11,341.73,294.23,57.5;2026-03-27,326.74,341.14,294.55,60.7;2026-03-30,316.5,340.18,294.77,50.3;2026-03-31,337.95,340.09,295.2,67.8;2026-04-01,341.49,340.14,295.66,58.7;2026-04-02,339.04,340.1,296.09,64.1;2026-04-06,341.76,340.16,296.54,64.8;2026-04-07,345.32,340.37,297.03,71.4;2026-04-08,365.9,341.37,297.71,69.5;2026-04-09,365.49,342.31,298.39,72.1;2026-04-10,370.6,343.42,299.11,61.6;2026-04-13,369.57,344.45,299.81,64.5;2026-04-14,379.89,345.84,300.61,70.8;2026-04-15,375.1,346.99,301.35,64.7;2026-04-16,363.35,347.63,301.96,53.6;2026-04-17,370.5,348.52,302.65,54.1;2026-04-20,366.24,349.22,303.28,50.5;2026-04-21,368.08,349.96,303.92,51;2026-04-22,387.44,351.43,304.75,66.4;2026-04-23,382.66,352.65,305.53,67.1;2026-04-24,402.46,354.61,306.49,69.3;2026-04-27,404.98,356.58,307.47,63.5;2026-04-28,392.34,357.98,308.32,65.9;2026-04-29,393.83,359.39,309.17,70.7;2026-04-30,396.06,360.83,310.03,78.2;2026-05-01,397.67,362.27,310.91,77.5;2026-05-04,401.61,363.82,311.81,77.8;2026-05-05,394.41,365.02,312.63,67.1;2026-05-06,419.5,367.15,313.69,84.5;2026-05-07,414.15,369,314.69,84.7;2026-05-08,411.68,370.67,315.66,91;2026-05-11,404.54,372,316.54,95.8;2026-05-12,397.28,372.99,317.35,102.8;2026-05-13,399.8,374.04,318.17,106.2;2026-05-14,417.72,375.75,319.16,116.9;2026-05-15,404.35,376.87,320,116.9;2026-05-18,395.95,377.62,320.76,112.3;2026-05-19,392.61,378.21,321.47,113.6;2026-05-20,401.62,379.13,322.27,118;2026-05-21,407.15,380.23,323.12,120.5;2026-05-22,404.52,381.18,323.93,116.4;2026-05-26,412.32,382.4,324.81,113.3;2026-05-27,422.73,383.98,325.78,112.9;2026-05-28,424.86,385.59,326.77,118;2026-05-29,418.45,386.87,327.68,108.8;2026-06-01,435.63,388.79,328.75,108.4;2026-06-02,446.69,391.06,329.93,115.8;2026-06-03,436.69,392.85,330.99,108.4;2026-06-04,444.92,394.89,332.12,116.1;2026-06-05,415.17,395.68,332.95,100.8;2026-06-08,426.8,396.9,333.88,98.1;2026-06-09,427.92,398.12,334.82,106;2026-06-10,408.75,398.54,335.55,94.4;2026-06-11,421.07,399.42,336.41,105.7;2026-06-12,423.93,400.38,337.28,109.7;2026-06-15,441.4,401.99,338.31,118.4;2026-06-16,425.83,402.93,339.18,108.4;2026-06-17,432.15,404.07,340.11,98.5;2026-06-18,462.12,406.35,341.32,118.3;2026-06-22,467.67,408.75,342.58,110.5;2026-06-23,436.39,409.84,343.51,97;2026-06-24,440.83,411.05,344.48,101.6;2026-06-25,434.99,411.99,345.38,90.5;2026-06-26,432.35,412.79,346.25,100.5;2026-06-29,455.1,414.45,347.33,114.2;2026-06-30,477.57,416.92,348.63,127.6;2026-07-01,444.23,417.99,349.58,110.2;2026-07-02,434.16,418.63,350.42,97.1;2026-07-06,451.79,419.93,351.43,95.3;2026-07-07,432.57,420.42,352.23,91.8;2026-07-08,436.98,421.07,353.08,96.4;2026-07-09,436.96,421.7,353.91,86.1;2026-07-10,434.11,422.18,354.71,86.5;2026-07-13,421.58,422.16,355.38,74.2;2026-07-14,420.39,422.09,356.02,63.5;2026-07-15,419.48,421.99,356.65,62.9;2026-07-16,409.74,421.51,357.18,62.9;2026-07-17,398.37,420.6,357.59,69.7;2026-07-20,402.3,419.88,358.04,63.3;2026-07-21,424.61,420.07,358.7,79.1;2026-07-22,421.21,420.11,359.32,82.4;2026-07-23,415.58,419.94,359.88,80.6;2026-07-24,403.41,419.29,360.31,74;2026-07-27,399.09,418.5,360.7,75.9;2026-07-28,392.31,417.47,361.01,86.3;2026-07-29,374.67,415.79,361.15,69.1;2026-07-30,403.31,415.3,361.57,80.3;2026-07-31,404.25,414.87,361.99,74.4;2026-08-03,406.11,414.52,362.43,83.4;2026-08-04,417.17,414.63,362.98,86.8;2026-08-05,414,414.6,363.49,75.8;2026-08-06,418.2,414.74,364.03,78.8;2026-08-07,420.04,414.95,364.59,80.5;2026-08-10,418.47,415.09,365.12,74.6;2026-08-11,422.06,415.36,365.69,75.2;2026-08-12,429.15,415.9,366.32,72.2;2026-08-13,430.49,416.48,366.96,68.5;2026-08-14,426.35,416.86,367.55,67.6;2026-08-17,430.97,417.42,368.18,67;2026-08-18,413.41,417.26,368.63,61.4;2026-08-19,412.09,417.06,369.06,59;2026-08-20,416,417.01,369.53,65.4;2026-08-21,418.95,417.09,370.02,61;2026-08-24,410.12,416.82,370.42,61.8;2026-08-25,417.41,416.84,370.89,63.1;2026-08-26,417.69,416.87,371.36,63.4;2026-08-27,427.3,417.28,371.91,69.6;2026-08-28,417.52,417.29,372.37,61;2026-08-31,415.32,417.21,372.79,55.3;2026-09-01,414,417.09,373.2,52;2026-09-02,415.5,417.03,373.62,55.9;2026-09-03,417.01,417.03,374.06,63.3;2026-09-04,428.91,417.49,374.6,73.4;2026-09-08,439,418.34,375.24,73.4;2026-09-09,435.36,419,375.84,72.8;2026-09-10,428.03,419.36,376.36,72.3;2026-09-11,433.24,419.9,376.93,75.9;2026-09-14,418.01,419.83,377.34,68.4;2026-09-15,413.75,419.59,377.7,61.4;2026-09-16,417.72,419.52,378.1,64.4;2026-09-17,430.26,419.94,378.61,75.9;2026-09-18,434.67,420.51,379.17,88.1;2026-09-21,445.14,421.48,379.83,96.7;2026-09-22,452,422.68,380.55,106.3;2026-09-23,446.57,423.61,381.2,105.5;2026-09-24,451.15,424.69,381.9,111.4;2026-09-25,450.61,425.71,382.58,107.8;2026-09-28,452.88,426.78,383.28,112.6;2026-09-29,456.94,427.96,384.02,118.5;2026-09-30,456.19,429.07,384.73,112.9;2026-10-01,459.2,430.25,385.48,118.2;2026-10-02,472.78,431.92,386.34,124.4;2026-10-05,485.8,434.03,387.33,132;2026-10-06,482.3,435.92,388.28,126.7;2026-10-07,472.2,437.34,389.11,122.3;2026-10-08,457.99,438.15,389.8,116.4;2026-10-09,453.31,438.75,390.43,111.5;2026-10-12,444.35,438.97,390.97,102.6;2026-10-13,445.12,439.21,391.51,110.4;2026-10-14,430,438.85,391.89,100;2026-10-15,422.25,438.2,392.19,118.6;2026-10-16,412.61,437.19,392.39,108.2;2026-10-19,420.22,436.53,392.67,105.8;2026-10-20,425.08,436.08,392.99,111.9;2026-10-21,431.89,435.91,393.38,116.4;2026-10-22,412.35,434.99,393.57,106;2026-10-23,418.51,434.34,393.82,110.2;2026-10-26,424.37,433.95,394.12,112.1;2026-10-27,436.87,434.07,394.55,118.7;2026-10-28,439.51,434.28,394.99,121.3;2026-10-29,431.81,434.18,395.36,120.1;2026-10-30,406.13,433.08,395.47,112.9;2026-11-02,398.63,431.73,395.5,100.2;2026-11-03,404.8,430.68,395.59,97;2026-11-04,395.75,429.31,395.59,88.9;2026-11-05,353.1,426.32,395.17,51.4;2026-11-06,375.44,424.32,394.97,55.5;2026-11-09,388.62,422.92,394.91,58.3;2026-11-10,396.48,421.89,394.93,64.5;2026-11-11,413.35,421.55,395.11,68.7;2026-11-12,405.49,420.92,395.21,72.1;2026-11-13,398.73,420.05,395.25,70.7;2026-11-16,373.45,418.22,395.03,54.1;2026-11-17,359.69,415.93,394.68,44.8;2026-11-18,362.62,413.84,394.36,44.4;2026-11-19,352.09,411.42,393.94,27.8;2026-11-20,318.71,407.78,393.19,-8.8;2026-11-23,363.6,406.05,392.9,-35.6;2026-11-24,349.2,403.82,392.46,-34.1;2026-11-25,342.34,401.41,391.96,-13;2026-11-27,353.34,399.52,391.58,-5.5;2026-11-30,365.37,398.18,391.32,-9.9;2026-12-01,378.32,397.4,391.19,1.5`.split(";").map(r=>{const a=r.split(",");return [a[0],...a.slice(1).map(Number)]});
+
+const fmtN=(v,d=2)=>v.toLocaleString("de-CH",{minimumFractionDigits:d,maximumFractionDigits:d});
+const fmtD=s=>{const [y,m,d]=s.split("-");return d+"."+m+"."+y.slice(2)};
+const NS="http://www.w3.org/2000/svg";
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+
+function scoreTable(id,rows){
+  let tot=0,max=0;
+  const html='<thead><tr><th>Kriterium</th><th>Stand</th><th class="num">Punkte</th><th style="width:22%"></th></tr></thead><tbody>'+rows.map(r=>{tot+=r[2];max+=r[3];const p=r[2]/r[3];const c=p>=.75?"var(--good)":p>=.45?"var(--warn)":"var(--bad)";
+    return `<tr><td>${r[0]}</td><td class="muted">${r[1]}</td><td class="num">${r[2]} / ${r[3]}</td><td><div class="bar"><i style="width:${p*100}%;background:${c}"></i></div></td></tr>`}).join("")+`<tr class="total"><td>Total</td><td></td><td class="num">${tot} / ${max}</td><td></td></tr></tbody>`;
+  document.getElementById(id).innerHTML=html;return tot;
+}
+const qs=scoreTable("q-tbl",Q), ts=scoreTable("t-tbl",T);
+document.getElementById("q-val").textContent=qs;document.getElementById("t-val").textContent=ts;
+document.getElementById("q-pin").style.left=qs+"%";document.getElementById("t-pin").style.left=ts+"%";
+
+document.getElementById("fin-rows").innerHTML=FIN.map(r=>`<tr><td>${r[0]}</td><td class="num">${r[1].toLocaleString("de-CH")}</td><td class="num">${r[2]}</td><td class="num">${r[3]}</td><td class="num">${fmtN(r[4])}</td><td class="num">${r[5].toLocaleString("de-CH")}</td><td class="num">${r[6]}</td><td class="num">${r[7]}</td></tr>`).join("");
+
+/* generic line chart */
+function lineChart(host,{dates,series,bands=[],yFmt=v=>fmtN(v),h=300,zero=false,refs=[],pad}){
+  const W_=800,H=h,m={t:12,r:56,b:28,l:8};
+  const all=series.flatMap(s=>s.values).concat(bands.flatMap(b=>[b.from,b.to])).concat(refs.map(r=>r.v));
+  if(zero)all.push(0);
+  let lo=Math.min(...all),hi=Math.max(...all);const sp=(hi-lo)||1;lo-=sp*.06;hi+=sp*.06;
+  if(pad){lo=pad[0];hi=pad[1]}
+  const n=dates.length,x=i=>m.l+i*(W_-m.l-m.r)/(n-1),y=v=>m.t+(hi-v)*(H-m.t-m.b)/(hi-lo);
+  const svg=el("svg",{viewBox:`0 0 ${W_} ${H}`,role:"img"});
+  // grid
+  const steps=5;for(let k=0;k<=steps;k++){const v=lo+(hi-lo)*k/steps;el("line",{x1:m.l,x2:W_-m.r,y1:y(v),y2:y(v),stroke:"var(--grid)","stroke-width":1},svg);
+    const t=el("text",{x:W_-m.r+6,y:y(v)+4,"font-size":11,fill:"var(--muted)","font-family":"IBM Plex Mono, monospace"},svg);t.textContent=yFmt(v)}
+  bands.forEach(b=>{el("rect",{x:m.l,width:W_-m.l-m.r,y:y(Math.max(b.from,b.to)),height:Math.abs(y(b.from)-y(b.to)),fill:b.type==="res"?"var(--zone-res)":"var(--zone-sup)"},svg)});
+  refs.forEach(r=>{el("line",{x1:m.l,x2:W_-m.r,y1:y(r.v),y2:y(r.v),stroke:"var(--muted)","stroke-dasharray":"4 4","stroke-width":1},svg);
+    const t=el("text",{x:m.l+4,y:y(r.v)-4,"font-size":11,fill:"var(--muted)"},svg);t.textContent=r.label});
+  if(zero)el("line",{x1:m.l,x2:W_-m.r,y1:y(0),y2:y(0),stroke:"var(--muted)","stroke-width":1},svg);
+  // x labels
+  const every=Math.ceil(n/6);for(let i=0;i<n;i+=every){const t=el("text",{x:x(i),y:H-8,"font-size":11,fill:"var(--muted)","text-anchor":"middle","font-family":"IBM Plex Mono, monospace"},svg);const d=dates[i];t.textContent=d.slice(5,7)+"/"+d.slice(2,4)}
+  series.forEach(s=>{const dpath=s.values.map((v,i)=>(i?"L":"M")+x(i).toFixed(1)+","+y(v).toFixed(1)).join("");
+    el("path",{d:dpath,fill:"none",stroke:s.color,"stroke-width":s.w||2,"stroke-linejoin":"round","stroke-linecap":"round"},svg);
+    const lv=s.values[n-1];el("circle",{cx:x(n-1),cy:y(lv),r:3.5,fill:s.color,stroke:"var(--surface)","stroke-width":2},svg)});
+  // hover
+  const cross=el("line",{y1:m.t,y2:H-m.b,stroke:"var(--muted)","stroke-width":1,opacity:0},svg);
+  const ov=el("rect",{x:m.l,y:m.t,width:W_-m.l-m.r,height:H-m.t-m.b,fill:"transparent"},svg);
+  host.appendChild(svg);
+  const tip=document.createElement("div");tip.className="tip";tip.hidden=true;host.appendChild(tip);
+  function move(ev){const r=svg.getBoundingClientRect();const px=(ev.clientX-r.left)*W_/r.width;let i=Math.round((px-m.l)/((W_-m.l-m.r)/(n-1)));i=Math.max(0,Math.min(n-1,i));
+    cross.setAttribute("x1",x(i));cross.setAttribute("x2",x(i));cross.setAttribute("opacity",1);
+    tip.innerHTML=`<div class="d">${fmtD(dates[i])}</div>`+series.map(s=>`<div><i class="sw" style="background:${s.color}"></i> ${s.name}: <b>${yFmt(s.values[i])}</b></div>`).join("");
+    tip.hidden=false;const hx=x(i)*r.width/W_;tip.style.left=Math.min(Math.max(0,hx+12),r.width-tip.offsetWidth)+"px";tip.style.top="8px"}
+  ov.addEventListener("pointermove",move);ov.addEventListener("pointerleave",()=>{tip.hidden=true;cross.setAttribute("opacity",0)});
+}
+function barChart(host,{labels,values,fmt,h=220,color,neg,tipExtra}){
+  const W_=800,H=h,m={t:18,r:8,b:28,l:8};
+  const hi=Math.max(0,...values),lo=Math.min(0,...values);const lo2=lo<0?lo*1.15:lo,hi2=hi*1.15||1;
+  const y=v=>m.t+(hi2-v)*(H-m.t-m.b)/(hi2-lo2);const n=values.length,bw=(W_-m.l-m.r)/n;
+  const svg=el("svg",{viewBox:`0 0 ${W_} ${H}`,role:"img"});
+  el("line",{x1:m.l,x2:W_-m.r,y1:y(0),y2:y(0),stroke:"var(--muted)","stroke-width":1},svg);
+  const tip=document.createElement("div");tip.className="tip";tip.hidden=true;
+  values.forEach((v,i)=>{const x0=m.l+i*bw+bw*.18,w=bw*.64,y0=y(Math.max(v,0)),hh=Math.max(1,Math.abs(y(v)-y(0)));
+    const r=el("rect",{x:x0,y:y0,width:w,height:hh,rx:4,fill:v<0?(neg||"var(--s2)"):(color||"var(--s1)")},svg);
+    const t=el("text",{x:x0+w/2,y:v<0?y(v)+13:y0-5,"font-size":11.5,fill:"var(--ink)","text-anchor":"middle","font-family":"IBM Plex Mono, monospace"},svg);t.textContent=fmt(v);
+    const l=el("text",{x:x0+w/2,y:H-8,"font-size":11.5,fill:"var(--muted)","text-anchor":"middle"},svg);l.textContent=labels[i];
+    const hit=el("rect",{x:m.l+i*bw,y:m.t,width:bw,height:H-m.t-m.b,fill:"transparent"},svg);
+    hit.addEventListener("pointerenter",()=>{tip.innerHTML=`<div class="d">${labels[i]}</div><b>${fmt(v)}</b>${tipExtra?tipExtra(i):""}`;tip.hidden=false;const R=svg.getBoundingClientRect();tip.style.left=Math.min((m.l+i*bw)*R.width/W_,R.width-tip.offsetWidth)+"px";tip.style.top="0px"});
+    hit.addEventListener("pointerleave",()=>tip.hidden=true)});
+  host.appendChild(svg);host.appendChild(tip);
+}
+barChart(document.getElementById("c-rev"),{labels:HALF.map(r=>r[0]),values:HALF.map(r=>r[1]),fmt:v=>fmtN(v,0),h:200});
+barChart(document.getElementById("c-margin"),{labels:MARGIN.map(r=>r[0]),values:MARGIN.map(r=>r[1]),fmt:v=>fmtN(v,1)+" %",h:200});
+barChart(document.getElementById("c-seas"),{labels:MON,values:SEAS,fmt:v=>(v>0?"+":"")+fmtN(v,1),h:220,tipExtra:i=>`<div>${SEASHIT[i]} % der Jahre positiv</div>`});
+const BANDS=[{"from": 398.4, "to": 434.7, "type": "res"}, {"from": 386.9, "to": 397.4, "type": "res"}, {"from": 318.5, "to": 331.9, "type": "sup"}, {"from": 273.4, "to": 302.8, "type": "sup"}], REFS=[{"v": 386.9, "label": "Trigger 386.90"}];
+const wd=W.map(r=>r[0]);
+lineChart(document.getElementById("c-week"),{dates:wd,series:[{name:"Kurs",values:W.map(r=>r[1]),color:"var(--s1)",w:2.5},{name:"EMA 50",values:W.map(r=>r[2]),color:"var(--s2)"},{name:"EMA 200",values:W.map(r=>r[3]),color:"var(--s3)"}],bands:BANDS,yFmt:v=>fmtN(v,0),h:320});
+lineChart(document.getElementById("c-adw"),{dates:wd,series:[{name:"A/D Woche",values:W.map(r=>r[5]),color:"var(--s1)"}],yFmt:v=>fmtN(v,0),h:220,zero:true});
+lineChart(document.getElementById("c-rsiw"),{dates:wd,series:[{name:"RSI Woche",values:W.map(r=>r[4]),color:"var(--s1)"}],yFmt:v=>fmtN(v,0),h:220,refs:[{v:70,label:"70 überkauft"},{v:30,label:"30 überverkauft"}],pad:[10,90]});
+const dd=DD.map(r=>r[0]);
+lineChart(document.getElementById("c-day"),{dates:dd,series:[{name:"Kurs",values:DD.map(r=>r[1]),color:"var(--s1)",w:2.5},{name:"EMA 50",values:DD.map(r=>r[2]),color:"var(--s2)"},{name:"EMA 200",values:DD.map(r=>r[3]),color:"var(--s3)"}],bands:BANDS,refs:REFS,yFmt:v=>fmtN(v,0),h:260});
+lineChart(document.getElementById("c-add"),{dates:dd,series:[{name:"A/D Tag",values:DD.map(r=>r[4]),color:"var(--s1)"}],yFmt:v=>fmtN(v,0),h:260,zero:true});
+</script>

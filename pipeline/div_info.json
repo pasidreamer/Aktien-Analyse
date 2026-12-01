@@ -958,5 +958,63 @@
   "abstand_tage": 21,
   "betrag": 0.25,
   "system": "US-Quartalsdividende: 4 gleich hohe Zahlungen pro Jahr. Im Mai 2026 von 0.01 $ auf 0.25 $ pro Quartal erhöht. Die Dividende ist klein (0.6 %), NVIDIA gibt das meiste Geld über Aktienrückkäufe zurück. In USD, 15 % US-Quellensteuer mit W-8BEN."
+ },
+ "TSM": {
+  "pro_jahr": 4,
+  "rhythmus": "quartalsweise",
+  "ex_monate": [
+   3,
+   6,
+   9,
+   12
+  ],
+  "zahl_monate": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "zahl_text": "jeweils rund drei bis vier Wochen nach dem Ex-Tag, im Januar, April, Juli und Oktober (nächste: Ex-Tag ADR 10.12.2026, Zahltag 7.1.2027; davor Ex-Tag 16.9.2026, Zahltag 8.10.2026)",
+  "abstand_tage": 28,
+  "betrag": 1.11,
+  "system": "Taiwanisches Quartalssystem: Der Verwaltungsrat beschliesst jede Quartalsdividende einzeln in Taiwan-Dollar. Für das 1. und 2. Quartal 2026 je 7.00 NT$ pro Aktie, also 35 NT$ pro ADR (1 ADR = 5 Aktien). Für ADR-Halter in Dollar umgerechnet, zuletzt rund 1.11 $ pro ADR. Der Dollar-Betrag schwankt mit dem Wechselkurs. Ausländische Aktionäre können neu eine Auszahlung in Dollar wählen.",
+  "form": "Bar in US-Dollar aufs Konto (ADR an der NYSE). Taiwan zieht auf Dividenden an Ausländer Quellensteuer ab. Wie viel davon du in der Schweiz anrechnen oder zurückfordern kannst, mit Saxo oder dem Steueramt prüfen."
+ },
+ "TKO": {
+  "pro_jahr": 4,
+  "rhythmus": "quartalsweise",
+  "ex_monate": [
+   3,
+   6,
+   9,
+   12
+  ],
+  "zahl_monate": [
+   3,
+   6,
+   9,
+   12
+  ],
+  "zahl_text": "jeweils Ende März, Juni, September und Dezember (2026: 31.3., 30.6., 30.9.)",
+  "abstand_tage": 14,
+  "betrag": 0.79,
+  "system": "US-Quartalsdividende: 4 Zahlungen pro Jahr, 2026 je 0.78 bis 0.79 $ (2025 zusammen 2.30 $). Stichtag jeweils Mitte Monat (z. B. 16.3.2026), Zahltag Ende Monat. Die Dividende bezahlt nur die Börsenfirma an die Klasse-A-Aktionäre.",
+  "form": "Bar in US-Dollar aufs Konto. Die USA ziehen mit dem Formular W-8BEN 15 % Quellensteuer ab, die du über die Schweizer Steuererklärung anrechnen lassen kannst (Formular DA-1)."
+ },
+ "ABBN": {
+  "pro_jahr": 1,
+  "rhythmus": "jährlich",
+  "ex_monate": [
+   3
+  ],
+  "zahl_monate": [
+   3
+  ],
+  "zahl_text": "Ende März, wenige Tage nach der Generalversammlung (2026: Generalversammlung 19.3., Ex-Tag 23.3., Zahltag 25.3.)",
+  "abstand_tage": 2,
+  "betrag": 0.94,
+  "system": "Schweizer System: eine Dividende pro Jahr in Franken, beschlossen an der Generalversammlung im März und wenige Tage später ausbezahlt. ABB schüttet rund 43 % des Gewinns aus und erhöht die Dividende jedes Jahr leicht (2021: 0.80 CHF, 2026: 0.94 CHF).",
+  "form": "Bar in Franken aufs Konto. Auf Schweizer Dividenden werden 35 % Verrechnungssteuer abgezogen, die du als Person mit Wohnsitz in der Schweiz mit der Steuererklärung zurückbekommst. Ob ein Teil aus Kapitaleinlagereserven (ohne Verrechnungssteuer) kommt, ist nicht bestätigt: in der Einladung zur Generalversammlung prüfen.",
+  "serie": "Seit 2021 jedes Jahr erhöht (0.80, 0.82, 0.84, 0.87, 0.90, 0.94 CHF)."
  }
 }

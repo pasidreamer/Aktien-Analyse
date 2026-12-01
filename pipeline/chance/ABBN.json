@@ -1,0 +1,47 @@
+{
+ "ticker": "ABBN",
+ "stand": "2026-12-01",
+ "sorgen": [
+  "Die Aktie fiel vom Allzeithoch 89.14 CHF (22.6.2026) bis auf 63.34 CHF (25.11.2026), rund 29 % tiefer.",
+  "Rund die Hälfte der Elektrifizierungs-Aufträge kommt laut Analysten von Rechenzentren. Die Börse zweifelt, ob die KI-Firmen ihre riesigen Investitionen weiter bezahlen können. Am 20.10.2026 fiel ABB trotz 40 % mehr Aufträgen um rund 5 %.",
+  "Steigende Zinsen machen teure Aktien weniger attraktiv. ABB ist mit einem KGV von rund 30 deutlich teurer als im eigenen Schnitt (23).",
+  "Viele Umbauten gleichzeitig: Robotik-Verkauf an SoftBank, geplanter Kauf von Rotork für rund 5.5 Mrd. $, Gemeinschaftsfirma mit Mitsubishi Electric."
+ ],
+ "sorgen_art": "stimmung",
+ "sorgen_art_text": "Aufträge, Umsatz, Marge und Free Cashflow sind auf Rekord. Gefallen ist vor allem das Vertrauen, dass der Rechenzentrums-Boom anhält.",
+ "aufloeser": [
+  {"was": "Zahlen zum 4. Quartal 2026: Bleiben die Aufträge über dem Umsatz (Book-to-Bill über 1)? Ausblick 2027 und Dividendenvorschlag", "wann": "28.1.2027"},
+  {"was": "Abschluss des Robotik-Verkaufs an SoftBank (5.375 Mrd. $) und Verwendung des Geldes (Rückkäufe, Schuldenabbau)", "wann": "offen, geplant war Mitte bis Ende 2026"},
+  {"was": "Investitionspläne der grossen Cloud-Firmen für 2027 (Microsoft, Alphabet, Amazon, Meta)", "wann": "Zahlen Ende Januar und Anfang Februar 2027"},
+  {"was": "Generalversammlung mit Dividende", "wann": "März 2027"}
+ ],
+ "schub_stufe": "stark",
+ "schub_treiber": [
+  {"titel": "Rekord-Auftragsbestand", "text": "Im 3. Quartal 2026 kamen 12.1 Mrd. $ Aufträge herein (+40 %), aber nur 9.7 Mrd. $ Umsatz (+14 %). Auf 1 $ Umsatz kamen 1.24 $ neue Bestellungen. Diese Aufträge werden in den nächsten Quartalen zu Umsatz.", "wann": "2027"},
+  {"titel": "Strom für Rechenzentren und Netze", "text": "Die Aufträge aus Rechenzentren sind im 3. Quartal um einen dreistelligen Prozentsatz gewachsen. Dazu kommen der Ausbau der Stromnetze, Elektroautos und Wärmepumpen. Electrification brachte rund 90 % des zusätzlichen Auftragsvolumens.", "wann": "2026 bis 2028"},
+  {"titel": "Marge steigt weiter", "text": "Die operative Marge (EBITA) lag im 3. Quartal bei 20.8 %. ABB will sie 2026 um mindestens 2.7 Prozentpunkte steigern. Mehr Umsatz mit gleich vielen Fabriken hebt den Gewinn stärker als den Umsatz.", "wann": "2026 und 2027"}
+ ],
+ "schub_beweis": "Achte am 28.1.2027 auf das vergleichbare Umsatzwachstum (Ziel um 14 %) und darauf, ob Book-to-Bill über 1 bleibt. Sinken die Aufträge aus Rechenzentren, wäre der Schub kleiner als gedacht.",
+ "szenario": "Bleibt die Nachfrage nach Strom-Technik hoch, wird der Rekord-Auftragsbestand 2027 zu Umsatz und Gewinn, und die Aktie könnte an ihr altes Hoch zurückkehren, ähnlich wie Elektrifizierungs-Aktien nach früheren Rücksetzern. Das grösste Risiko: Die KI-Firmen bremsen ihre Investitionen. Dann fallen die Aufträge, und die hohe Bewertung (KGV rund 30) bietet wenig Schutz.",
+ "ereignis": {
+  "titel": "Rücksetzer bei Rekord-Aufträgen, Zahlen am 28.1.2027",
+  "art": "buy_the_dip",
+  "termine": [
+   {"was": "Zahlen 4. Quartal und Jahr 2026", "wann": "28.1.2027"},
+   {"was": "Generalversammlung mit Dividende", "wann": "März 2027"}
+  ],
+  "text": "ABB ist rund 22 bis 29 % unter dem Hoch, obwohl die Firma Rekordzahlen meldet. Das ist der klassische Fall für Buy the Dip: Rücksetzer bei einer intakten Firma. Aber Achtung: Am 20.10. fiel die Aktie gerade an einem Tag mit Rekordzahlen. Das zeigt, dass die Börse heute nicht auf das Quartal schaut, sondern auf die Frage, ob der Rechenzentrums-Boom 2027 anhält. Vor dem 28.1.2027 kann sich der Kurs schnell um 5 % oder mehr bewegen, in beide Richtungen.",
+  "vorgehen": [
+   {"titel": "Abwarten", "text": "Bis ein Tagesschluss über 71.24 CHF (letztes tieferes Hoch) zeigt, dass die Käufer zurück sind. Sicherer, aber teurer."},
+   {"titel": "Kauf in Kaufzone 1", "text": "Zwischen 61.50 und 63.40 CHF, mit klarer Regel: Schliesst eine Woche unter 61.50 CHF, ist die Idee falsch. Nächste Haltestellen wären dann 57.00 bis 59.70 CHF (Seitwärtsphase Dezember 2025) und 54.80 CHF (Wochen-EMA 200)."},
+   {"titel": "In Tranchen", "text": "Nicht alles vor den Zahlen kaufen. Zum Beispiel ein Teil in der Kaufzone, der Rest nach dem 28.1.2027, wenn Aufträge und Ausblick bekannt sind."}
+  ]
+ },
+ "quellen": [
+  {"titel": "ABB: Zahlen 3. Quartal 2026 (20.10.2026)", "url": "https://www.abb.com/global/en/news/139696/q3-2026-results"},
+  {"titel": "Börsen-Zeitung: KI-Ängste erfassen auch ABB-Aktionäre", "url": "https://www.boersen-zeitung.de/unternehmen-branchen/ki-aengste-erfassen-auch-abb-aktionaere"},
+  {"titel": "cash.ch: Ehemaliger SMI-Spitzenreiter fällt immer tiefer", "url": "https://www.cash.ch/news/top-news/schweizer-aktie-der-woche-ehemaliger-smi-spitzenreiter-fallt-immer-tiefer-979173"},
+  {"titel": "ABB: Verkauf der Robotik an SoftBank (8.10.2025)", "url": "https://new.abb.com/news/detail/129685/abb-to-divest-robotics-division-to-softbank-group"},
+  {"titel": "StockAnalysis: ABBN Statistik", "url": "https://stockanalysis.com/quote/swx/ABBN/statistics/"}
+ ]
+}

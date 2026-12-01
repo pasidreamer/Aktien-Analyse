@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ABB Aktien-Check</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#F3F5F7; --surface:#FFFFFF; --ink:#141B24; --muted:#5A6573; --line:#DDE2E8; --grid:#E9EDF1;
+  --accent:#2F45B5; --accent-soft:#E6E9F8; --chip:#EBEEF2;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a;
+  --good:#1D7A4B; --good-bg:#E3F3EA; --warn:#9A6200; --warn-bg:#FBF0DC; --bad:#B2362A; --bad-bg:#FBE6E3;
+  --zone-sup:rgba(29,122,75,.10); --zone-res:rgba(178,54,42,.09);
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#10151C; --surface:#18202A; --ink:#E8ECF1; --muted:#9AA6B4; --line:#2A3441; --grid:#232C38;
+    --accent:#8C9DF2; --accent-soft:#252E52; --chip:#222B37;
+    --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+    --good:#6FD39B; --good-bg:#16342A; --warn:#F0BC5E; --warn-bg:#3A2C12; --bad:#F2897D; --bad-bg:#3E1D1A;
+    --zone-sup:rgba(111,211,155,.12); --zone-res:rgba(242,137,125,.11);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#10151C; --surface:#18202A; --ink:#E8ECF1; --muted:#9AA6B4; --line:#2A3441; --grid:#232C38;
+  --accent:#8C9DF2; --accent-soft:#252E52; --chip:#222B37;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+  --good:#6FD39B; --good-bg:#16342A; --warn:#F0BC5E; --warn-bg:#3A2C12; --bad:#F2897D; --bad-bg:#3E1D1A;
+  --zone-sup:rgba(111,211,155,.12); --zone-res:rgba(242,137,125,.11);
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55;padding-inline:16px;padding-block:24px 56px}
+.wrap{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:32px}
+h1,h2,h3{font-family:var(--display);font-stretch:85%;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,7vw,48px);font-weight:800;line-height:1}
+h2{font-size:24px;font-weight:700}
+h3{font-size:17px;font-weight:700;font-stretch:95%}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.muted{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+section{display:flex;flex-direction:column;gap:14px}
+.lead{max-width:68ch;color:var(--muted)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:stretch}
+.hero .id{display:flex;flex-direction:column;gap:10px;justify-content:space-between}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price b{font-family:var(--display);font-size:34px;font-weight:700}
+.meta{font-size:13px;color:var(--muted)}
+.verdict{font-size:15px;padding:12px 14px;border-radius:10px;background:var(--chip)}
+.scales{display:flex;flex-direction:column;gap:18px}
+.scale-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.scale-h span{font-size:13px;color:var(--muted)}
+.scale-h b{font-family:var(--display);font-size:28px;line-height:1}
+.track{position:relative;height:12px;border-radius:6px;background:linear-gradient(90deg,#C8412F 0%,#E0892F 30%,#E3B63A 50%,#8BBF4B 68%,#2E9A5B 100%);margin-top:8px}
+.pin{position:absolute;top:-5px;width:4px;height:22px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 2px var(--surface);transform:translateX(-2px)}
+.ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-family:var(--mono);margin-top:6px}
+.state{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;margin-top:8px}
+.st-good{background:var(--good-bg);color:var(--good)}
+.st-warn{background:var(--warn-bg);color:var(--warn)}
+.st-bad{background:var(--bad-bg);color:var(--bad)}
+/* tables */
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;color:var(--muted);font-weight:500;font-family:var(--mono);text-transform:uppercase;letter-spacing:.05em}
+td.num,th.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.total td{font-weight:700;border-bottom:none}
+.pts{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:6px;border-radius:3px;background:var(--chip);min-width:60px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:3px}
+/* grids */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;border-left:4px solid var(--line)}
+.kpi.g{border-left-color:var(--good)}.kpi.w{border-left-color:var(--warn)}.kpi.b{border-left-color:var(--bad)}
+.kpi span{font-size:12px;color:var(--muted)}
+.kpi b{font-family:var(--mono);font-size:19px;font-weight:500;font-variant-numeric:tabular-nums}
+.kpi em{font-style:normal;font-size:12.5px;color:var(--muted)}
+/* charts */
+.chart{position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:3px;border-radius:2px;display:inline-block}
+.swb{width:12px;height:10px;border-radius:2px;display:inline-block}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12.5px;box-shadow:0 4px 14px rgba(0,0,0,.12);white-space:nowrap;z-index:2}
+.tip b{font-family:var(--mono);font-weight:500}
+.tip .d{font-family:var(--mono);color:var(--muted);font-size:11.5px}
+.note{font-size:13.5px;color:var(--muted)}
+ul.clean{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.pro li::marker{color:var(--good)} .con li::marker{color:var(--bad)}
+.zones{display:flex;flex-direction:column;gap:8px}
+.zone{display:grid;grid-template-columns:120px 1fr;gap:10px;align-items:baseline;padding:10px 12px;border-radius:10px;background:var(--chip);font-size:14px}
+.zone b{font-family:var(--mono);font-weight:500}
+.zone.r{border-left:4px solid var(--bad)} .zone.s{border-left:4px solid var(--good)} .zone.t{border-left:4px solid var(--accent)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px;color:var(--muted);max-width:70ch}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+footer{font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:6px;max-width:80ch}
+footer a{color:var(--accent)}
+@media (max-width:760px){.hero,.two{grid-template-columns:1fr}.zone{grid-template-columns:1fr;gap:2px}}
+</style>
+
+<a href="../index.html#/aktie/ABBN" style="display:inline-block;margin:max(12px,env(safe-area-inset-top)) 0 0 16px;background:#1f3a5f;color:#fff;font:600 14px system-ui;padding:8px 12px;border-radius:20px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.25)">Zurück zur App</a>
+<div class="wrap">
+
+<header class="hero">
+  <div class="card id">
+    <div>
+      <div class="eyebrow">Aktien-Check · 1.12.2026</div>
+      <h1>ABB</h1>
+      <p class="meta">ABB Ltd · SIX Swiss Exchange: ABBN · Elektrifizierung (Schalter, Stromverteilung, Rechenzentren) und Automation (Antriebe, Prozessleittechnik) · Zürich, Schweiz</p>
+    </div>
+    <div class="price"><b>69.22 CHF</b><span class="meta">Schluss 1.12.2026 · 52 Wochen: 56.50 – 89.14 CHF · Allzeithoch: 89.14 CHF am 22.6.2026</span></div>
+    <p class="verdict"><b>Kurz gesagt:</b> ABB baut Technik, mit der Strom verteilt, geschaltet und gesteuert wird, von Fabriken bis zu Rechenzentren. Das Geschäft läuft so gut wie nie: Im 3. Quartal 2026 stiegen die Aufträge um 40 % auf den Rekord von 12.1 Mrd. $, der Umsatz um 14 % auf 9.7 Mrd. $, die Marge (operatives EBITA) auf 20.8 %. Trotzdem fiel die Aktie vom Allzeithoch 89.14 CHF (22.6.2026) bis auf 63.34 CHF (25.11.), rund 29 % tiefer. Grund ist vor allem Stimmung: Die Börse zweifelt, ob der Bau-Boom bei KI-Rechenzentren anhält, dazu kommen höhere Zinsen. Qualität grün (76): starke Marge, hohe Kapitalrendite, kaum Schulden, aber teuer im Vergleich zur eigenen Geschichte. Timing orange (39): Im Tageschart fallen Hochs und Tiefs, die Käufer fehlen noch. Nächste Zahlen am 28.1.2027. Keine Anlageberatung.</p>
+  </div>
+  <div class="card scales">
+    <div>
+      <div class="scale-h"><span>Qualität · Ist die Firma kaufenswert?</span><b id="q-val">76</b></div>
+      <div class="track"><i class="pin" id="q-pin"></i></div>
+      <div class="ticks"><span>0</span><span>30</span><span>45</span><span>60</span><span>75</span><span>100</span></div>
+      <span class="state st-good">● Stark: Fundament intakt</span>
+    </div>
+    <div>
+      <div class="scale-h"><span>Timing · Ist jetzt der Zeitpunkt?</span><b id="t-val">39</b></div>
+      <div class="track"><i class="pin" id="t-pin"></i></div>
+      <div class="ticks"><span>0</span><span>30</span><span>45</span><span>60</span><span>75</span><span>100</span></div>
+      <span class="state st-warn">▲ Beobachten: Trigger noch nicht erreicht</span>
+    </div>
+    <p class="note">Skala: unter 30 rot · 30–45 orange · 45–60 gelb · 60–75 hellgrün · ab 75 grün. Beide Werte setzen sich aus festen Kriterien zusammen, siehe unten.</p>
+  </div>
+</header>
+
+<section>
+  <h2>Was die Firma macht</h2>
+  <p class="lead">ABB entstand 1988 aus der Fusion der schwedischen ASEA und der Schweizer BBC (Brown, Boveri & Cie.). Sitz ist Zürich, die Aktie ist an der SIX (in CHF) und in Stockholm (in SEK) kotiert. ABB berichtet seine Zahlen in US-Dollar. Heute gibt es drei grosse Bereiche: <b>Electrification</b> (Schalter, Stromverteiler, Ladestationen, Technik für Gebäude und Rechenzentren), das grösste und am schnellsten wachsende Geschäft. <b>Motion</b> (Elektromotoren und Antriebe, auch für Bahnen). <b>Process Automation</b> (Leittechnik für Chemie, Energie, Bergbau und Schiffe). Die Robotik verkauft ABB an die japanische SoftBank für 5.375 Mrd. $ (angekündigt am 8.10.2025, Abschluss war für Mitte bis Ende 2026 geplant). 2026 hat ABB zudem ein Kaufangebot für die britische Ventil-Firma Rotork gemacht, rund 5.5 Mrd. $ (503 Pence pro Aktie, Abschluss bei Redaktion nicht bestätigt), und mit Mitsubishi Electric ein Gemeinschaftsunternehmen gegründet (ABB hält 51 %). Seit 1.2.2026 ist Christian Nilsson Finanzchef.</p>
+  <p class="lead">Von April bis Juni 2026 stieg ABB von rund 62 auf 89.14 CHF. Treiber waren Rechenzentren für KI: Diese brauchen sehr viel Strom und damit Schalter, Verteiler und Kühltechnik. Im 1. Quartal kamen 32 % mehr Aufträge, im 2. Quartal 30 % mehr. Ab Juli drehte die Stimmung. Am 20.10.2026 meldete ABB sogar 40 % mehr Aufträge, die Aktie fiel an diesem Tag trotzdem um rund 5 % (zeitweise über 7 %). Laut Börsen-Zeitung kommt rund die Hälfte der Elektrifizierungs-Aufträge von Rechenzentren, und genau dort zweifeln Anleger, ob die KI-Firmen ihre riesigen Investitionen weiter bezahlen können. Dazu kamen steigende Zinsen. In der Woche bis 20.11. fiel ABB um 9.4 % auf 68.42 CHF (cash.ch), am 25.11. lag das Tief bei 63.34 CHF. Das Geschäft hat sich bisher nicht verschlechtert. Die Frage ist, ob die Aufträge aus Rechenzentren in 2027 so hoch bleiben.</p>
+</section>
+
+<section>
+  <h2>Fundamental: die Zahlen</h2>
+  <div class="kpis">
+<div class="kpi g"><span>Umsatzwachstum</span><b>+14 %</b><em>3. Quartal 2026: 9.70 Mrd. $ Umsatz, auch ohne Zukäufe und Währungen (vergleichbar) +14 %. Letzte 12 Monate bis Juni 2026: 35.8 Mrd. $ (+18.6 %). Ziel 2026: Wachstum im tiefen zweistelligen Bereich.</em></div>
+<div class="kpi g"><span>Aufträge</span><b>12.1 Mrd. $</b><em>Neue Bestellungen im 3. Quartal 2026, +40 % und ein Rekord. Auf 1 $ Umsatz kamen 1.24 $ neue Aufträge (Book-to-Bill). Das heisst: Die Arbeit für die nächsten Quartale ist schon bestellt.</em></div>
+<div class="kpi g"><span>Operative Marge</span><b>17.7 %</b><em>Von 100 $ Umsatz bleiben rund 18 $ Betriebsgewinn (12 Monate, laut StockAnalysis). 2021 waren es 13.2 %. Die von ABB gemessene Marge (operatives EBITA, ohne Sondereffekte) lag im 3. Quartal bei 20.8 %, ein Rekord.</em></div>
+<div class="kpi w"><span>Gewinn pro Aktie (EPS)</span><b>2.75 $</b><em>Letzte 12 Monate bis Juni 2026. 2022 waren es 1.30 $, 2025 2.59 $. Im 3. Quartal 2026 sank der Gewinn pro Aktie aber leicht um 2 % auf 0.65 $.</em></div>
+<div class="kpi g"><span>ROIC</span><b>25.7 %</b><em>Auf 100 $ investiertes Kapital rund 26 $ Gewinn. Sehr gut und seit 2022 (16.6 %) klar gestiegen. ABB selbst nennt eine Rendite auf das eingesetzte Kapital (ROCE) von 29.9 %.</em></div>
+<div class="kpi g"><span>Free Cashflow</span><b>4.87 Mrd. $</b><em>Letzte 12 Monate bis Juni 2026, das Geld, das nach den Investitionen übrig bleibt. In den ersten 9 Monaten 2026: 3.71 Mrd. $ (+22 %). Seit 2022 jedes Jahr gestiegen.</em></div>
+<div class="kpi g"><span>Schulden</span><b>0.5 × EBITDA</b><em>Nettoschulden rund 2.0 Mrd. CHF bei einem Betriebsgewinn vor Abschreibungen (EBITDA) von 6.15 Mrd. In einem halben Jahr wären die Schulden bezahlt. Sehr solide (StockAnalysis, Stand 25.11.2026). Der geplante Rotork-Kauf (rund 5.5 Mrd. $) dürfte die Schulden erhöhen.</em></div>
+<div class="kpi w"><span>Dividende</span><b>1.4 %</b><em>0.94 CHF pro Aktie, einmal pro Jahr (Ex-Tag 23.3.2026, Zahltag 25.3.2026). Seit 2021 jedes Jahr leicht erhöht (0.80 CHF). Es fliessen rund 43 % des Gewinns in die Dividende.</em></div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <h3>Umsatz pro Quartal (Mrd. $)</h3>
+      <p class="note">Alle Quartale 2026 lagen über dem Vorjahr: +18 %, +14 % und +14 %. Das 4. Quartal 2025 fehlt in der Grafik, weil wir den Wert nicht gelesen haben. Das 2. Quartal 2025 ist aus dem Wachstum zurückgerechnet (9.48 / 1.14). Für das 4. Quartal 2026 erwartet ABB ein vergleichbares Wachstum ähnlich wie im 3. Quartal.</p>
+      <div class="chart" id="c-rev"></div>
+    </div>
+    <div class="card">
+      <h3>Operative Marge pro Jahr</h3>
+      <p class="note">Betriebsgewinn pro 100 $ Umsatz (laut StockAnalysis). Seit 2022 jedes Jahr gestiegen, von 12.5 % auf 17.8 %. ABB will die eigene Marge (operatives EBITA) 2026 um mindestens 2.7 Prozentpunkte verbessern.</p>
+      <div class="chart" id="c-margin"></div>
+    </div>
+  </div>
+  <div class="card tbl">
+    <table>
+      <thead><tr><th>Jahr</th><th class="num">Umsatz Mrd. $</th><th class="num">Wachstum</th><th class="num">Op. Marge</th><th class="num">EPS $</th><th class="num">Free Cashflow</th><th class="num">ROIC</th><th class="num">KGV</th></tr></thead>
+      <tbody id="fin-rows"></tbody>
+    </table>
+  </div>
+  <p class="note"><b>Hinweis:</b> ABB berichtet in US-Dollar, die Aktie notiert an der SIX in Franken. Umsatz und FCF in Mio. $, EPS in $. KGV und ROIC laut StockAnalysis (Seite für ABBN an der SIX, umgerechnet). Der Umsatzrückgang 2024 hängt vermutlich auch damit zusammen, dass die Robotik als verkaufter Bereich herausgerechnet wurde. Letzte 12 Monate: bis Juni 2026. KGV heute: StockAnalysis 28.6 bei 65.40 CHF (25.11.2026), auf den Kurs vom 1.12. (69.22 CHF) hochgerechnet rund 30. Eigener Schnitt 2021 bis 2025: 23.1.</p>
+</section>
+
+<section>
+  <h2>Qualität: 76 von 100</h2>
+  <div class="card tbl"><table id="q-tbl"></table></div>
+</section>
+
+<section>
+  <h2>Technik: Wochenchart (2 Jahre)</h2>
+  <div class="card">
+    <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Kurs</span><span><i class="sw" style="background:var(--s2)"></i>EMA 50</span><span><i class="sw" style="background:var(--s3)"></i>EMA 200</span><span><i class="swb" style="background:var(--zone-sup);border:1px solid var(--good)"></i>Unterstützung</span><span><i class="swb" style="background:var(--zone-res);border:1px solid var(--bad)"></i>Widerstand</span></div>
+    <div class="chart" id="c-week"></div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <h3>A/D-Linie, Woche</h3>
+      <p class="note">Steigt, wenn die Kurse eher nahe am Wochenhoch schliessen (Käufer), fällt bei Schluss nahe am Tief (Verkäufer). Werte in Mio. Aktien. Negativ in der Woche: Mitte September stand die A/D bei 1'103 (Kurs rund 80 CHF), heute bei 1'050 (Kurs 69.22 CHF). Sie fällt mit dem Kurs. Seit dem Tief vom 23.11. (1'048) dreht sie leicht nach oben.</p>
+      <div class="chart" id="c-adw"></div>
+    </div>
+    <div class="card">
+      <h3>RSI, Woche</h3>
+      <p class="note">Unter 30 überverkauft, über 70 überkauft. 43, neutral bis schwach. Im Mai noch 80 (überkauft), Mitte Oktober 34.</p>
+      <div class="chart" id="c-rsiw"></div>
+    </div>
+  </div>
+
+  <h2>Technik: Tageschart (1 Jahr)</h2>
+  <div class="two">
+    <div class="card">
+      <h3>Kurs, Tag</h3>
+      <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Kurs</span><span><i class="sw" style="background:var(--s2)"></i>EMA 50</span><span><i class="sw" style="background:var(--s3)"></i>EMA 200</span></div>
+      <div class="chart" id="c-day"></div>
+    </div>
+    <div class="card">
+      <h3>A/D-Linie, Tag</h3>
+      <p class="note">Die Tages-A/D fällt seit Juli stetig: Anfang Juli 58, am 1.10. 31, am 25.11. nur noch 11. Sie bestätigt den Kursrückgang. Seit dem Tief vom 25.11. steigt sie wieder leicht (heute 12.8). Eine klare Bodenbildung zeigt sie noch nicht.</p>
+      <div class="chart" id="c-add"></div>
+    </div>
+  </div>
+
+  <div class="card tbl">
+    <table>
+      <thead><tr><th>Indikator</th><th>Tag</th><th>Woche</th><th>Bedeutung</th></tr></thead>
+      <tbody>
+<tr><td>Kurs vs. EMA 50</td><td class="pts">69.22 &lt; 71.66</td><td class="pts">69.22 &lt; 71.97</td><td>Auf beiden Zeitebenen knapp unter der mittelfristigen Linie.</td></tr>
+<tr><td>Kurs vs. EMA 200</td><td class="pts">69.22 &lt; 73.49</td><td class="pts">69.22 &gt; 54.84</td><td>Im Tageschart unter der langfristigen Linie, im Wochenchart deutlich darüber.</td></tr>
+<tr><td>EMA 50 vs. EMA 200</td><td class="pts">50 unter 200 (Death Cross am 17.11.2026)</td><td class="pts">50 über 200 (Golden Cross seit September 2020)</td><td>Tag im Abwärtstrend, Woche noch im Aufwärtstrend, aber die Wochen-EMA 50 fällt seit Oktober.</td></tr>
+<tr><td>RSI (14)</td><td class="pts">50.3</td><td class="pts">42.9</td><td>Tag erholt sich aus 33 (25.11.). Kleine positive Divergenz: Tief 63.34 CHF tiefer als 67.32 CHF (23.10.), der RSI aber höher (33 statt 25).</td></tr>
+<tr><td>A/D</td><td class="pts">fällt seit Juli mit dem Kurs</td><td class="pts">fällt seit September mit dem Kurs</td><td>Beide Zeitebenen negativ, kurz vor dem Tief vom 25.11. leicht drehend.</td></tr>
+<tr><td>Volumen</td><td colspan="2">Ø 20 Tage 3.62 Mio. vs. Ø 100 Tage 2.61 Mio. Aktien</td><td>Seit dem Abverkauf wird deutlich mehr gehandelt (+39 %).</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>Struktur und Zonen (Smart Money Concept)</h2>
+  <p class="lead">Im Wochenchart ist ABB seit April 2025 in einer Aufwärtsstruktur: Tiefs bei 37.25 (April 2025), 52.66 (August 2025), 61.70 (März 2026) und 74.82 CHF (September 2026), Hoch bei 89.14 CHF (22.6.2026). Im Tageschart ist die Struktur seit Oktober nach unten gekippt: Am 15.10. brach der Kurs unter das Tief vom 14.9. (74.82 CHF), danach folgten tiefere Hochs (74.10 am 29.10., 71.24 am 12.11.) und tiefere Tiefs (67.32 am 23.10., 66.08 am 6.11., 63.34 am 25.11.). Das Tief vom 25.11. blieb aber über dem letzten höheren Wochentief von 61.70 CHF (31.3.2026). Diese Marke ist entscheidend. Hält sie, kann sich zwischen rund 63 und 71 CHF eine Bodenbildung (Range) formen. Bricht sie, sind die nächsten Haltestellen die Seitwärtsphase vom Dezember 2025 (57.00 bis 59.70 CHF) und die Wochen-EMA 200 (54.84 CHF). Die Hälfte des Anstiegs von 37.25 auf 89.14 CHF liegt bei 63.20 CHF: Der Kurs steht knapp über dem günstigen Bereich (Discount).</p>
+  <div class="zones">
+<div class="zone r"><b>78.90–83.70 CHF</b><span>Widerstand: Tief vom 1.10. (78.90 CHF) und Hoch vom 23.9. (83.72 CHF). Darüber das Allzeithoch 89.14 CHF.</span></div>
+<div class="zone r"><b>71.20–74.10 CHF</b><span>Widerstand: Hochs vom 12.11. (71.24) und 29.10. (74.10 CHF), dazu Tages-EMA 50 (71.66) und EMA 200 (73.49 CHF).</span></div>
+<div class="zone t"><b>71.24 CHF</b><span><b>Trigger:</b> Tagesschluss über 71.24 CHF (letztes tieferes Hoch vom 12.11.). Stärker wäre ein Schluss über 74.10 CHF, am besten mit steigender Tages-A/D.</span></div>
+<div class="zone s"><b>61.50–63.40 CHF</b><span><b>Kaufzone 1:</b> Tief vom 25.11. (63.34 CHF), Tiefs vom März 2026 (61.52 und 61.70 CHF, letztes höheres Wochentief) und Mitte des Anstiegs seit April 2025 (63.20 CHF).</span></div>
+<div class="zone s"><b>54.80–57.00 CHF</b><span><b>Kaufzone 2:</b> Wochen-EMA 200 (54.84 CHF), Unterkante der Seitwärtsphase vom Dezember 2025 (57.00 CHF) und 52-Wochen-Tief (56.50 CHF).</span></div>
+<div class="zone r"><b>54.80 CHF</b><span>Abbruch: Wochenschluss unter 54.80 CHF, also unter der Wochen-EMA 200. Ein erstes Warnzeichen ist schon ein Wochenschluss unter 61.50 CHF.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Smart Money, Insider und Saisonalität</h2>
+  <div class="two">
+    <div class="card">
+      <h3>Wer kauft, wer verkauft?</h3>
+      <ul class="clean" style="margin-top:8px">
+<li><b>Insider:</b> Käufe oder Verkäufe der Geschäftsleitung haben wir für diese Analyse nicht geprüft (Daten fehlen).</li>
+<li><b>Rückkäufe:</b> Programm über bis zu 2.0 Mrd. $ seit Anfang Februar 2026, rund 1.2 % des Börsenwerts pro Jahr. Die Zahl der Aktien sank in einem Jahr um 0.9 % (StockAnalysis).</li>
+<li><b>Analysten:</b> 26 Analysten, Urteil im Schnitt «Halten», Kursziel 82.26 CHF (StockAnalysis, 25.11.2026). Laut AWP-Konsens 3-mal Kaufen, 19-mal Halten, 1-mal Verkaufen, Ziel 80.82 CHF. Vontobel: 82 CHF (cash.ch, November 2026).</li>
+<li><b>Branchenvergleich der App</b> (Notierung Stockholm, ABB.ST): Note 2.8 von 5, Qualität 59, Timing 41. Der faire Wert der App liegt rund 23 % unter dem Kurs, Unsicherheit hoch.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Saisonalität seit 1999</h3>
+      <p class="note">Durchschnittliche Monatsrendite in %. Daten seit 1999. Stark sind November (+3.1 %, 70 % positive Jahre), März (+2.7 %, 61 %) und Dezember (+2.0 %, 61 %). Januar ist neutral (+0.5 %, 52 %), Februar schwach (−0.7 %, 41 %).</p>
+      <div class="chart" id="c-seas"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Timing: 39 von 100</h2>
+  <div class="card tbl"><table id="t-tbl"></table></div>
+</section>
+
+<section>
+  <h2>Worauf du achten solltest: Unterbewertung und Wachstumsschub</h2>
+  <div class="card"><h3>Was die Börse befürchtet</h3><p class="note" style="margin:4px 0">Vor allem Stimmung: Aufträge, Umsatz, Marge und Free Cashflow sind auf Rekord. Gefallen ist vor allem das Vertrauen, dass der Rechenzentrums-Boom anhält.</p><ul class="clean"><li>Die Aktie fiel vom Allzeithoch 89.14 CHF (22.6.2026) bis auf 63.34 CHF (25.11.2026), rund 29 % tiefer.</li><li>Rund die Hälfte der Elektrifizierungs-Aufträge kommt laut Analysten von Rechenzentren. Die Börse zweifelt, ob die KI-Firmen ihre riesigen Investitionen weiter bezahlen können. Am 20.10.2026 fiel ABB trotz 40 % mehr Aufträgen um rund 5 %.</li><li>Steigende Zinsen machen teure Aktien weniger attraktiv. ABB ist mit einem KGV von rund 30 deutlich teurer als im eigenen Schnitt (23).</li><li>Viele Umbauten gleichzeitig: Robotik-Verkauf an SoftBank, geplanter Kauf von Rotork für rund 5.5 Mrd. $, Gemeinschaftsfirma mit Mitsubishi Electric.</li></ul><h3 style="margin-top:12px">Was die Sorgen beenden könnte</h3><ul class="clean"><li>Zahlen zum 4. Quartal 2026: Bleiben die Aufträge über dem Umsatz (Book-to-Bill über 1)? Ausblick 2027 und Dividendenvorschlag <span class="muted">(28.1.2027)</span></li><li>Abschluss des Robotik-Verkaufs an SoftBank (5.375 Mrd. $) und Verwendung des Geldes (Rückkäufe, Schuldenabbau) <span class="muted">(offen, geplant war Mitte bis Ende 2026)</span></li><li>Investitionspläne der grossen Cloud-Firmen für 2027 (Microsoft, Alphabet, Amazon, Meta) <span class="muted">(Zahlen Ende Januar und Anfang Februar 2027)</span></li><li>Generalversammlung mit Dividende <span class="muted">(März 2027)</span></li></ul><h3 style="margin-top:12px">Wachstumsschub: Starker Wachstumsschub möglich</h3><ul class="clean"><li><b>Rekord-Auftragsbestand:</b> Im 3. Quartal 2026 kamen 12.1 Mrd. $ Aufträge herein (+40 %), aber nur 9.7 Mrd. $ Umsatz (+14 %). Auf 1 $ Umsatz kamen 1.24 $ neue Bestellungen. Diese Aufträge werden in den nächsten Quartalen zu Umsatz. <span class="muted">(2027)</span></li><li><b>Strom für Rechenzentren und Netze:</b> Die Aufträge aus Rechenzentren sind im 3. Quartal um einen dreistelligen Prozentsatz gewachsen. Dazu kommen der Ausbau der Stromnetze, Elektroautos und Wärmepumpen. Electrification brachte rund 90 % des zusätzlichen Auftragsvolumens. <span class="muted">(2026 bis 2028)</span></li><li><b>Marge steigt weiter:</b> Die operative Marge (EBITA) lag im 3. Quartal bei 20.8 %. ABB will sie 2026 um mindestens 2.7 Prozentpunkte steigern. Mehr Umsatz mit gleich vielen Fabriken hebt den Gewinn stärker als den Umsatz. <span class="muted">(2026 und 2027)</span></li></ul><p style="margin:10px 0 0"><b>Woran du es erkennst:</b> Achte am 28.1.2027 auf das vergleichbare Umsatzwachstum (Ziel um 14 %) und darauf, ob Book-to-Bill über 1 bleibt. Sinken die Aufträge aus Rechenzentren, wäre der Schub kleiner als gedacht.</p><p style="margin:10px 0 0"><b>Das Chancen-Szenario:</b> Bleibt die Nachfrage nach Strom-Technik hoch, wird der Rekord-Auftragsbestand 2027 zu Umsatz und Gewinn, und die Aktie könnte an ihr altes Hoch zurückkehren, ähnlich wie Elektrifizierungs-Aktien nach früheren Rücksetzern. Das grösste Risiko: Die KI-Firmen bremsen ihre Investitionen. Dann fallen die Aufträge, und die hohe Bewertung (KGV rund 30) bietet wenig Schutz.</p><p class="note" style="margin:10px 0 0">Quellen: <a href="https://www.abb.com/global/en/news/139696/q3-2026-results" target="_blank" rel="noopener">ABB: Zahlen 3. Quartal 2026 (20.10.2026)</a>, <a href="https://www.boersen-zeitung.de/unternehmen-branchen/ki-aengste-erfassen-auch-abb-aktionaere" target="_blank" rel="noopener">Börsen-Zeitung: KI-Ängste erfassen auch ABB-Aktionäre</a>, <a href="https://www.cash.ch/news/top-news/schweizer-aktie-der-woche-ehemaliger-smi-spitzenreiter-fallt-immer-tiefer-979173" target="_blank" rel="noopener">cash.ch: Ehemaliger SMI-Spitzenreiter fällt immer tiefer</a>, <a href="https://new.abb.com/news/detail/129685/abb-to-divest-robotics-division-to-softbank-group" target="_blank" rel="noopener">ABB: Verkauf der Robotik an SoftBank (8.10.2025)</a>, <a href="https://stockanalysis.com/quote/swx/ABBN/statistics/" target="_blank" rel="noopener">StockAnalysis: ABBN Statistik</a></p></div>
+</section>
+
+<section>
+  <h2>Dividende</h2>
+  <div class="card tbl"><table><tr><td style="white-space:nowrap;color:var(--muted)">Wie oft</td><td>1× pro Jahr (jährlich)</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Ex-Tag im</td><td>März</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Geld auf dem Konto im</td><td>März</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Zahltage</td><td>Ende März, wenige Tage nach der Generalversammlung (2026: Generalversammlung 19.3., Ex-Tag 23.3., Zahltag 25.3.)</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Letzte Zahlung</td><td>0.94 CHF pro Aktie</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Rendite</td><td>1.4 %</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">System</td><td>Schweizer System: eine Dividende pro Jahr in Franken, beschlossen an der Generalversammlung im März und wenige Tage später ausbezahlt. ABB schüttet rund 43 % des Gewinns aus und erhöht die Dividende jedes Jahr leicht (2021: 0.80 CHF, 2026: 0.94 CHF).</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Form</td><td>Bar in Franken aufs Konto. Auf Schweizer Dividenden werden 35 % Verrechnungssteuer abgezogen, die du als Person mit Wohnsitz in der Schweiz mit der Steuererklärung zurückbekommst. Ob ein Teil aus Kapitaleinlagereserven (ohne Verrechnungssteuer) kommt, ist nicht bestätigt: in der Einladung zur Generalversammlung prüfen.</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Geschichte</td><td>Seit 2021 jedes Jahr erhöht (0.80, 0.82, 0.84, 0.87, 0.90, 0.94 CHF).</td></tr></table><p class="note" style="margin:10px 0 0"><b>Ex-Tag:</b> Du bekommst die Dividende nur, wenn du die Aktie am Abend vor dem Ex-Tag besitzt. <b>Zahltag:</b> An diesem Tag kommt das Geld aufs Konto (in der Währung der Aktie, abzüglich Quellensteuer). Die nächsten genauen Termine zeigt die App unter «Termine».</p></div>
+</section>
+
+<section>
+  <h2>Pro und Contra</h2>
+  <div class="two">
+    <div class="card pro"><h3>Spricht dafür</h3><ul class="clean" style="margin-top:8px">
+<li>Rekord-Aufträge: 12.1 Mrd. $ im 3. Quartal 2026 (+40 %), Book-to-Bill 1.24. Das sichert Umsatz für die nächsten Quartale.</li>
+<li>Marge auf Rekord (operatives EBITA 20.8 %) und seit Jahren steigend. Kapitalrendite (ROIC) 25.7 %.</li>
+<li>Starker und wachsender Free Cashflow (4.87 Mrd. $ in 12 Monaten), kaum Schulden (0.5 × EBITDA).</li>
+<li>Rechenzentren und Stromnetze sind ein langfristiger Treiber, nicht nur KI: auch Elektroautos, Wärmepumpen und Industrie brauchen mehr Strom.</li>
+<li>Rund 29 % unter dem Allzeithoch, obwohl sich die Zahlen nicht verschlechtert haben. Analysten-Kursziel rund 82 CHF.</li>
+    </ul></div>
+    <div class="card con"><h3>Spricht dagegen</h3><ul class="clean" style="margin-top:8px">
+<li>Rund die Hälfte der Elektrifizierungs-Aufträge kommt laut Analysten von Rechenzentren. Kürzen die KI-Firmen ihre Investitionen, trifft das ABB direkt.</li>
+<li>Teuer im Vergleich zur eigenen Geschichte: KGV rund 30 statt Ø 23. Der faire Wert der App liegt deutlich unter dem Kurs.</li>
+<li>Der Gewinn pro Aktie sank im 3. Quartal 2026 leicht (−2 %), obwohl der Umsatz um 14 % stieg.</li>
+<li>Grosse Umbauten gleichzeitig: Verkauf der Robotik an SoftBank, geplanter Kauf von Rotork (rund 5.5 Mrd. $), Gemeinschaftsfirma mit Mitsubishi Electric. Das bringt Risiken bei der Umsetzung und mehr Schulden.</li>
+<li>Dollar-Zahlen, Franken-Kurs: Ein schwacher Dollar drückt den Gewinn in Franken. Tagesstruktur und A/D zeigen noch Abwärtstrend.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>Was jetzt zu tun ist</h2>
+  <div class="zones">
+<div class="zone t"><b>Beobachten</b><span>Alarm bei 63.40 CHF (Kaufzone 1), 61.50 CHF (Warnmarke) und 71.24 CHF (Trigger).</span></div>
+<div class="zone s"><b>Timing grün</b><span>Rücksetzer in 61.50 bis 63.40 CHF, der hält und mit steigender Tages-A/D dreht. Oder Tagesschluss über 71.24 CHF. Fundamental am 28.1.2027: Aufträge weiter über dem Umsatz (Book-to-Bill über 1) und keine Abschwächung bei Rechenzentren.</span></div>
+<div class="zone r"><b>Abbruch</b><span>Wochenschluss unter 54.80 CHF (Warnung schon unter 61.50 CHF).</span></div>
+<div class="zone "><b>Nächste Zahlen</b><span>4. Quartal und Jahr 2026: 28.1.2027 (laut StockAnalysis), üblicherweise vor Börsenbeginn. Dort kommt auch der Dividendenvorschlag für die Generalversammlung im März 2027.</span></div>
+  </div>
+</section>
+
+<footer>
+  <span>Kursdaten und Indikatoren (EMA, RSI 14, A/D) selbst berechnet aus Yahoo-Finance-Tages-, Wochen- und Monatsdaten, Stand 1.12.2026. <a href="https://www.abb.com/global/en/news/139696/q3-2026-results" target="_blank" rel="noopener">ABB: Zahlen 3. Quartal 2026 (20.10.2026)</a>, <a href="https://new.abb.com/news/detail/135137/q1-2026-results" target="_blank" rel="noopener">ABB: Zahlen 1. Quartal 2026 (22.4.2026)</a>, <a href="https://www.boerse-express.com/news/articles/abb-aktie-rotork-uebernahme-fuer-55-milliarden-dollar-930596" target="_blank" rel="noopener">Börse Express: 2. Quartal und Rotork-Kauf</a>, <a href="https://new.abb.com/news/detail/129685/abb-to-divest-robotics-division-to-softbank-group" target="_blank" rel="noopener">ABB: Verkauf der Robotik an SoftBank (8.10.2025)</a>, <a href="https://www.boersen-zeitung.de/unternehmen-branchen/ki-aengste-erfassen-auch-abb-aktionaere" target="_blank" rel="noopener">Börsen-Zeitung: KI-Ängste erfassen ABB-Aktionäre</a>, <a href="https://www.cash.ch/news/top-news/schweizer-aktie-der-woche-ehemaliger-smi-spitzenreiter-fallt-immer-tiefer-979173" target="_blank" rel="noopener">cash.ch: Aktie der Woche (November 2026)</a>, <a href="https://stockanalysis.com/quote/swx/ABBN/financials/" target="_blank" rel="noopener">StockAnalysis.com (ABBN)</a> (Finanzen, Kennzahlen, Statistik, Stand 25.11.2026), <a href="https://new.abb.com/news/de/detail/134229/aktionare-von-abb-genehmigen-alle-antrage-an-die-generalversammlung-2026" target="_blank" rel="noopener">ABB: Generalversammlung 2026 (Dividende)</a>, <a href="https://stockevents.app/en/stock/ABBN.SW/dividends" target="_blank" rel="noopener">Stockevents: Dividendenverlauf</a>. Branchenvergleich der App (ABB.ST, Stockholm): Note 2.8 von 5, fairer Wert rund 23 % unter dem Kurs, Unsicherheit hoch. Ampeln der App für alle Firmen (1.12.2026): Qualität 59, Timing 41.</span>
+  <span>Persönliche Analyse, keine Anlageberatung. Vergangene Kurse und Saisonalität sagen nichts Sicheres über die Zukunft.</span>
+</footer>
+</div>
+
+<script>
+const Q=[["Umsatztrend", "Alle 3 Quartale 2026 über Vorjahr (+18 %, +14 %, +14 %), Jahr 2025 +8.6 %. Das 4. Quartal 2025 nicht gelesen. Aufträge +40 % deuten auf weiteres Wachstum", 12, 15], ["Wachstumstempo", "Vergleichbar +14 % im 3. Quartal, Ziel 2026 tief zweistellig", 8, 10], ["Operative Marge", "17.7 % (6 Pkt.), seit 2022 jedes Jahr gestiegen (6 Pkt.)", 12, 15], ["Gewinnwachstum (EPS)", "2022 bis 2025 von 1.30 auf 2.59 $, rund +26 % pro Jahr. Im 3. Quartal 2026 aber −2 %", 10, 10], ["Free Cashflow", "Positiv und in 4 der letzten 5 Schritte gestiegen (525 → 3'520 → 3'876 → 4'468 → 4'872 Mio. $)", 10, 10], ["ROIC", "25.7 % (13 Pkt.), klar steigend seit 2022 (+1)", 14, 15], ["Schulden", "Nettoschulden/EBITDA rund 0.5 (vor dem Rotork-Kauf)", 9, 10], ["Bewertung vs. eigene Historie", "KGV rund 30 statt Ø 23.1 (2021 bis 2025), gut 30 % teurer. Mit dem erwarteten Gewinn (KGV 18.3) deutlich günstiger", 1, 15]];
+const T=[["Trend Woche (EMA 50/200)", "Kurs unter EMA 50 (71.97), klar über EMA 200 (54.84), EMA 50 über 200 aber fallend: Rücksetzer im Aufwärtstrend", 12, 20], ["Trend Tag (EMA 50/200)", "Kurs unter beiden, Death Cross am 17.11. Abstand zu den EMAs aber klein (3 bis 6 %)", 2, 10], ["Struktur (SMC)", "Tiefere Hochs und tiefere Tiefs im Tageschart seit Oktober. Das letzte höhere Wochentief (61.70) hält noch", 4, 20], ["RSI Tag/Woche", "Tag: kleine positive Divergenz (tieferes Tief, höherer RSI) und Erholung von 33 auf 50. Woche 43 ohne Signal", 11, 15], ["A/D Tag/Woche", "Beide fallen mit dem Kurs, erst seit 25.11. leicht drehend", 4, 20], ["Smart Money", "Start 3. Rückkauf rund 1.2 % (unter 2 %), Insider nicht geprüft", 3, 10], ["Saisonalität", "Dezember 61 %, Januar 52 %, Februar 41 % positive Jahre", 3, 5]];
+const FIN=[["2021", 28945, "+10.8 %", "13.2 %", 2.25, 2510, "17.9 %", "16.8"], ["2022", 29446, "+1.7 %", "12.5 %", 1.3, 525, "16.6 %", "22.9"], ["2023", 32235, "+9.5 %", "15.2 %", 2.01, 3520, "22.8 %", "21.8"], ["2024", 30583, "−5.1 %", "16.2 %", 2.12, 3876, "21.7 %", "25.3"], ["2025", 33220, "+8.6 %", "17.8 %", 2.59, 4468, "24.2 %", "28.7"], ["Letzte 12 Mt.", 35752, "+18.6 %", "17.7 %", 2.75, 4872, "25.7 %", "30.3"]];
+const HALF=[["Q1 25", 7.38], ["Q2 25", 8.32], ["Q3 25", 9.08], ["Q1 26", 8.73], ["Q2 26", 9.48], ["Q3 26", 9.7]];
+const MARGIN=[["2021", 13.2], ["2022", 12.5], ["2023", 15.2], ["2024", 16.2], ["2025", 17.8], ["12 Mt.", 17.7]];
+const SEAS=[0.5, -0.7, 2.7, 0.9, -1.4, 2.5, 0.4, -1.6, 0.4, 0.0, 3.1, 2.0];
+const SEASHIT=[52.0, 41.0, 61.0, 56.0, 44.0, 59.0, 46.0, 67.0, 44.0, 0.0, 70.0, 61.0];
+const MON=["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"];
+const W=`2024-11-25,50.28,45.19,35.27,60,934.6;2024-12-02,52,45.45,35.43,65,944.4;2024-12-09,51.6,45.7,35.59,63,940.7;2024-12-16,48.86,45.82,35.72,52,930.7;2024-12-23,49.54,45.97,35.86,54,933;2024-12-30,49.16,46.09,35.99,52,934.2;2025-01-06,49.25,46.21,36.13,53,930.5;2025-01-13,50.7,46.39,36.27,58,940.4;2025-01-20,54,46.69,36.45,67,952.1;2025-01-27,49.95,46.82,36.58,52,933;2025-02-03,49.68,46.93,36.71,51,937.8;2025-02-10,51.22,47.1,36.86,56,944.8;2025-02-17,52.26,47.3,37.01,58,945;2025-02-24,48.31,47.34,37.12,47,924.3;2025-03-03,49.23,47.41,37.24,49,936.5;2025-03-10,48.9,47.47,37.36,48,938.4;2025-03-17,49.99,47.57,37.48,52,936.4;2025-03-30,41.05,47.31,37.52,34,923.2;2025-04-06,40.27,47.04,37.55,33,919.8;2025-04-13,42.2,46.85,37.59,38,919.3;2025-04-20,43.25,46.71,37.65,41,933.5;2025-04-27,45.19,46.65,37.72,45,947.8;2025-05-04,45.07,46.59,37.8,45,952.9;2025-05-11,47.6,46.63,37.9,51,965.1;2025-05-18,46.76,46.63,37.98,49,962.3;2025-05-25,46.54,46.63,38.07,49,952.6;2025-06-01,47.27,46.65,38.16,50,958.4;2025-06-08,47.62,46.69,38.25,51,962.9;2025-06-15,46.99,46.7,38.34,50,951.5;2025-06-22,47.79,46.75,38.44,52,968.3;2025-06-29,46.78,46.75,38.52,49,960.9;2025-07-06,47.54,46.78,38.61,51,961.5;2025-07-13,52.24,46.99,38.74,62,973.5;2025-07-20,53.16,47.23,38.89,64,978.2;2025-07-27,53.52,47.48,39.03,64,977.9;2025-08-03,53.78,47.73,39.18,65,988.4;2025-08-10,53.86,47.97,39.33,65,989.7;2025-08-17,54.18,48.21,39.47,66,994.5;2025-08-24,53.68,48.43,39.61,64,990.4;2025-08-31,55.08,48.69,39.77,67,995.9;2025-09-07,56.8,49.01,39.94,70,1002.6;2025-09-14,56.06,49.28,40.1,67,1002.5;2025-09-21,56.72,49.57,40.26,69,1002.9;2025-09-28,58.64,49.93,40.45,72,1009.3;2025-10-05,58.3,50.26,40.62,71,1001.6;2025-10-12,58.4,50.58,40.8,71,993.5;2025-10-19,59.2,50.91,40.98,73,1001.2;2025-10-27,59.66,51.26,41.17,73,1002.1;2025-11-03,56.12,51.45,41.32,57,991.7;2025-11-10,56.42,51.64,41.47,58,990.4;2025-11-17,54.62,51.76,41.6,52,985.1;2025-11-24,57.72,51.99,41.76,60,996.3;2025-12-01,58.68,52.26,41.93,62,1005.4;2025-12-08,58.26,52.49,42.09,61,999.1;2025-12-15,58.62,52.73,42.26,62,1008.6;2025-12-22,59.14,52.98,42.42,63,1011.2;2025-12-29,59.22,53.23,42.59,63,1012.8;2026-01-05,60.16,53.5,42.77,65,1010;2026-01-12,61.6,53.82,42.95,69,1018.4;2026-01-19,59.76,54.05,43.12,61,1018.5;2026-01-26,66.66,54.54,43.35,73,1031.1;2026-02-02,66.9,55.03,43.59,74,1027.1;2026-02-09,69.98,55.62,43.85,77,1036.9;2026-02-16,70.28,56.19,44.11,78,1041.9;2026-02-23,71.82,56.8,44.39,79,1052.4;2026-03-02,66.42,57.18,44.61,62,1045.1;2026-03-09,66.44,57.54,44.83,62,1048.2;2026-03-16,64.46,57.82,45.02,57,1034.9;2026-03-29,65.84,58.13,45.23,59,1042.4;2026-04-05,71.84,58.67,45.49,68,1051.9;2026-04-12,75.48,59.33,45.79,72,1064.2;2026-04-19,77.9,60.06,46.11,75,1073.7;2026-04-26,78.44,60.78,46.43,75,1081.2;2026-05-03,82.02,61.61,46.79,78,1086.4;2026-05-10,82.04,62.41,47.14,78,1085;2026-05-17,83.8,63.25,47.5,80,1094.8;2026-05-24,83.62,64.05,47.86,79,1092.2;2026-05-31,83.1,64.8,48.21,77,1085.6;2026-06-07,81.62,65.45,48.55,72,1086.3;2026-06-14,87.1,66.3,48.93,78,1100.6;2026-06-21,84.52,67.02,49.28,71,1090.4;2026-06-28,87.38,67.82,49.66,74,1098.8;2026-07-05,83.58,68.43,50,65,1095.8;2026-07-12,79.2,68.86,50.29,56,1089.2;2026-07-19,80,69.29,50.59,57,1087.4;2026-07-26,79.52,69.69,50.87,56,1092.6;2026-08-02,81.76,70.17,51.18,59,1097.2;2026-08-09,82.78,70.66,51.5,61,1096.6;2026-08-16,80.2,71.04,51.78,56,1090.8;2026-08-23,80.1,71.39,52.06,55,1096.3;2026-08-30,77.76,71.64,52.32,51,1093.9;2026-09-06,78.66,71.92,52.58,52,1091.4;2026-09-13,80.02,72.23,52.85,55,1102.7;2026-09-20,80.18,72.55,53.13,55,1096.1;2026-09-27,81.9,72.91,53.41,58,1103.3;2026-10-04,79.64,73.18,53.67,53,1099.1;2026-10-11,75.68,73.28,53.89,45,1091.8;2026-10-18,67.78,73.06,54.03,34,1072.2;2026-10-26,70.68,72.97,54.2,40,1070.6;2026-11-02,66.98,72.73,54.32,36,1055;2026-11-09,69.96,72.62,54.48,41,1061.8;2026-11-16,65.34,72.34,54.59,36,1049.7;2026-11-23,65.74,72.08,54.7,37,1048.3;2026-12-01,69.22,71.97,54.84,43,1050.4`.split(";").map(r=>{const a=r.split(",");return [a[0],...a.slice(1).map(Number)]});
+const DD=`2025-11-18,54.1,56.95,52.97,-9.5;2025-11-19,54.46,56.85,52.98,-9.1;2025-11-20,55.64,56.8,53.01,-10.4;2025-11-21,54.62,56.72,53.02,-10.5;2025-11-24,55.76,56.68,53.05,-7.6;2025-11-25,55.76,56.64,53.08,-6.9;2025-11-26,56.78,56.65,53.11,-5.3;2025-11-27,57.12,56.67,53.15,-4.9;2025-11-28,57.72,56.71,53.2,-4;2025-12-01,57.22,56.73,53.24,-4;2025-12-02,57.44,56.76,53.28,-4.8;2025-12-03,57.02,56.77,53.32,-5.1;2025-12-04,58.32,56.83,53.37,-2.6;2025-12-05,58.68,56.9,53.42,-1.9;2025-12-08,59.28,56.99,53.48,-0.8;2025-12-09,58.68,57.06,53.53,-2.4;2025-12-10,58.84,57.13,53.58,-2.5;2025-12-11,58.62,57.19,53.63,-3.3;2025-12-12,58.26,57.23,53.68,-4.7;2025-12-15,58.94,57.3,53.73,-2.6;2025-12-16,58.4,57.34,53.78,-2.6;2025-12-17,57.3,57.34,53.81,-5.2;2025-12-18,58.12,57.37,53.86,-2.7;2025-12-19,58.62,57.42,53.9,2.3;2025-12-22,58.84,57.47,53.95,3.5;2025-12-23,59.14,57.54,54,4.8;2025-12-29,59,57.6,54.05,4.9;2025-12-30,59.22,57.66,54.11,5.6;2026-01-05,61.24,57.8,54.18,8.5;2026-01-06,60.66,57.91,54.24,8.6;2026-01-07,61.14,58.04,54.31,9.6;2026-01-08,59.24,58.09,54.36,7;2026-01-09,60.16,58.17,54.42,8.7;2026-01-12,60.64,58.27,54.48,10.1;2026-01-13,60.88,58.37,54.54,11.3;2026-01-14,60.2,58.44,54.6,9.1;2026-01-15,61.74,58.57,54.67,11.3;2026-01-16,61.6,58.69,54.74,12.5;2026-01-19,60.28,58.75,54.79,12.4;2026-01-20,59.9,58.8,54.84,14.1;2026-01-21,59.76,58.83,54.89,15.6;2026-01-22,59.5,58.86,54.94,12.7;2026-01-23,59.76,58.89,54.99,13.7;2026-01-26,60.4,58.95,55.04,16.4;2026-01-27,61.46,59.05,55.11,17.4;2026-01-28,61.2,59.14,55.17,15.5;2026-01-29,66.38,59.42,55.28,15.7;2026-01-30,66.66,59.7,55.39,16.9;2026-02-02,67.6,60.01,55.51,19;2026-02-03,68.04,60.33,55.64,19.1;2026-02-04,67.16,60.6,55.75,15.7;2026-02-05,66.44,60.83,55.86,14.8;2026-02-06,66.9,61.06,55.97,17.7;2026-02-09,68.34,61.35,56.09,19.7;2026-02-10,68.62,61.63,56.22,21.2;2026-02-11,69.52,61.94,56.35,22.2;2026-02-12,69.5,62.24,56.48,20.7;2026-02-13,69.98,62.54,56.61,24.3;2026-02-16,70.62,62.86,56.75,26.1;2026-02-17,69.8,63.13,56.88,26.7;2026-02-18,70.6,63.43,57.02,28.1;2026-02-19,69.92,63.68,57.15,26.9;2026-02-20,70.28,63.94,57.28,26.9;2026-02-23,69.8,64.17,57.4,27.6;2026-02-24,70.62,64.42,57.53,29.1;2026-02-25,71.4,64.7,57.67,28.8;2026-02-26,71.04,64.94,57.8,28.6;2026-02-27,71.82,65.21,57.94,30.6;2026-03-02,70.64,65.43,58.07,32.6;2026-03-03,67.2,65.5,58.16,30.3;2026-03-04,67.96,65.59,58.26,30.8;2026-03-05,66.58,65.63,58.34,28.8;2026-03-06,66.42,65.66,58.42,29.5;2026-03-09,65.28,65.65,58.49,32.7;2026-03-10,68.02,65.74,58.59,33.5;2026-03-11,67.66,65.82,58.68,34.4;2026-03-12,67.72,65.89,58.77,35.3;2026-03-13,66.44,65.91,58.84,32.9;2026-03-16,66.44,65.93,58.92,33.4;2026-03-17,66.58,65.96,58.99,34;2026-03-18,67.5,66.02,59.08,33.1;2026-03-19,65.84,66.01,59.15,33.9;2026-03-20,64.46,65.95,59.2,29.5;2026-03-23,64.78,65.9,59.25,31.3;2026-03-24,65.44,65.89,59.32,33.4;2026-03-25,67.04,65.93,59.39,35.2;2026-03-26,64.64,65.88,59.44,31.7;2026-03-27,63.14,65.77,59.48,31.6;2026-03-30,62.18,65.63,59.51,28.5;2026-03-31,63.24,65.54,59.55,29.8;2026-04-01,66.28,65.57,59.61,31.3;2026-04-02,65.84,65.58,59.67,32.8;2026-04-07,64.92,65.55,59.73,31.2;2026-04-08,70.1,65.73,59.83,31.6;2026-04-09,70.8,65.93,59.94,33.9;2026-04-10,71.84,66.16,60.06,34.8;2026-04-13,71.58,66.37,60.17,36.4;2026-04-14,72.2,66.6,60.29,36.2;2026-04-15,72.4,66.83,60.41,37.5;2026-04-16,72.44,67.05,60.53,37.2;2026-04-17,75.48,67.38,60.68,41.8;2026-04-20,74.26,67.65,60.82,41.9;2026-04-21,74.2,67.91,60.95,41.7;2026-04-22,76.72,68.25,61.11,41.1;2026-04-23,78.1,68.64,61.28,42.7;2026-04-24,77.9,69,61.44,44.9;2026-04-27,77.62,69.34,61.6,44.1;2026-04-28,76.42,69.62,61.75,42.8;2026-04-29,76.68,69.89,61.9,42.8;2026-04-30,78.44,70.23,62.06,44.7;2026-05-04,78.42,70.55,62.22,42.7;2026-05-05,80.58,70.94,62.41,44.5;2026-05-06,82.4,71.39,62.61,45.2;2026-05-07,81.22,71.78,62.79,42.8;2026-05-08,82.02,72.18,62.98,43.5;2026-05-11,83.56,72.63,63.19,46;2026-05-12,81.16,72.96,63.37,44.2;2026-05-13,82.86,73.35,63.56,45.3;2026-05-15,82.04,73.69,63.74,48.8;2026-05-18,81.06,73.98,63.92,47.6;2026-05-19,79.68,74.2,64.07,46.6;2026-05-20,81.34,74.48,64.25,47.2;2026-05-21,82.22,74.79,64.42,48.5;2026-05-22,83.8,75.14,64.62,49.5;2026-05-26,84.92,75.52,64.82,50.9;2026-05-27,83.68,75.84,65.01,50.4;2026-05-28,83.44,76.14,65.19,50.4;2026-05-29,83.62,76.43,65.37,51.6;2026-06-01,83.42,76.71,65.55,51.4;2026-06-02,86.1,77.08,65.76,52.7;2026-06-03,85.56,77.41,65.95,52.9;2026-06-04,84.66,77.69,66.14,52.9;2026-06-05,83.1,77.91,66.31,52.2;2026-06-08,82.68,78.09,66.47,53.3;2026-06-09,80.52,78.19,66.61,51;2026-06-10,79.6,78.24,66.74,49.4;2026-06-11,81.28,78.36,66.89,50.6;2026-06-12,81.62,78.49,67.03,49.6;2026-06-15,82.58,78.65,67.19,47.8;2026-06-16,84.02,78.86,67.35,48.1;2026-06-17,85.38,79.12,67.53,48.9;2026-06-18,86.86,79.42,67.73,49.4;2026-06-19,87.1,79.72,67.92,51.6;2026-06-22,88.56,80.07,68.12,52.7;2026-06-23,86.1,80.3,68.3,52.5;2026-06-24,86.58,80.55,68.49,53.8;2026-06-25,86.72,80.79,68.67,53.9;2026-06-26,84.52,80.94,68.82,51.6;2026-06-29,85.44,81.12,68.99,53.3;2026-06-30,87.58,81.37,69.17,55.6;2026-07-01,86.18,81.56,69.34,55.2;2026-07-02,84.92,81.69,69.5,53.8;2026-07-03,87.38,81.91,69.68,55.9;2026-07-06,87.1,82.12,69.85,58.2;2026-07-07,83.36,82.16,69.98,56.5;2026-07-08,82.36,82.17,70.11,56.2;2026-07-09,84.68,82.27,70.25,55.5;2026-07-10,83.58,82.32,70.39,54.5;2026-07-13,83.82,82.38,70.52,55.8;2026-07-14,85.48,82.5,70.67,57.9;2026-07-15,83.18,82.53,70.79,54.9;2026-07-16,78.26,82.36,70.87,50.5;2026-07-17,79.2,82.24,70.95,55.1;2026-07-20,79.28,82.12,71.03,53.3;2026-07-21,80.88,82.07,71.13,55.5;2026-07-22,80.7,82.02,71.23,56.5;2026-07-23,79.86,81.93,71.31,55.4;2026-07-24,80,81.86,71.4,55;2026-07-27,79,81.75,71.47,53.4;2026-07-28,77.42,81.58,71.53,52.4;2026-07-29,76.3,81.37,71.58,50;2026-07-30,78.66,81.26,71.65,52.7;2026-07-31,79.52,81.2,71.73,50.6;2026-08-03,80.08,81.15,71.81,51.9;2026-08-04,81.66,81.17,71.91,52.1;2026-08-05,82.34,81.22,72.01,52.2;2026-08-06,82.32,81.26,72.12,52.7;2026-08-07,81.76,81.28,72.21,52.1;2026-08-10,81.8,81.3,72.31,50.8;2026-08-11,82.64,81.35,72.41,51.2;2026-08-12,83.48,81.44,72.52,50.4;2026-08-13,83.24,81.51,72.63,49.7;2026-08-14,82.78,81.56,72.73,48.9;2026-08-17,83,81.61,72.83,47.5;2026-08-18,80.56,81.57,72.91,46.3;2026-08-19,80.38,81.53,72.98,45.4;2026-08-20,79.6,81.45,73.05,44.2;2026-08-21,80.2,81.4,73.12,43.9;2026-08-24,78.18,81.27,73.17,42.4;2026-08-25,79.62,81.21,73.23,42.6;2026-08-26,79.7,81.15,73.3,43.2;2026-08-27,79.28,81.08,73.36,41.5;2026-08-28,80.1,81.04,73.42,41.8;2026-08-31,79,80.96,73.48,40.5;2026-09-01,77.88,80.84,73.52,39.5;2026-09-02,77.46,80.71,73.56,39.7;2026-09-03,77.22,80.57,73.6,39.9;2026-09-04,77.76,80.46,73.64,41;2026-09-07,79,80.4,73.69,41.7;2026-09-08,80.98,80.42,73.77,43.3;2026-09-09,78.32,80.34,73.81,41.2;2026-09-10,77.86,80.24,73.85,40.5;2026-09-11,78.66,80.18,73.9,40.6;2026-09-14,75.44,80,73.92,39.8;2026-09-15,76.68,79.87,73.94,41.1;2026-09-16,78.26,79.8,73.99,42.3;2026-09-17,79.52,79.79,74.04,42.4;2026-09-18,80.02,79.8,74.1,39.1;2026-09-21,82.14,79.89,74.18,39.4;2026-09-22,83.1,80.02,74.27,39.7;2026-09-23,82.42,80.11,74.35,38.2;2026-09-24,80.5,80.13,74.41,36.4;2026-09-25,80.18,80.13,74.47,35.5;2026-09-28,79.78,80.12,74.52,34.8;2026-09-29,80.78,80.14,74.58,34.2;2026-09-30,79.42,80.11,74.63,31.6;2026-10-01,79.62,80.09,74.68,31.3;2026-10-02,81.9,80.17,74.75,32.1;2026-10-05,81.7,80.23,74.82,32.1;2026-10-06,82.58,80.32,74.9,33;2026-10-07,79.88,80.3,74.95,31;2026-10-08,78.8,80.24,74.99,30;2026-10-09,79.64,80.22,75.03,31.3;2026-10-12,80.02,80.21,75.08,31.3;2026-10-13,79.72,80.19,75.13,30.9;2026-10-14,78.88,80.14,75.17,29.3;2026-10-15,76.2,79.99,75.18,32;2026-10-16,75.68,79.82,75.18,29.2;2026-10-19,74.7,79.62,75.18,28.6;2026-10-20,70.96,79.28,75.14,28;2026-10-21,71.84,78.98,75.1,29.6;2026-10-22,68.92,78.59,75.04,27.8;2026-10-23,67.78,78.17,74.97,26.2;2026-10-26,69.68,77.83,74.92,28.2;2026-10-27,71.5,77.59,74.88,30.8;2026-10-28,72.88,77.4,74.86,31.7;2026-10-29,73.12,77.23,74.85,31.2;2026-10-30,70.68,76.98,74.8,28.1;2026-11-02,71.34,76.75,74.77,29.2;2026-11-03,72.5,76.59,74.75,31.1;2026-11-04,70.46,76.35,74.7,26.6;2026-11-05,67.5,76,74.63,23.6;2026-11-06,66.98,75.65,74.56,24.5;2026-11-09,68.6,75.37,74.5,25.9;2026-11-10,68.98,75.12,74.44,24;2026-11-11,70.7,74.95,74.4,24.4;2026-11-12,70.42,74.77,74.37,24;2026-11-13,69.96,74.58,74.32,22.2;2026-11-16,69.22,74.37,74.27,21;2026-11-17,68.02,74.12,74.21,19.9;2026-11-18,67.98,73.88,74.15,18.4;2026-11-19,68.22,73.66,74.09,16.7;2026-11-20,65.34,73.33,74,14.6;2026-11-23,68.32,73.14,73.94,17.3;2026-11-24,65.44,72.83,73.86,14.7;2026-11-25,63.36,72.46,73.75,11.2;2026-11-26,65.24,72.18,73.67,10.2;2026-11-27,65.74,71.93,73.59,8.9;2026-11-30,67.6,71.76,73.53,10.7;2026-12-01,69.22,71.66,73.49,12.8`.split(";").map(r=>{const a=r.split(",");return [a[0],...a.slice(1).map(Number)]});
+
+const fmtN=(v,d=2)=>v.toLocaleString("de-CH",{minimumFractionDigits:d,maximumFractionDigits:d});
+const fmtD=s=>{const [y,m,d]=s.split("-");return d+"."+m+"."+y.slice(2)};
+const NS="http://www.w3.org/2000/svg";
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+
+function scoreTable(id,rows){
+  let tot=0,max=0;
+  const html='<thead><tr><th>Kriterium</th><th>Stand</th><th class="num">Punkte</th><th style="width:22%"></th></tr></thead><tbody>'+rows.map(r=>{tot+=r[2];max+=r[3];const p=r[2]/r[3];const c=p>=.75?"var(--good)":p>=.45?"var(--warn)":"var(--bad)";
+    return `<tr><td>${r[0]}</td><td class="muted">${r[1]}</td><td class="num">${r[2]} / ${r[3]}</td><td><div class="bar"><i style="width:${p*100}%;background:${c}"></i></div></td></tr>`}).join("")+`<tr class="total"><td>Total</td><td></td><td class="num">${tot} / ${max}</td><td></td></tr></tbody>`;
+  document.getElementById(id).innerHTML=html;return tot;
+}
+const qs=scoreTable("q-tbl",Q), ts=scoreTable("t-tbl",T);
+document.getElementById("q-val").textContent=qs;document.getElementById("t-val").textContent=ts;
+document.getElementById("q-pin").style.left=qs+"%";document.getElementById("t-pin").style.left=ts+"%";
+
+document.getElementById("fin-rows").innerHTML=FIN.map(r=>`<tr><td>${r[0]}</td><td class="num">${r[1].toLocaleString("de-CH")}</td><td class="num">${r[2]}</td><td class="num">${r[3]}</td><td class="num">${fmtN(r[4])}</td><td class="num">${r[5].toLocaleString("de-CH")}</td><td class="num">${r[6]}</td><td class="num">${r[7]}</td></tr>`).join("");
+
+/* generic line chart */
+function lineChart(host,{dates,series,bands=[],yFmt=v=>fmtN(v),h=300,zero=false,refs=[],pad}){
+  const W_=800,H=h,m={t:12,r:56,b:28,l:8};
+  const all=series.flatMap(s=>s.values).concat(bands.flatMap(b=>[b.from,b.to])).concat(refs.map(r=>r.v));
+  if(zero)all.push(0);
+  let lo=Math.min(...all),hi=Math.max(...all);const sp=(hi-lo)||1;lo-=sp*.06;hi+=sp*.06;
+  if(pad){lo=pad[0];hi=pad[1]}
+  const n=dates.length,x=i=>m.l+i*(W_-m.l-m.r)/(n-1),y=v=>m.t+(hi-v)*(H-m.t-m.b)/(hi-lo);
+  const svg=el("svg",{viewBox:`0 0 ${W_} ${H}`,role:"img"});
+  // grid
+  const steps=5;for(let k=0;k<=steps;k++){const v=lo+(hi-lo)*k/steps;el("line",{x1:m.l,x2:W_-m.r,y1:y(v),y2:y(v),stroke:"var(--grid)","stroke-width":1},svg);
+    const t=el("text",{x:W_-m.r+6,y:y(v)+4,"font-size":11,fill:"var(--muted)","font-family":"IBM Plex Mono, monospace"},svg);t.textContent=yFmt(v)}
+  bands.forEach(b=>{el("rect",{x:m.l,width:W_-m.l-m.r,y:y(Math.max(b.from,b.to)),height:Math.abs(y(b.from)-y(b.to)),fill:b.type==="res"?"var(--zone-res)":"var(--zone-sup)"},svg)});
+  refs.forEach(r=>{el("line",{x1:m.l,x2:W_-m.r,y1:y(r.v),y2:y(r.v),stroke:"var(--muted)","stroke-dasharray":"4 4","stroke-width":1},svg);
+    const t=el("text",{x:m.l+4,y:y(r.v)-4,"font-size":11,fill:"var(--muted)"},svg);t.textContent=r.label});
+  if(zero)el("line",{x1:m.l,x2:W_-m.r,y1:y(0),y2:y(0),stroke:"var(--muted)","stroke-width":1},svg);
+  // x labels
+  const every=Math.ceil(n/6);for(let i=0;i<n;i+=every){const t=el("text",{x:x(i),y:H-8,"font-size":11,fill:"var(--muted)","text-anchor":"middle","font-family":"IBM Plex Mono, monospace"},svg);const d=dates[i];t.textContent=d.slice(5,7)+"/"+d.slice(2,4)}
+  series.forEach(s=>{const dpath=s.values.map((v,i)=>(i?"L":"M")+x(i).toFixed(1)+","+y(v).toFixed(1)).join("");
+    el("path",{d:dpath,fill:"none",stroke:s.color,"stroke-width":s.w||2,"stroke-linejoin":"round","stroke-linecap":"round"},svg);
+    const lv=s.values[n-1];el("circle",{cx:x(n-1),cy:y(lv),r:3.5,fill:s.color,stroke:"var(--surface)","stroke-width":2},svg)});
+  // hover
+  const cross=el("line",{y1:m.t,y2:H-m.b,stroke:"var(--muted)","stroke-width":1,opacity:0},svg);
+  const ov=el("rect",{x:m.l,y:m.t,width:W_-m.l-m.r,height:H-m.t-m.b,fill:"transparent"},svg);
+  host.appendChild(svg);
+  const tip=document.createElement("div");tip.className="tip";tip.hidden=true;host.appendChild(tip);
+  function move(ev){const r=svg.getBoundingClientRect();const px=(ev.clientX-r.left)*W_/r.width;let i=Math.round((px-m.l)/((W_-m.l-m.r)/(n-1)));i=Math.max(0,Math.min(n-1,i));
+    cross.setAttribute("x1",x(i));cross.setAttribute("x2",x(i));cross.setAttribute("opacity",1);
+    tip.innerHTML=`<div class="d">${fmtD(dates[i])}</div>`+series.map(s=>`<div><i class="sw" style="background:${s.color}"></i> ${s.name}: <b>${yFmt(s.values[i])}</b></div>`).join("");
+    tip.hidden=false;const hx=x(i)*r.width/W_;tip.style.left=Math.min(Math.max(0,hx+12),r.width-tip.offsetWidth)+"px";tip.style.top="8px"}
+  ov.addEventListener("pointermove",move);ov.addEventListener("pointerleave",()=>{tip.hidden=true;cross.setAttribute("opacity",0)});
+}
+function barChart(host,{labels,values,fmt,h=220,color,neg,tipExtra}){
+  const W_=800,H=h,m={t:18,r:8,b:28,l:8};
+  const hi=Math.max(0,...values),lo=Math.min(0,...values);const lo2=lo<0?lo*1.15:lo,hi2=hi*1.15||1;
+  const y=v=>m.t+(hi2-v)*(H-m.t-m.b)/(hi2-lo2);const n=values.length,bw=(W_-m.l-m.r)/n;
+  const svg=el("svg",{viewBox:`0 0 ${W_} ${H}`,role:"img"});
+  el("line",{x1:m.l,x2:W_-m.r,y1:y(0),y2:y(0),stroke:"var(--muted)","stroke-width":1},svg);
+  const tip=document.createElement("div");tip.className="tip";tip.hidden=true;
+  values.forEach((v,i)=>{const x0=m.l+i*bw+bw*.18,w=bw*.64,y0=y(Math.max(v,0)),hh=Math.max(1,Math.abs(y(v)-y(0)));
+    const r=el("rect",{x:x0,y:y0,width:w,height:hh,rx:4,fill:v<0?(neg||"var(--s2)"):(color||"var(--s1)")},svg);
+    const t=el("text",{x:x0+w/2,y:v<0?y(v)+13:y0-5,"font-size":11.5,fill:"var(--ink)","text-anchor":"middle","font-family":"IBM Plex Mono, monospace"},svg);t.textContent=fmt(v);
+    const l=el("text",{x:x0+w/2,y:H-8,"font-size":11.5,fill:"var(--muted)","text-anchor":"middle"},svg);l.textContent=labels[i];
+    const hit=el("rect",{x:m.l+i*bw,y:m.t,width:bw,height:H-m.t-m.b,fill:"transparent"},svg);
+    hit.addEventListener("pointerenter",()=>{tip.innerHTML=`<div class="d">${labels[i]}</div><b>${fmt(v)}</b>${tipExtra?tipExtra(i):""}`;tip.hidden=false;const R=svg.getBoundingClientRect();tip.style.left=Math.min((m.l+i*bw)*R.width/W_,R.width-tip.offsetWidth)+"px";tip.style.top="0px"});
+    hit.addEventListener("pointerleave",()=>tip.hidden=true)});
+  host.appendChild(svg);host.appendChild(tip);
+}
+barChart(document.getElementById("c-rev"),{labels:HALF.map(r=>r[0]),values:HALF.map(r=>r[1]),fmt:v=>fmtN(v,2),h:200});
+barChart(document.getElementById("c-margin"),{labels:MARGIN.map(r=>r[0]),values:MARGIN.map(r=>r[1]),fmt:v=>fmtN(v,1)+" %",h:200});
+barChart(document.getElementById("c-seas"),{labels:MON,values:SEAS,fmt:v=>(v>0?"+":"")+fmtN(v,1),h:220,tipExtra:i=>`<div>${SEASHIT[i]} % der Jahre positiv</div>`});
+const BANDS=[{"from": 78.9, "to": 83.7, "type": "res"}, {"from": 71.2, "to": 74.1, "type": "res"}, {"from": 61.5, "to": 63.4, "type": "sup"}, {"from": 54.8, "to": 57.0, "type": "sup"}], REFS=[{"v": 71.24, "label": "Trigger 71.24"}];
+const wd=W.map(r=>r[0]);
+lineChart(document.getElementById("c-week"),{dates:wd,series:[{name:"Kurs",values:W.map(r=>r[1]),color:"var(--s1)",w:2.5},{name:"EMA 50",values:W.map(r=>r[2]),color:"var(--s2)"},{name:"EMA 200",values:W.map(r=>r[3]),color:"var(--s3)"}],bands:BANDS,yFmt:v=>fmtN(v,0),h:320});
+lineChart(document.getElementById("c-adw"),{dates:wd,series:[{name:"A/D Woche",values:W.map(r=>r[5]),color:"var(--s1)"}],yFmt:v=>fmtN(v,0),h:220,zero:true});
+lineChart(document.getElementById("c-rsiw"),{dates:wd,series:[{name:"RSI Woche",values:W.map(r=>r[4]),color:"var(--s1)"}],yFmt:v=>fmtN(v,0),h:220,refs:[{v:70,label:"70 überkauft"},{v:30,label:"30 überverkauft"}],pad:[10,90]});
+const dd=DD.map(r=>r[0]);
+lineChart(document.getElementById("c-day"),{dates:dd,series:[{name:"Kurs",values:DD.map(r=>r[1]),color:"var(--s1)",w:2.5},{name:"EMA 50",values:DD.map(r=>r[2]),color:"var(--s2)"},{name:"EMA 200",values:DD.map(r=>r[3]),color:"var(--s3)"}],bands:BANDS,refs:REFS,yFmt:v=>fmtN(v,0),h:260});
+lineChart(document.getElementById("c-add"),{dates:dd,series:[{name:"A/D Tag",values:DD.map(r=>r[4]),color:"var(--s1)"}],yFmt:v=>fmtN(v,0),h:260,zero:true});
+</script>

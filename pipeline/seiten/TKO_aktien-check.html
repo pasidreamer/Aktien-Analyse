@@ -1,0 +1,402 @@
+<title>TKO Group Holdings Aktien-Check</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#F3F5F7; --surface:#FFFFFF; --ink:#141B24; --muted:#5A6573; --line:#DDE2E8; --grid:#E9EDF1;
+  --accent:#2F45B5; --accent-soft:#E6E9F8; --chip:#EBEEF2;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a;
+  --good:#1D7A4B; --good-bg:#E3F3EA; --warn:#9A6200; --warn-bg:#FBF0DC; --bad:#B2362A; --bad-bg:#FBE6E3;
+  --zone-sup:rgba(29,122,75,.10); --zone-res:rgba(178,54,42,.09);
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#10151C; --surface:#18202A; --ink:#E8ECF1; --muted:#9AA6B4; --line:#2A3441; --grid:#232C38;
+    --accent:#8C9DF2; --accent-soft:#252E52; --chip:#222B37;
+    --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+    --good:#6FD39B; --good-bg:#16342A; --warn:#F0BC5E; --warn-bg:#3A2C12; --bad:#F2897D; --bad-bg:#3E1D1A;
+    --zone-sup:rgba(111,211,155,.12); --zone-res:rgba(242,137,125,.11);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#10151C; --surface:#18202A; --ink:#E8ECF1; --muted:#9AA6B4; --line:#2A3441; --grid:#232C38;
+  --accent:#8C9DF2; --accent-soft:#252E52; --chip:#222B37;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+  --good:#6FD39B; --good-bg:#16342A; --warn:#F0BC5E; --warn-bg:#3A2C12; --bad:#F2897D; --bad-bg:#3E1D1A;
+  --zone-sup:rgba(111,211,155,.12); --zone-res:rgba(242,137,125,.11);
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55;padding-inline:16px;padding-block:24px 56px}
+.wrap{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:32px}
+h1,h2,h3{font-family:var(--display);font-stretch:85%;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,7vw,48px);font-weight:800;line-height:1}
+h2{font-size:24px;font-weight:700}
+h3{font-size:17px;font-weight:700;font-stretch:95%}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.muted{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+section{display:flex;flex-direction:column;gap:14px}
+.lead{max-width:68ch;color:var(--muted)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:stretch}
+.hero .id{display:flex;flex-direction:column;gap:10px;justify-content:space-between}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price b{font-family:var(--display);font-size:34px;font-weight:700}
+.meta{font-size:13px;color:var(--muted)}
+.verdict{font-size:15px;padding:12px 14px;border-radius:10px;background:var(--chip)}
+.scales{display:flex;flex-direction:column;gap:18px}
+.scale-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.scale-h span{font-size:13px;color:var(--muted)}
+.scale-h b{font-family:var(--display);font-size:28px;line-height:1}
+.track{position:relative;height:12px;border-radius:6px;background:linear-gradient(90deg,#C8412F 0%,#E0892F 30%,#E3B63A 50%,#8BBF4B 68%,#2E9A5B 100%);margin-top:8px}
+.pin{position:absolute;top:-5px;width:4px;height:22px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 2px var(--surface);transform:translateX(-2px)}
+.ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-family:var(--mono);margin-top:6px}
+.state{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;margin-top:8px}
+.st-good{background:var(--good-bg);color:var(--good)}
+.st-warn{background:var(--warn-bg);color:var(--warn)}
+.st-bad{background:var(--bad-bg);color:var(--bad)}
+/* tables */
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;color:var(--muted);font-weight:500;font-family:var(--mono);text-transform:uppercase;letter-spacing:.05em}
+td.num,th.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.total td{font-weight:700;border-bottom:none}
+.pts{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:6px;border-radius:3px;background:var(--chip);min-width:60px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:3px}
+/* grids */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;border-left:4px solid var(--line)}
+.kpi.g{border-left-color:var(--good)}.kpi.w{border-left-color:var(--warn)}.kpi.b{border-left-color:var(--bad)}
+.kpi span{font-size:12px;color:var(--muted)}
+.kpi b{font-family:var(--mono);font-size:19px;font-weight:500;font-variant-numeric:tabular-nums}
+.kpi em{font-style:normal;font-size:12.5px;color:var(--muted)}
+/* charts */
+.chart{position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:3px;border-radius:2px;display:inline-block}
+.swb{width:12px;height:10px;border-radius:2px;display:inline-block}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12.5px;box-shadow:0 4px 14px rgba(0,0,0,.12);white-space:nowrap;z-index:2}
+.tip b{font-family:var(--mono);font-weight:500}
+.tip .d{font-family:var(--mono);color:var(--muted);font-size:11.5px}
+.note{font-size:13.5px;color:var(--muted)}
+ul.clean{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.pro li::marker{color:var(--good)} .con li::marker{color:var(--bad)}
+.zones{display:flex;flex-direction:column;gap:8px}
+.zone{display:grid;grid-template-columns:120px 1fr;gap:10px;align-items:baseline;padding:10px 12px;border-radius:10px;background:var(--chip);font-size:14px}
+.zone b{font-family:var(--mono);font-weight:500}
+.zone.r{border-left:4px solid var(--bad)} .zone.s{border-left:4px solid var(--good)} .zone.t{border-left:4px solid var(--accent)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px;color:var(--muted);max-width:70ch}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+footer{font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:6px;max-width:80ch}
+footer a{color:var(--accent)}
+@media (max-width:760px){.hero,.two{grid-template-columns:1fr}.zone{grid-template-columns:1fr;gap:2px}}
+</style>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="card id">
+    <div>
+      <div class="eyebrow">Aktien-Check · 1.12.2026</div>
+      <h1>TKO Group Holdings</h1>
+      <p class="meta">TKO Group Holdings, Inc. · NYSE: TKO · Kampfsport und Unterhaltung (UFC, WWE), Sportvermarktung (IMG, On Location, PBR) · New York, USA</p>
+    </div>
+    <div class="price"><b>202.73 $</b><span class="meta">Schluss 1.12.2026 · 52 Wochen: 170.14 bis 226.94 $ · Allzeithoch: 226.94 $ am 26.2.2026</span></div>
+    <p class="verdict"><b>Kurz gesagt:</b> TKO besitzt die Kampfsport-Liga UFC und die Wrestling-Show WWE. Das Geld kommt vor allem aus langen Verträgen mit Fernsehsendern und Streamingdiensten. Seit Januar 2026 zeigt Paramount die UFC für deutlich mehr Geld: Im 3. Quartal stieg der UFC-Umsatz um 60 %, der ganze Umsatz um 21 % auf 1.36 Mrd. $ (Zahlen vom 4.11.2026). Die Prognose für 2026 wurde zum zweiten Mal angehoben. Die Aktie fiel vom Allzeithoch 226.94 $ (26.2.) bis 170.14 $ (28.10.) und steht jetzt wieder bei 202.73 $. Qualität hellgrün (67): hohe Betriebsgewinne (Marge vor Abschreibungen 41 %) und viel Free Cashflow, aber die Gewinne laut Rechnungslegung sind wegen der Firmenstruktur kaum vergleichbar und der Aktienrückkauf wird mit neuen Schulden bezahlt. Timing hellgrün (68): Der Kurs bricht gerade nach oben aus einer 23-wöchigen Seitwärtsphase aus. Keine Anlageberatung.</p>
+  </div>
+  <div class="card scales">
+    <div>
+      <div class="scale-h"><span>Qualität · Ist die Firma kaufenswert?</span><b id="q-val">67</b></div>
+      <div class="track"><i class="pin" id="q-pin"></i></div>
+      <div class="ticks"><span>0</span><span>30</span><span>45</span><span>60</span><span>75</span><span>100</span></div>
+      <span class="state st-good">● Solide</span>
+    </div>
+    <div>
+      <div class="scale-h"><span>Timing · Ist jetzt der Zeitpunkt?</span><b id="t-val">68</b></div>
+      <div class="track"><i class="pin" id="t-pin"></i></div>
+      <div class="ticks"><span>0</span><span>30</span><span>45</span><span>60</span><span>75</span><span>100</span></div>
+      <span class="state st-good">● Einstieg in Zonen möglich</span>
+    </div>
+    <p class="note">Skala: unter 30 rot · 30–45 orange · 45–60 gelb · 60–75 hellgrün · ab 75 grün. Beide Werte setzen sich aus festen Kriterien zusammen, siehe unten.</p>
+  </div>
+</header>
+
+<section>
+  <h2>Was die Firma macht</h2>
+  <p class="lead">TKO entstand im September 2023 aus dem Zusammenschluss von UFC (gemischter Kampfsport) und WWE (Wrestling). Am 28.2.2025 kamen von der Muttergesellschaft Endeavor die Sportvermarkter IMG, On Location (Tickets und VIP-Pakete für Grossanlässe wie die Fussball-WM 2026) und die Rodeo-Liga PBR dazu. Umsatz im 3. Quartal 2026: <b>UFC</b> 519 Mio. $, <b>WWE</b> 399 Mio. $, <b>IMG</b> 391 Mio. $. Der wichtigste Teil sind Medienrechte: Fernsehsender und Streamingdienste zahlen über viele Jahre feste Beträge, um die Kämpfe und Shows zeigen zu dürfen. Die UFC läuft seit Januar 2026 bei Paramount (Skydance), WWE Raw bei Netflix und die grossen WWE-Events seit September 2025 bei ESPN. Neu ist Zuffa Boxing, eine eigene Box-Liga mit über 100 Boxern unter Vertrag. <b>Wichtig zur Firmenstruktur:</b> Die Börsenfirma TKO Group Holdings besitzt nur 38.5 % der eigentlichen Betriebsfirma (TKO OpCo, Stand 30.9.2026). Den Rest halten Endeavor und deren Besitzer Silver Lake. Sie kontrollieren damit die Firma. Chef von TKO ist Ari Emanuel, UFC-Chef Dana White.</p>
+  <p class="lead">2025 lag die Aktie lange zwischen 150 und 200 $. Ende 2025 und Anfang 2026 stieg sie auf das Allzeithoch von 226.94 $ (26.2.2026), getrieben vom neuen UFC-Vertrag mit Paramount. Danach fiel sie in mehreren Wellen bis auf 170.14 $ (28.10.2026), rund 25 % tiefer. Gründe laut Berichten: schwache Ticketeinnahmen bei WWE (im 3. Quartal nur 1 grosses Live-Event statt 4), Insider-Verkäufe und Sorgen, dass der Aktienrückkauf mit neuen Schulden bezahlt wird. Am 4.11.2026 kamen die Zahlen zum 3. Quartal: Gewinn pro Aktie 1.33 $ statt erwartet 1.20 $, Umsatz 1.36 Mrd. $ (knapp unter den erwarteten 1.37 Mrd. $), Prognose für 2026 erneut leicht erhöht. Die Aktie stieg von 187.20 $ vor den Zahlen auf 202.73 $ (1.12.). Das Geschäft hat sich verbessert, der Rückgang bis Oktober war eher Stimmung.</p>
+</section>
+
+<section>
+  <h2>Fundamental: die Zahlen</h2>
+  <div class="kpis">
+<div class="kpi g"><span>Umsatzwachstum</span><b>+21 %</b><em>3. Quartal 2026 gegen Vorjahr (1.36 Mrd. $). IMG ist in beiden Quartalen enthalten, das ist also echtes Wachstum. Für ganz 2026 erwartet TKO 5.79 bis 5.83 Mrd. $, rund 23 % mehr als 2025 (4.74 Mrd. $), ein Teil davon wegen IMG, das 2025 erst ab März dabei war.</em></div>
+<div class="kpi g"><span>Marge vor Abschreibungen</span><b>41 %</b><em>Bereinigter Betriebsgewinn vor Abschreibungen (EBITDA) im 3. Quartal: 556 Mio. $ auf 1.36 Mrd. $ Umsatz. Vorjahr 32 %. EBITDA ist der Gewinn aus dem Geschäft, bevor Zinsen, Steuern und Abschreibungen auf gekaufte Marken abgezogen werden. Laut Rechnungslegung (nach Abschreibungen) liegt die Betriebsmarge bei 21.4 % (12 Monate).</em></div>
+<div class="kpi w"><span>Gewinn pro Aktie (EPS)</span><b>2.85 $</b><em>Letzte 12 Monate bis Juni 2026 laut Rechnungslegung. Im 3. Quartal 1.33 $ (Vorjahr 0.47 $). Achtung: Dieser Wert ist wegen der Firmenstruktur verzerrt (siehe KGV).</em></div>
+<div class="kpi w"><span>ROIC</span><b>14.1 %</b><em>Kapitalrendite laut Daten der App: Auf 100 $ investiertes Kapital rund 14 $ Gewinn. Mittelmässig, weil in der Bilanz viel Geld für gekaufte Marken (WWE, IMG) steckt.</em></div>
+<div class="kpi g"><span>Free Cashflow</span><b>1.67 Mrd. $</b><em>Letzte 12 Monate bis Juni 2026, 2025 waren es 1.16 Mrd. $. Das ist das Geld, das nach den Investitionen übrig bleibt. Achtung: In den ersten 9 Monaten 2026 stecken rund 604 Mio. $ Vorauszahlungen für VIP-Pakete der Fussball-WM. Ohne diese lag der Free Cashflow etwa auf Vorjahreshöhe.</em></div>
+<div class="kpi w"><span>Schulden</span><b>1.7 × EBITDA</b><em>Nettoschulden rund 4.0 Mrd. $ (4.65 Mrd. $ Schulden minus 0.63 Mrd. $ Cash, 30.9.2026). Mit dem erwarteten EBITDA 2026 (rund 2.3 Mrd. $) wären sie in knapp 2 Jahren bezahlt. TKO will den Rest des Rückkaufs (rund 0.94 Mrd. $) vor allem mit neuen Schulden bezahlen.</em></div>
+<div class="kpi r"><span>KGV</span><b>71</b><em>202.73 $ / 2.85 $. Wirkt sehr teuer, ist aber verzerrt: Die Börsenfirma besitzt nur 38.5 % der Betriebsfirma, der Gewinnanteil von Endeavor/Silver Lake wird herausgerechnet, und hohe Abschreibungen auf gekaufte Marken drücken den Gewinn. Besser vergleichbar: Kurs zu Free Cashflow rund 20 (StockAnalysis, 17.10.2026), also rund 5 % Free-Cashflow-Rendite.</em></div>
+<div class="kpi w"><span>Dividende</span><b>1.6 %</b><em>0.79 $ pro Quartal, also 3.16 $ pro Jahr. 4 Zahlungen (jeweils Ende März, Juni, September und Dezember). 2025 waren es 2.30 $. Die Dividende ist höher als der Gewinn laut Rechnungslegung, aus dem Free Cashflow aber gut bezahlbar.</em></div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <h3>Umsatz pro Quartal (Mrd. $)</h3>
+      <p class="note">Alle 4 letzten Quartale lagen über dem Vorjahr: +12 %, +26 %, +18 % und +21 %. Das 1. Quartal 2026 ist wegen IMG (seit 28.2.2025 dabei) aufgebläht. Das 4. Quartal 2024 ist aus Jahres- und Quartalszahlen abgeleitet. Umsatz schwankt mit der Zahl grosser Live-Events pro Quartal.</p>
+      <div class="chart" id="c-rev"></div>
+    </div>
+    <div class="card">
+      <h3>Operative Marge pro Jahr</h3>
+      <p class="note">Betriebsgewinn pro 100 $ Umsatz laut Rechnungslegung. 2021 und 2022 nur UFC (sehr profitabel), ab 2023 mit WWE und hohen Kosten für den Zusammenschluss, ab 2025 mit IMG. Seit 2024 steigt die Marge wieder. Die bereinigte EBITDA-Marge lag im 3. Quartal 2026 bei 41 %.</p>
+      <div class="chart" id="c-margin"></div>
+    </div>
+  </div>
+  <div class="card tbl">
+    <table>
+      <thead><tr><th>Jahr</th><th class="num">Umsatz Mrd. $</th><th class="num">Wachstum</th><th class="num">Op. Marge</th><th class="num">EPS $</th><th class="num">Free Cashflow</th><th class="num">ROIC</th><th class="num">KGV</th></tr></thead>
+      <tbody id="fin-rows"></tbody>
+    </table>
+  </div>
+  <p class="note"><b>Hinweis:</b> Umsatz und FCF in Mio. $. 2021 und 2022 nur UFC (vor dem Zusammenschluss mit WWE im September 2023), IMG und On Location ab 28.2.2025. Jahre laut StockAnalysis, letzte 12 Monate bis Juni 2026. EPS laut Rechnungslegung, wegen der Firmenstruktur (Börsenfirma hält nur 38.5 %) schwer vergleichbar. KGV 2024 (1'227) und 2025 (84) nicht aussagekräftig, darum kein eigener Schnitt. ROIC nur für die letzten 12 Monate aus den Daten der App.</p>
+</section>
+
+<section>
+  <h2>Qualität: 67 von 100</h2>
+  <div class="card tbl"><table id="q-tbl"></table></div>
+</section>
+
+<section>
+  <h2>Technik: Wochenchart (2 Jahre)</h2>
+  <div class="card">
+    <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Kurs</span><span><i class="sw" style="background:var(--s2)"></i>EMA 50</span><span><i class="sw" style="background:var(--s3)"></i>EMA 200</span><span><i class="swb" style="background:var(--zone-sup);border:1px solid var(--good)"></i>Unterstützung</span><span><i class="swb" style="background:var(--zone-res);border:1px solid var(--bad)"></i>Widerstand</span></div>
+    <div class="chart" id="c-week"></div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <h3>A/D-Linie, Woche</h3>
+      <p class="note">Steigt, wenn die Kurse eher nahe am Wochenhoch schliessen (Käufer), fällt bei Schluss nahe am Tief (Verkäufer). Werte in Mio. Aktien. Negativ in der Woche: Im Juni 2026 stand die A/D bei rund 173, heute bei 147.8, obwohl der Kurs (202.73 $) etwa gleich hoch ist wie damals. Über die Monate wurde also eher verkauft. Seit dem Tief im Oktober (146.3) dreht sie leicht nach oben.</p>
+      <div class="chart" id="c-adw"></div>
+    </div>
+    <div class="card">
+      <h3>RSI, Woche</h3>
+      <p class="note">Unter 30 überverkauft, über 70 überkauft. 57, neutral bis leicht positiv. Beim Hoch im Februar 2026 lag er bei 66, beim Tief im Oktober bei 40.</p>
+      <div class="chart" id="c-rsiw"></div>
+    </div>
+  </div>
+
+  <h2>Technik: Tageschart (1 Jahr)</h2>
+  <div class="two">
+    <div class="card">
+      <h3>Kurs, Tag</h3>
+      <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Kurs</span><span><i class="sw" style="background:var(--s2)"></i>EMA 50</span><span><i class="sw" style="background:var(--s3)"></i>EMA 200</span></div>
+      <div class="chart" id="c-day"></div>
+    </div>
+    <div class="card">
+      <h3>A/D-Linie, Tag</h3>
+      <p class="note">Positiv im Tag: An den drei Tiefs im Oktober fiel der Kurs leicht (171.19, 170.92 und 170.14 $), die Tages-A/D stieg aber (0.2, 1.4 und 1.9). Das ist eine bullische Divergenz: Käufer haben unten eingesammelt. Seither stieg die A/D bis 7.1 (1.12.), zusammen mit dem Kurs.</p>
+      <div class="chart" id="c-add"></div>
+    </div>
+  </div>
+
+  <div class="card tbl">
+    <table>
+      <thead><tr><th>Indikator</th><th>Tag</th><th>Woche</th><th>Bedeutung</th></tr></thead>
+      <tbody>
+<tr><td>Kurs vs. EMA 50</td><td class="pts">202.73 &gt; 187.19</td><td class="pts">202.73 &gt; 187.86</td><td>Über der mittelfristigen Linie auf beiden Zeitebenen.</td></tr>
+<tr><td>Kurs vs. EMA 200</td><td class="pts">202.73 &gt; 188.76</td><td class="pts">202.73 &gt; 149.15</td><td>Über der langfristigen Linie, in der Woche deutlich.</td></tr>
+<tr><td>EMA 50 vs. EMA 200</td><td class="pts">50 knapp unter 200 (Death Cross am 27.7.2026)</td><td class="pts">50 über 200 (seit April 2021)</td><td>Woche im Aufwärtstrend. Im Tag liegen beide Linien fast gleichauf, ein neues Golden Cross ist nah.</td></tr>
+<tr><td>RSI (14)</td><td class="pts">64.7</td><td class="pts">57.3</td><td>Tag steigt kräftig, noch nicht überkauft. Woche neutral.</td></tr>
+<tr><td>A/D</td><td class="pts">steigt seit Oktober, bullische Divergenz an den Tiefs</td><td class="pts">seit Juni deutlich gefallen, dreht leicht</td><td>Tag positiv, Woche negativ.</td></tr>
+<tr><td>Volumen</td><td colspan="2">Ø 20 Tage 1.25 Mio. vs. Ø 100 Tage 1.10 Mio. Aktien</td><td>Der Anstieg seit den Zahlen kommt mit etwas mehr Handel als üblich.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>Struktur und Zonen (Smart Money Concept)</h2>
+  <p class="lead">Im Wochenchart liegt TKO seit Juni 2026 in einer Seitwärtsphase (Range) zwischen 173.07 $ (Wochenschluss 18.10.) und 201.28 $ (Wochenschluss 9.8.), 23 Wochen lang. Das ist eine Umverteilung: Ein Teil der Anleger verkauft, ein anderer sammelt ein. Im Tageschart bildete der Kurs im Oktober einen dreifachen Boden (171.19 $ am 1.10., 170.92 $ am 14.10., 170.14 $ am 28.10.) mit steigender A/D, das spricht für Einsammeln (Akkumulation). Nach den Zahlen brach der Kurs über die Hochs vom Oktober (183.36 $) aus und stieg bis 201.98 $ (11.11.). Das nächste Tief bei 177.56 $ (20.11.) lag höher als die Oktober-Tiefs, und am 1.12. schloss der Kurs mit 202.73 $ über dem letzten Hoch: höhere Hochs und höhere Tiefs im Tageschart, ein Bruch der Struktur nach oben. Bestätigt wäre der Ausbruch aus der Range mit einem Wochenschluss über 201.30 $. Haltestellen darunter: die Tages-EMAs um 187 bis 189 $, dann der Oktober-Boden bei 170 bis 177.60 $. Bricht dieser, liegt die nächste frühere Range bei 140 bis 155 $ (Dezember 2024 bis Januar 2025), darunter das Tief von 133.07 $ (März 2025). Widerstände darüber: die Range von Dezember 2025 bis Februar 2026 (199.63 bis 217.44 $) mit den Hochs vom Juni 2026 (212 bis 218.85 $), dann das Allzeithoch 226.94 $.</p>
+  <div class="zones">
+<div class="zone r"><b>226.94 $</b><span>Widerstand: Allzeithoch vom 26.2.2026.</span></div>
+<div class="zone r"><b>212.00–218.90 $</b><span>Widerstand: Hochs vom 1.6. (212 $), 12.6. (216.70 $) und 29.6.2026 (218.85 $), obere Hälfte der alten Range Dezember 2025 bis Februar 2026.</span></div>
+<div class="zone t"><b>203.10 $</b><span><b>Trigger:</b> Tagesschluss über 203.10 $ (Hoch vom 20.8.2026) und Wochenschluss über 201.30 $ (Oberkante der Range seit Juni). Am 1.12. stand der Kurs knapp darunter.</span></div>
+<div class="zone s"><b>186.30–191.50 $</b><span><b>Kaufzone 1:</b> Tages-EMA 50 und 200 (187.19 und 188.76 $), Wochen-EMA 50 (187.86 $), Tiefs vom 17.11. (186.25 $). Rücksetzer an die Ausbruchszone.</span></div>
+<div class="zone s"><b>170.10–177.60 $</b><span><b>Kaufzone 2:</b> Dreifacher Boden vom Oktober (170.14 bis 171.19 $), Tief vom 20.11. (177.56 $) und Range-Unterkante (Wochenschluss 173.07 $).</span></div>
+<div class="zone r"><b>170.00 $</b><span>Abbruch: Wochenschluss unter 170 $, also unter dem Oktober-Boden und der Range. Nächste Haltestelle dann 140 bis 155 $.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Smart Money, Insider und Saisonalität</h2>
+  <div class="two">
+    <div class="card">
+      <h3>Wer kauft, wer verkauft?</h3>
+      <ul class="clean" style="margin-top:8px">
+<li><b>Insider:</b> Keine Insider-Käufe gefunden. Nick Khan (Präsident, Verwaltungsrat) verkaufte 2026 regelmässig je rund 9'500 Aktien über einen vorab festgelegten Plan (Rule 10b5-1): am 22.1. zu rund 201 $, am 3.3. zu 220.29 $ und am 6.4. zu 198.59 $. Dazu kleine Verkäufe von Finanzchef Shane Kapral (InsiderTrades, Stand April 2026; spätere Daten nicht geprüft).</li>
+<li><b>Kontrolle:</b> Endeavor und Silver Lake halten über die Betriebsfirma 61.5 % und bestimmen die Firma. Kleine Aktionäre haben wenig Mitsprache.</li>
+<li><b>Rückkäufe:</b> Programm bis 3 Mrd. $, davon rund 0.94 Mrd. $ noch offen (4.11.2026). In 12 Monaten bis Juni 2026 kaufte TKO für 1.85 Mrd. $ zurück, rund 6 % des Börsenwerts (App: 30.5 Mrd. $). In den ersten 9 Monaten 2026 rund 1.12 Mrd. $, gleichzeitig 0.93 Mrd. $ neue Kredite. Am 5.11.2026 folgte eine neue Anleihe.</li>
+<li><b>Analysten:</b> 19 Analysten, Kursziel im Schnitt 232.37 $ (Daten der App), MarketBeat zählte im April 13 Kaufen, 5 Halten, 1 Verkaufen.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Saisonalität seit 1999</h3>
+      <p class="note">Durchschnittliche Monatsrendite in %. Daten seit 1999 (mit der Geschichte von WWE). Stark sind Dezember (+1.9 %, 64 % positive Jahre) und Januar (+3.2 %, 69 %). Februar +0.9 % (52 %).</p>
+      <div class="chart" id="c-seas"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Timing: 68 von 100</h2>
+  <div class="card tbl"><table id="t-tbl"></table></div>
+</section>
+
+<section>
+  <h2>Worauf du achten solltest: Unterbewertung und Wachstumsschub</h2>
+  <div class="card"><h3>Was die Börse befürchtet</h3><p class="note" style="margin:4px 0">Vor allem Stimmung: Umsatz, EBITDA und Prognose steigen. Die Sorgen betreffen vor allem WWE-Tickets, die Finanzierung des Rückkaufs und die Kontrolle durch die Grossaktionäre, nicht das Kerngeschäft.</p><ul class="clean"><li>Die Aktie fiel vom Allzeithoch 226.94 $ (26.2.2026) bis 170.14 $ (28.10.2026), rund 25 % tiefer, obwohl das Geschäft wuchs.</li><li>WWE schwächelt: Im 3. Quartal 2026 sank der WWE-Umsatz um 1 %, es gab nur 1 grosses Live-Event statt 4 und schwache Ticketeinnahmen.</li><li>TKO bezahlt den Aktienrückkauf (noch rund 0.94 Mrd. $ offen) vor allem mit neuen Schulden. In 9 Monaten kamen 0.93 Mrd. $ neue Kredite dazu.</li><li>Endeavor und Silver Lake kontrollieren 61.5 % der Betriebsfirma. Präsident Nick Khan verkaufte 2026 regelmässig Aktien, Käufe von Insidern gab es keine.</li></ul><h3 style="margin-top:12px">Was die Sorgen beenden könnte</h3><ul class="clean"><li>Boxkampf Fury gegen Joshua bei Netflix: zeigt, ob Zuffa Boxing ein Geschäft wird <span class="muted">(Dezember 2026)</span></li><li>Zahlen 4. Quartal und Ausblick 2027: wächst WWE wieder, wie hoch steigen die Schulden? <span class="muted">(voraussichtlich Ende Februar 2027 (Termin nicht bestätigt))</span></li><li>Fussball-WM 2026 über On Location abgerechnet (rund 90 Mio. $ EBITDA erwartet) <span class="muted">(Zahlen 2026 und 2027)</span></li></ul><h3 style="margin-top:12px">Wachstumsschub: Wachstumsschub möglich</h3><ul class="clean"><li><b>UFC bei Paramount:</b> Seit Januar 2026 zahlt Paramount deutlich mehr für die UFC. Die UFC-Medienrechte stiegen im 3. Quartal von 201 auf 333 Mio. $. Der Effekt ist schon sichtbar, ab 2027 fällt aber der Vergleich mit dem alten Vertrag weg. <span class="muted">(2026, danach normales Wachstum)</span></li><li><b>Zuffa Boxing:</b> Eigene Box-Liga mit über 100 Boxern unter Vertrag, nach dem Vorbild der UFC. Erfolg ist noch unbewiesen und im Verhältnis zur Firma klein. <span class="muted">(ab 2026/2027)</span></li><li><b>Neue WWE-Verträge:</b> WWE Raw läuft bei Netflix, die grossen Events seit September 2025 bei ESPN. Das bringt feste Einnahmen, das WWE-Wachstum war im 3. Quartal aber trotzdem leicht negativ. <span class="muted">(laufend)</span></li></ul><p style="margin:10px 0 0"><b>Woran du es erkennst:</b> Achte in den Zahlen zum 4. Quartal auf den WWE-Umsatz (wieder über Vorjahr?), die Prognose für das bereinigte EBITDA 2027 und darauf, ob die Nettoschulden unter rund 2 × EBITDA bleiben.</p><p style="margin:10px 0 0"><b>Das Chancen-Szenario:</b> Gehen UFC und Boxen weiter so stark und dreht WWE wieder ins Plus, kann der Free Cashflow pro Aktie dank Rückkäufen weiter steigen und die Aktie das Allzeithoch von 226.94 $ wieder angreifen. Das grösste Risiko: Der grosse UFC-Sprung ist 2027 einmalig im Vergleich, das Wachstum flacht ab, während die Schulden wegen der Rückkäufe steigen.</p><p class="note" style="margin:10px 0 0">Quellen: <a href="https://www.sec.gov/Archives/edgar/data/0001973266/000119312526447231/tko-ex99_1.htm" target="_blank" rel="noopener">TKO: Zahlen 3. Quartal 2026 (4.11.2026)</a>, <a href="https://finviz.com/news/416418/tkos-22-eps-beat-rides-ufcs-skydance-step-up-but-soft-wwe-gates-and-a-debt-funded-buyback-temper-the-second-guidance-raise" target="_blank" rel="noopener">Finviz: EPS-Überraschung und schuldenfinanzierter Rückkauf</a>, <a href="https://www.marketbeat.com/instant-alerts/transcript-tko-group-q3-earnings-call-highlights-2026-11-08/" target="_blank" rel="noopener">MarketBeat: Telefonkonferenz 3. Quartal (8.11.2026)</a>, <a href="https://stockanalysis.com/stocks/tko/financials/" target="_blank" rel="noopener">StockAnalysis: TKO Finanzen</a></p></div>
+</section>
+
+<section>
+  <h2>Dividende</h2>
+  <div class="card tbl"><table><tr><td style="white-space:nowrap;color:var(--muted)">Wie oft</td><td>4× pro Jahr (quartalsweise)</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Ex-Tag im</td><td>März, Juni, September, Dezember</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Geld auf dem Konto im</td><td>März, Juni, September, Dezember</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Zahltage</td><td>jeweils Ende März, Juni, September und Dezember (2026: 31.3., 30.6., 30.9.)</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Letzte Zahlung</td><td>0.79 $ pro Aktie</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Rendite</td><td>1.6 %</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">System</td><td>US-Quartalsdividende: 4 Zahlungen pro Jahr, 2026 je 0.78 bis 0.79 $ (2025 zusammen 2.30 $). Stichtag jeweils Mitte Monat (z. B. 16.3.2026), Zahltag Ende Monat. Die Dividende bezahlt nur die Börsenfirma an die Klasse-A-Aktionäre.</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Form</td><td>Bar in US-Dollar aufs Konto. Die USA ziehen mit dem Formular W-8BEN 15 % Quellensteuer ab, die du über die Schweizer Steuererklärung anrechnen lassen kannst (Formular DA-1).</td></tr></table><p class="note" style="margin:10px 0 0"><b>Ex-Tag:</b> Du bekommst die Dividende nur, wenn du die Aktie am Abend vor dem Ex-Tag besitzt. <b>Zahltag:</b> An diesem Tag kommt das Geld aufs Konto (in der Währung der Aktie, abzüglich Quellensteuer). Die nächsten genauen Termine zeigt die App unter «Termine».</p></div>
+</section>
+
+<section>
+  <h2>Pro und Contra</h2>
+  <div class="two">
+    <div class="card pro"><h3>Spricht dafür</h3><ul class="clean" style="margin-top:8px">
+<li>Neuer UFC-Vertrag mit Paramount seit Januar 2026: UFC-Medienrechte im 3. Quartal 333 statt 201 Mio. $, UFC-Umsatz +60 %, UFC-EBITDA +72 %.</li>
+<li>Hohe Marge vor Abschreibungen (41 % im 3. Quartal) und planbare Einnahmen aus langen Medienverträgen (Paramount, Netflix, ESPN).</li>
+<li>Prognose 2026 zweimal angehoben: Umsatz jetzt 5.79 bis 5.83 Mrd. $, EBITDA 2.295 bis 2.315 Mrd. $ (Februar: 2.24 bis 2.29).</li>
+<li>Neue Wachstumsfelder: Zuffa Boxing (über 100 Boxer, Kampf Fury gegen Joshua im Dezember bei Netflix), On Location mit der Fussball-WM 2026 (rund 90 Mio. $ EBITDA statt 75 geplant).</li>
+<li>Kursstruktur dreht nach oben: dreifacher Boden mit Akkumulation im Oktober, Ausbruch nach den Zahlen. Fairer Wert der App rund 264 $.</li>
+    </ul></div>
+    <div class="card con"><h3>Spricht dagegen</h3><ul class="clean" style="margin-top:8px">
+<li>Kontrolle durch Endeavor und Silver Lake (61.5 % der Betriebsfirma). Die Interessen der grossen Besitzer gehen vor.</li>
+<li>Rückkauf wird mit neuen Schulden bezahlt. Die Nettoschulden steigen, obwohl das Geld aus dem Geschäft für Rückkäufe reichen würde.</li>
+<li>WWE schwächelt: Umsatz −1 % im 3. Quartal, schwache Ticketeinnahmen, nur 1 grosses Live-Event statt 4.</li>
+<li>Gewinn laut Rechnungslegung verzerrt (KGV 71, Dividende höher als dieser Gewinn). Die Zahl der Aktien stieg wegen der IMG-Übernahme stark (App: +32.6 % pro Jahr).</li>
+<li>Free Cashflow 2026 durch WM-Vorauszahlungen (rund 604 Mio. $) aufgebläht. Wochen-A/D seit Juni klar gefallen. Insider verkaufen nur.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>Was jetzt zu tun ist</h2>
+  <div class="zones">
+<div class="zone t"><b>Beobachten</b><span>Alarm bei 191.50 $ (Kaufzone 1) und 203.10 $ (Trigger). Wochenschluss Freitag: über 201.30 $?</span></div>
+<div class="zone s"><b>Timing grün</b><span>Wochenschluss über 201.30 $ mit steigender Wochen-A/D, oder Rücksetzer in 186.30 bis 191.50 $, der hält. Fundamental: UFC-Wachstum bleibt hoch, WWE-Umsatz wieder über Vorjahr, Schulden steigen nicht über 2 × EBITDA.</span></div>
+<div class="zone r"><b>Abbruch</b><span>Wochenschluss unter 170 $.</span></div>
+<div class="zone "><b>Nächste Zahlen</b><span>4. Quartal und Jahr 2026: Termin noch nicht bestätigt, üblicherweise Ende Februar. Vorher: Boxkampf Fury gegen Joshua (Dezember 2026, Netflix).</span></div>
+  </div>
+</section>
+
+<footer>
+  <span>Kursdaten und Indikatoren (EMA, RSI 14, A/D) selbst berechnet aus Yahoo-Finance-Tages-, Wochen- und Monatsdaten, Stand 1.12.2026. <a href="https://www.sec.gov/Archives/edgar/data/0001973266/000119312526447231/tko-ex99_1.htm" target="_blank" rel="noopener">TKO: Zahlen 3. Quartal 2026 (4.11.2026)</a>, <a href="https://www.sec.gov/Archives/edgar/data/0001973266/000119312526330561/tko-ex99_1.htm" target="_blank" rel="noopener">TKO: Zahlen 2. Quartal 2026</a>, <a href="https://stockanalysis.com/stocks/tko/financials/" target="_blank" rel="noopener">StockAnalysis.com (TKO)</a> (Finanzen, Cashflow, Stand 17.10.2026), <a href="https://walnutinvest.com/stocks/tko/earnings" target="_blank" rel="noopener">Walnut: Quartalsumsätze</a>, <a href="https://finviz.com/news/416418/tkos-22-eps-beat-rides-ufcs-skydance-step-up-but-soft-wwe-gates-and-a-debt-funded-buyback-temper-the-second-guidance-raise" target="_blank" rel="noopener">Finviz: Erwartungen und Rückkauf (November 2026)</a>, <a href="https://www.marketbeat.com/instant-alerts/transcript-tko-group-q3-earnings-call-highlights-2026-11-08/" target="_blank" rel="noopener">MarketBeat: Telefonkonferenz 3. Quartal</a>, <a href="https://www.insidertrades.com/alerts/nyse-tko-insider-buying-and-selling-2026-04-08" target="_blank" rel="noopener">InsiderTrades: Insider-Verkäufe</a>. Branchenvergleich der App: Note 2.4 von 5, fairer Wert rund 264 $ (36 % über dem Scan-Kurs von 193.70 $), Unsicherheit sehr hoch, Analysten-Kursziel 232.37 $. Ampeln der App für alle Firmen (30.11.): Qualität 44, Timing 72.</span>
+  <span>Persönliche Analyse, keine Anlageberatung. Vergangene Kurse und Saisonalität sagen nichts Sicheres über die Zukunft.</span>
+</footer>
+</div>
+
+<script>
+const Q=[["Umsatztrend", "4 von 4 Quartalen über Vorjahr (+12 %, +26 %, +18 %, +21 %), keine klare Beschleunigung, 1. Quartal durch IMG aufgebläht", 12, 15], ["Wachstumstempo", "3. Quartal +21 % mit IMG auf beiden Seiten, Prognose 2026 rund +23 % (teils Zukauf). Treiber UFC-Vertrag mit Paramount", 10, 10], ["Operative Marge", "21.4 % laut Rechnungslegung (6 Pkt.), Verlauf durch Zusammenschlüsse verzerrt, seit 2024 steigend (3 Pkt.)", 9, 15], ["Gewinnwachstum (EPS)", "3. Quartal 1.33 $ statt 0.47 $, 12 Monate 2.85 $ statt 2.26 $ (2025). Wegen Firmenstruktur verzerrt, Richtung aber klar positiv", 10, 10], ["Free Cashflow", "Immer positiv (172 Mio. bis 1.67 Mrd. $), aber 2023 eingebrochen und 2026 durch WM-Vorauszahlungen aufgebläht", 6, 10], ["ROIC", "14.1 % laut Daten der App (10 bis 15 %), kein Verlauf verfügbar", 6, 15], ["Schulden", "Nettoschulden/EBITDA rund 1.7 (4.0 / 2.3 Mrd. $), steigt wegen schuldenfinanziertem Rückkauf", 7, 10], ["Bewertung vs. eigene Historie", "Kein brauchbarer eigener KGV-Schnitt (2024: 1'227, 2025: 84, Firmenstruktur). Daten fehlen: halbe Punkte", 7, 15]];
+const T=[["Trend Woche (EMA 50/200)", "Kurs über beiden, EMA 50 über 200. Die EMA 50 verläuft aber seit Juni flach", 18, 20], ["Trend Tag (EMA 50/200)", "Kurs über beiden, aber EMA 50 noch knapp unter EMA 200 (Golden Cross nah)", 7, 10], ["Struktur (SMC)", "Dreifacher Boden mit Akkumulation, Bruch nach oben, höheres Tief 177.56 und höheres Hoch 202.73. Ausbruch aus der Wochen-Range noch nicht bestätigt, Kurs nicht im Discount", 16, 20], ["RSI Tag/Woche", "Tag 64.7 steigend, Woche 57 ohne Signal", 8, 15], ["A/D Tag/Woche", "Tag mit bullischer Divergenz an den Oktober-Tiefs, Woche seit Juni klar gefallen", 11, 20], ["Smart Money", "Start 3, grosser Rückkauf (+3), gehäufte Verkäufe von Nick Khan (−3), keine Käufe", 3, 10], ["Saisonalität", "Dezember 64 %, Januar 69 % positive Jahre", 5, 5]];
+const FIN=[["2021", 1032, "+15.8 %", "37.9 %", "–", 430, "–", "–"], ["2022", 1140, "+10.5 %", "47.8 %", 4.61, 489, "–", "7.7"], ["2023", 3225, "+182.8 %", "14.9 %", -0.43, 172, "–", "–"], ["2024", 4884, "+51.5 %", "9.7 %", 0.02, 467, "–", "1'227"], ["2025", 4735, "−3.1 %", "18.8 %", 2.26, 1159, "–", "84.4"], ["Letzte 12 Mt.", 5302, "+5.1 %", "21.4 %", 2.85, 1672, "14.1 %", "71.1"]];
+const HALF=[["Q4 24", 0.93], ["Q1 25", 1.27], ["Q2 25", 1.31], ["Q3 25", 1.12], ["Q4 25", 1.04], ["Q1 26", 1.6], ["Q2 26", 1.55], ["Q3 26", 1.36]];
+const MARGIN=[["2021", 37.9], ["2022", 47.8], ["2023", 14.9], ["2024", 9.7], ["2025", 18.8], ["12 Mt.", 21.4]];
+const SEAS=[3.2, 0.9, 1.6, 1.1, 3.1, -0.4, 2.0, -1.8, -1.2, 2.7, -0.2, 1.9];
+const SEASHIT=[69.0, 52.0, 57.0, 53.0, 52.0, 59.0, 63.0, 41.0, 44.0, 65.0, 50.0, 64.0];
+const MON=["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"];
+const W=`2024-11-25,137.96,109.22,84.88,70,140.2;2024-12-02,144.09,110.59,85.47,74,144.6;2024-12-09,141.92,111.82,86.03,71,144.5;2024-12-16,143.54,113.06,86.6,72,142.8;2024-12-23,144.02,114.27,87.17,72,143.4;2024-12-30,142.4,115.38,87.72,69,143;2025-01-06,140.18,116.35,88.24,66,139.8;2025-01-13,142.2,117.36,88.78,68,140.7;2025-01-20,153.08,118.76,89.42,74,144.2;2025-01-27,155.21,120.19,90.08,75,144.4;2025-02-03,166.37,122,90.84,80,148.7;2025-02-10,175.5,124.1,91.68,83,152.8;2025-02-17,158.82,125.46,92.35,65,147.7;2025-02-24,150.64,126.45,92.93,58,143.9;2025-03-09,139.62,126.97,93.39,50,137;2025-03-16,149.88,127.87,93.95,56,153.8;2025-03-23,149.7,128.72,94.51,56,150.6;2025-03-30,139.58,129.15,94.96,49,141.4;2025-04-06,144.35,129.74,95.45,52,143.6;2025-04-13,149.22,130.51,95.98,55,144.7;2025-04-20,157.1,131.55,96.59,59,150.3;2025-04-27,166.43,132.92,97.29,63,155.2;2025-05-04,159.66,133.97,97.91,59,149.8;2025-05-11,163.48,135.12,98.56,60,151.9;2025-05-18,157.72,136.01,99.15,56,149.8;2025-05-25,157.81,136.87,99.73,56,150.2;2025-06-01,165.94,138.01,100.39,61,151.8;2025-06-08,163.08,138.99,101.01,59,151;2025-06-15,174.96,140.4,101.75,64,154.3;2025-06-22,179.35,141.93,102.52,66,159.4;2025-06-29,177.14,143.31,103.26,64,159.1;2025-07-06,172,144.43,103.95,60,158.4;2025-07-13,170.79,145.47,104.61,59,158.8;2025-07-20,170.05,146.43,105.26,59,160.9;2025-07-27,165.61,147.18,105.86,55,159.1;2025-08-03,163.29,147.81,106.44,53,161.9;2025-08-10,188.85,149.42,107.26,67,166.3;2025-08-17,186.17,150.86,108.04,65,167.8;2025-08-24,189.56,152.38,108.85,66,170.6;2025-08-31,194,154.01,109.7,68,172.6;2025-09-07,202.44,155.91,110.62,71,175.7;2025-09-14,201.11,157.69,111.52,70,167;2025-09-21,199.04,159.31,112.39,68,167.4;2025-09-28,197.35,160.8,113.24,66,163;2025-10-05,187.05,161.83,113.97,57,157.3;2025-10-12,189.28,162.91,114.72,59,156.1;2025-10-19,186.85,163.84,115.44,57,154.7;2025-10-26,188.4,164.81,116.17,58,154.9;2025-11-03,182.56,165.5,116.83,53,153.2;2025-11-10,184.09,166.23,117.5,54,155.4;2025-11-17,178.17,166.7,118.1,49,149.9;2025-11-24,193.89,167.77,118.85,59,153.2;2025-12-01,202.22,169.12,119.68,64,157.5;2025-12-08,208.42,170.66,120.57,66,163.5;2025-12-15,213.44,172.34,121.49,69,169.1;2025-12-22,217.44,174.11,122.45,70,170.5;2025-12-29,206.94,175.39,123.29,61,167.4;2026-01-05,199.63,176.34,124.05,56,164.5;2026-01-12,203.27,177.4,124.83,58,163;2026-01-19,204.91,178.48,125.63,59,164.9;2026-01-26,202.58,179.42,126.4,57,167.9;2026-02-02,211.9,180.7,127.25,62,171.6;2026-02-09,206.75,181.72,128.04,58,171.1;2026-02-16,211.12,182.87,128.86,60,171.3;2026-02-23,223.87,184.48,129.81,66,175.7;2026-03-08,194.57,184.88,130.45,48,168.5;2026-03-15,188.38,185.01,131.03,45,163.1;2026-03-22,189.2,185.18,131.61,46,161.7;2026-03-29,203.76,185.91,132.33,53,167.7;2026-04-05,197.37,186.36,132.97,50,168.7;2026-04-12,186.31,186.35,133.51,45,165.8;2026-04-19,186.5,186.36,134.03,45,167.9;2026-04-26,185.95,186.34,134.55,45,168.6;2026-05-03,186.79,186.36,135.07,45,166.7;2026-05-10,190.07,186.51,135.62,47,167.5;2026-05-17,191.5,186.7,136.17,48,166.2;2026-05-24,205.18,187.43,136.86,56,171.6;2026-05-31,203.49,188.06,137.52,55,170.4;2026-06-07,203.36,188.66,138.18,55,167.5;2026-06-14,198.78,189.05,138.78,52,167.5;2026-06-21,215.88,190.11,139.55,61,173.3;2026-06-28,194.42,190.27,140.09,48,166;2026-07-05,184.4,190.04,140.53,44,161.3;2026-07-12,185.13,189.85,140.98,44,162.7;2026-07-19,180.62,189.49,141.37,42,160.9;2026-07-26,181.81,189.19,141.77,43,159.4;2026-08-02,186.56,189.09,142.22,46,158.5;2026-08-09,201.28,189.56,142.81,54,163.3;2026-08-16,193.14,189.7,143.31,50,159.7;2026-08-23,184.64,189.51,143.72,46,155.7;2026-08-30,186.01,189.37,144.14,46,155.1;2026-09-06,190.31,189.41,144.6,49,156.5;2026-09-13,189.26,189.4,145.04,48,153.6;2026-09-20,182.67,189.14,145.42,45,150.2;2026-09-27,175.58,188.6,145.72,41,148.4;2026-10-04,178.01,188.19,146.04,43,149;2026-10-11,175.5,187.69,146.33,41,149.5;2026-10-18,173.07,187.12,146.6,40,146.3;2026-10-25,180.68,186.87,146.94,46,150.3;2026-11-02,191,187.03,147.38,52,150.9;2026-11-09,195.42,187.36,147.86,55,149.7;2026-11-16,177.99,186.99,148.16,45,143.9;2026-11-23,193.7,187.25,148.61,53,147;2026-12-01,202.73,187.86,149.15,57,147.8`.split(";").map(r=>{const a=r.split(",");return [a[0],...a.slice(1).map(Number)]});
+const DD=`2025-11-18,186.56,187.09,173.57,13;2025-11-19,188.37,187.14,173.71,12.6;2025-11-20,176.49,186.72,173.74,11.2;2025-11-21,178.17,186.39,173.79,11.2;2025-11-24,181.65,186.2,173.86,11.9;2025-11-25,187.42,186.25,174,12.6;2025-11-26,193.37,186.53,174.19,13.3;2025-11-28,193.89,186.82,174.39,13.7;2025-12-01,193.98,187.1,174.58,14.4;2025-12-02,194.64,187.4,174.78,14.7;2025-12-03,194.9,187.69,174.98,14.6;2025-12-04,200.87,188.21,175.24,15.2;2025-12-05,202.22,188.76,175.51,15.8;2025-12-08,203.82,189.35,175.79,15.8;2025-12-09,197.11,189.65,176,14.7;2025-12-10,196.94,189.94,176.21,15.5;2025-12-11,204.3,190.5,176.49,16.4;2025-12-12,208.42,191.2,176.81,16.9;2025-12-15,207.45,191.84,177.11,18.1;2025-12-16,210.65,192.58,177.45,18.2;2025-12-17,211.62,193.32,177.79,17.4;2025-12-18,211.61,194.04,178.12,16.5;2025-12-19,213.44,194.8,178.47,17;2025-12-22,215.49,195.61,178.84,17.4;2025-12-23,215.7,196.4,179.21,17.2;2025-12-24,217.98,197.25,179.6,17.3;2025-12-26,217.44,198.04,179.97,17.5;2025-12-29,216.11,198.75,180.33,16.8;2025-12-30,214.17,199.35,180.67,16.4;2025-12-31,209,199.73,180.95,15.8;2026-01-02,206.94,200.01,181.21,14.9;2026-01-05,203.65,200.16,181.43,14.6;2026-01-06,202.81,200.26,181.64,14.5;2026-01-07,202.91,200.36,181.86,15;2026-01-08,202.09,200.43,182.06,15.6;2026-01-09,199.63,200.4,182.23,15.1;2026-01-12,199.09,200.35,182.4,15.1;2026-01-13,208.89,200.68,182.66,16.3;2026-01-14,207.98,200.97,182.92,16;2026-01-15,208.88,201.28,183.17,15.4;2026-01-16,203.27,201.36,183.37,14.7;2026-01-20,203.41,201.44,183.57,14.3;2026-01-21,204.42,201.56,183.78,15.3;2026-01-22,200.13,201.5,183.94,14.9;2026-01-23,204.91,201.63,184.15,15.2;2026-01-26,203.5,201.71,184.34,15.5;2026-01-27,199.19,201.61,184.49,14.8;2026-01-28,194.88,201.34,184.6,14.1;2026-01-29,201.1,201.33,184.76,15.1;2026-01-30,202.58,201.38,184.94,15.2;2026-02-02,200.52,201.35,185.09,14.8;2026-02-03,203.12,201.42,185.27,15.2;2026-02-04,206.53,201.62,185.48,16;2026-02-05,208.16,201.88,185.71,16.8;2026-02-06,211.9,202.27,185.97,17.5;2026-02-09,209.39,202.55,186.2,17.2;2026-02-10,214.11,203,186.48,17.5;2026-02-11,210.38,203.29,186.72,17;2026-02-12,199.99,203.16,186.85,16.2;2026-02-13,206.75,203.3,187.05,16.9;2026-02-17,210.14,203.57,187.28,17.2;2026-02-18,213.28,203.95,187.54,17.5;2026-02-19,208.68,204.14,187.75,17.1;2026-02-20,211.12,204.41,187.98,17.3;2026-02-23,205.95,204.47,188.16,17;2026-02-24,209.39,204.66,188.37,17.2;2026-02-25,207.21,204.76,188.56,17.3;2026-02-26,223.81,205.51,188.91,18.7;2026-02-27,223.87,206.23,189.26,19.5;2026-03-02,224.96,206.97,189.61,20.1;2026-03-03,219.94,207.47,189.91,20;2026-03-04,216.23,207.82,190.17,19.7;2026-03-05,211.75,207.97,190.39,19.7;2026-03-06,202.68,207.76,190.51,19;2026-03-09,204.07,207.62,190.65,20;2026-03-10,205.58,207.54,190.8,19;2026-03-11,202.03,207.32,190.91,18.8;2026-03-12,201.27,207.09,191.01,17.5;2026-03-13,194.57,206.59,191.05,16.6;2026-03-16,199.77,206.33,191.13,17.7;2026-03-17,200.39,206.09,191.22,17.4;2026-03-18,201.03,205.9,191.32,17.4;2026-03-19,197.31,205.56,191.38,17.2;2026-03-20,188.38,204.89,191.35,15.7;2026-03-23,194.28,204.47,191.38,15.3;2026-03-24,193.48,204.04,191.4,15.2;2026-03-25,193.94,203.64,191.43,15.1;2026-03-26,192.64,203.21,191.44,15.1;2026-03-27,189.2,202.66,191.42,15.2;2026-03-30,195.41,202.38,191.46,16.9;2026-03-31,201.65,202.35,191.56,16.4;2026-04-01,201.07,202.3,191.65,15.7;2026-04-02,203.76,202.36,191.77,16.1;2026-04-06,197.02,202.15,191.83,14.9;2026-04-07,192.96,201.79,191.84,15.1;2026-04-08,197.05,201.6,191.89,14.6;2026-04-09,197.07,201.42,191.94,15.1;2026-04-10,197.37,201.26,191.99,14.8;2026-04-13,195.47,201.04,192.03,14.7;2026-04-14,195.37,200.81,192.06,13.8;2026-04-15,193.1,200.51,192.07,13;2026-04-16,184.44,199.88,192,12;2026-04-17,186.31,199.35,191.94,11.7;2026-04-20,184.7,198.78,191.87,12.5;2026-04-21,183.1,198.16,191.78,11.4;2026-04-22,186.26,197.69,191.73,12;2026-04-23,186.26,197.25,191.67,12.2;2026-04-24,186.5,196.82,191.62,12.6;2026-04-27,186.2,196.41,191.57,12.2;2026-04-28,184.58,195.94,191.5,11.9;2026-04-29,183.71,195.46,191.42,12.3;2026-04-30,186.09,195.1,191.37,13.1;2026-05-01,185.95,194.74,191.31,12.8;2026-05-04,186,194.39,191.26,12.9;2026-05-05,186.94,194.1,191.22,14.1;2026-05-06,190.47,193.96,191.21,15;2026-05-07,187.51,193.71,191.17,14.7;2026-05-08,186.79,193.44,191.13,13.5;2026-05-11,184.5,193.09,191.06,12.4;2026-05-12,183.33,192.7,190.99,11.8;2026-05-13,183.7,192.35,190.91,11.6;2026-05-14,192.5,192.36,190.93,12;2026-05-15,190.07,192.27,190.92,11.8;2026-05-18,194.07,192.34,190.95,12.8;2026-05-19,193.07,192.37,190.97,13.2;2026-05-20,194.28,192.44,191.01,13.8;2026-05-21,191.63,192.41,191.01,13.4;2026-05-22,191.5,192.37,191.02,13.1;2026-05-26,188.09,192.21,190.99,11.9;2026-05-27,187.64,192.03,190.95,10.7;2026-05-28,200.54,192.36,191.05,12.2;2026-05-29,205.18,192.86,191.19,13.1;2026-06-01,208.47,193.47,191.36,13.2;2026-06-02,204.59,193.91,191.49,12.7;2026-06-03,198.57,194.09,191.56,11.9;2026-06-04,202.49,194.42,191.67,12.1;2026-06-05,203.49,194.78,191.79,12.1;2026-06-08,202.61,195.09,191.9,11.7;2026-06-09,204.44,195.45,192.02,11.5;2026-06-10,206.43,195.88,192.17,11.2;2026-06-11,213.7,196.58,192.38,12.1;2026-06-12,203.36,196.85,192.49,11.2;2026-06-15,201.19,197.02,192.58,10.3;2026-06-16,200.03,197.14,192.65,10.5;2026-06-17,194.53,197.03,192.67,9.9;2026-06-18,198.78,197.1,192.73,9.1;2026-06-22,197.26,197.11,192.77,8.5;2026-06-23,202.7,197.33,192.87,9.5;2026-06-24,203.51,197.57,192.98,8.9;2026-06-25,203.8,197.81,193.09,8.2;2026-06-26,215.88,198.52,193.31,9.6;2026-06-29,211.62,199.04,193.5,8.7;2026-06-30,201.31,199.13,193.57,5.9;2026-07-01,202.43,199.26,193.66,4.7;2026-07-02,194.42,199.07,193.67,3.5;2026-07-06,192.3,198.8,193.66,3.5;2026-07-07,193.58,198.6,193.66,2.7;2026-07-08,192.91,198.37,193.65,2.8;2026-07-09,188.18,197.97,193.59,2.2;2026-07-10,184.4,197.44,193.5,1.4;2026-07-13,180.96,196.79,193.38,0.3;2026-07-14,184.56,196.31,193.29,1.7;2026-07-15,185.7,195.9,193.21,1.6;2026-07-16,184.78,195.46,193.13,2;2026-07-17,185.13,195.06,193.05,1.8;2026-07-20,182.79,194.58,192.95,1.4;2026-07-21,181.7,194.07,192.84,1.6;2026-07-22,181.65,193.58,192.72,1.5;2026-07-23,179.43,193.03,192.59,0.8;2026-07-24,180.62,192.54,192.47,0.9;2026-07-27,182.86,192.16,192.38,0.7;2026-07-28,186.06,191.92,192.32,0.9;2026-07-29,187.35,191.74,192.27,1.3;2026-07-30,183.81,191.43,192.18,1.3;2026-07-31,181.81,191.06,192.08,1.6;2026-08-03,183.91,190.78,192,0.5;2026-08-04,184.51,190.53,191.92,-0.8;2026-08-05,183.07,190.24,191.83,-1.3;2026-08-06,187.29,190.12,191.79,-1.1;2026-08-07,186.56,189.98,191.74,-1.4;2026-08-10,189.42,189.96,191.71,-0.2;2026-08-11,194.73,190.15,191.74,0.9;2026-08-12,195.14,190.34,191.78,1.4;2026-08-13,199.68,190.71,191.86,2.6;2026-08-14,201.28,191.12,191.95,3;2026-08-17,195.14,191.28,191.98,2.3;2026-08-18,192.11,191.31,191.98,1.6;2026-08-19,201.69,191.72,192.08,2.4;2026-08-20,195.45,191.87,192.11,1.7;2026-08-21,193.14,191.92,192.12,1.4;2026-08-24,193.42,191.98,192.14,0.1;2026-08-25,193.41,192.03,192.15,0.2;2026-08-26,187.9,191.87,192.11,-0.5;2026-08-27,184.34,191.57,192.03,-1;2026-08-28,184.64,191.3,191.96,-0.9;2026-08-31,182.61,190.96,191.86,-1.5;2026-09-01,182.27,190.62,191.77,-1.6;2026-09-02,189.79,190.59,191.75,-0.8;2026-09-03,189.42,190.54,191.72,-1;2026-09-04,186.01,190.36,191.67,-1.9;2026-09-08,195.32,190.56,191.7,0.1;2026-09-09,191.08,190.58,191.7,-0.4;2026-09-10,189.64,190.54,191.68,-0.3;2026-09-11,190.31,190.53,191.66,-0.3;2026-09-14,193.72,190.66,191.68,-0.6;2026-09-15,190.13,190.64,191.67,-1.8;2026-09-16,192.43,190.71,191.68,-1.9;2026-09-17,189.3,190.65,191.65,-2.3;2026-09-18,189.26,190.6,191.63,0.1;2026-09-21,191.12,190.62,191.62,0.2;2026-09-22,188.87,190.55,191.6,-0.2;2026-09-23,189.08,190.49,191.57,-0.2;2026-09-24,185.06,190.28,191.51,0.6;2026-09-25,182.67,189.98,191.42,0.4;2026-09-28,181.58,189.65,191.32,-0.1;2026-09-29,177.58,189.18,191.18,-0.6;2026-09-30,179.72,188.81,191.07,0.1;2026-10-01,176.04,188.31,190.92,0.2;2026-10-02,175.58,187.81,190.77,0.5;2026-10-05,177.04,187.39,190.63,1.2;2026-10-06,176.46,186.96,190.49,1.1;2026-10-07,178.64,186.63,190.37,1.9;2026-10-08,181.63,186.43,190.29,2.2;2026-10-09,178.01,186.1,190.16,1.6;2026-10-12,173.45,185.61,190,1;2026-10-13,173.86,185.15,189.84,1.2;2026-10-14,172.38,184.65,189.66,1.4;2026-10-15,176.02,184.31,189.53,2;2026-10-16,175.5,183.96,189.39,1.6;2026-10-19,174.24,183.58,189.24,1.6;2026-10-20,179.64,183.43,189.14,2.4;2026-10-21,177.94,183.21,189.03,2.4;2026-10-22,177.72,183,188.92,2.3;2026-10-23,173.07,182.61,188.76,1.6;2026-10-26,171.23,182.16,188.59,1;2026-10-27,172.18,181.77,188.42,1;2026-10-28,173.88,181.46,188.28,1.9;2026-10-29,178.77,181.35,188.18,2.8;2026-10-30,180.68,181.33,188.11,2.9;2026-11-02,185.14,181.48,188.08,3.5;2026-11-03,187.2,181.7,188.07,4.3;2026-11-04,193.48,182.16,188.12,5.4;2026-11-05,189.14,182.44,188.13,3.7;2026-11-06,191,182.77,188.16,5.4;2026-11-09,199.65,183.44,188.28,6.5;2026-11-10,199.22,184.05,188.39,7.8;2026-11-11,199.5,184.66,188.5,7.8;2026-11-12,194.08,185.03,188.55,6.9;2026-11-13,195.42,185.44,188.62,6.6;2026-11-16,190.31,185.63,188.64,5.9;2026-11-17,187.97,185.72,188.63,5.6;2026-11-18,190.13,185.89,188.64,5.7;2026-11-19,181.47,185.72,188.57,4.5;2026-11-20,177.99,185.42,188.47,3.7;2026-11-23,185.14,185.41,188.44,4.3;2026-11-24,189.45,185.56,188.45,5.1;2026-11-25,191.44,185.79,188.48,5.5;2026-11-27,193.7,186.1,188.53,5.7;2026-11-30,197.64,186.56,188.62,6.3;2026-12-01,202.73,187.19,188.76,7.1`.split(";").map(r=>{const a=r.split(",");return [a[0],...a.slice(1).map(Number)]});
+
+const fmtN=(v,d=2)=>v.toLocaleString("de-CH",{minimumFractionDigits:d,maximumFractionDigits:d});
+const fmtD=s=>{const [y,m,d]=s.split("-");return d+"."+m+"."+y.slice(2)};
+const NS="http://www.w3.org/2000/svg";
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+
+function scoreTable(id,rows){
+  let tot=0,max=0;
+  const html='<thead><tr><th>Kriterium</th><th>Stand</th><th class="num">Punkte</th><th style="width:22%"></th></tr></thead><tbody>'+rows.map(r=>{tot+=r[2];max+=r[3];const p=r[2]/r[3];const c=p>=.75?"var(--good)":p>=.45?"var(--warn)":"var(--bad)";
+    return `<tr><td>${r[0]}</td><td class="muted">${r[1]}</td><td class="num">${r[2]} / ${r[3]}</td><td><div class="bar"><i style="width:${p*100}%;background:${c}"></i></div></td></tr>`}).join("")+`<tr class="total"><td>Total</td><td></td><td class="num">${tot} / ${max}</td><td></td></tr></tbody>`;
+  document.getElementById(id).innerHTML=html;return tot;
+}
+const qs=scoreTable("q-tbl",Q), ts=scoreTable("t-tbl",T);
+document.getElementById("q-val").textContent=qs;document.getElementById("t-val").textContent=ts;
+document.getElementById("q-pin").style.left=qs+"%";document.getElementById("t-pin").style.left=ts+"%";
+
+document.getElementById("fin-rows").innerHTML=FIN.map(r=>`<tr><td>${r[0]}</td><td class="num">${r[1].toLocaleString("de-CH")}</td><td class="num">${r[2]}</td><td class="num">${r[3]}</td><td class="num">${fmtN(r[4])}</td><td class="num">${r[5].toLocaleString("de-CH")}</td><td class="num">${r[6]}</td><td class="num">${r[7]}</td></tr>`).join("");
+
+/* generic line chart */
+function lineChart(host,{dates,series,bands=[],yFmt=v=>fmtN(v),h=300,zero=false,refs=[],pad}){
+  const W_=800,H=h,m={t:12,r:56,b:28,l:8};
+  const all=series.flatMap(s=>s.values).concat(bands.flatMap(b=>[b.from,b.to])).concat(refs.map(r=>r.v));
+  if(zero)all.push(0);
+  let lo=Math.min(...all),hi=Math.max(...all);const sp=(hi-lo)||1;lo-=sp*.06;hi+=sp*.06;
+  if(pad){lo=pad[0];hi=pad[1]}
+  const n=dates.length,x=i=>m.l+i*(W_-m.l-m.r)/(n-1),y=v=>m.t+(hi-v)*(H-m.t-m.b)/(hi-lo);
+  const svg=el("svg",{viewBox:`0 0 ${W_} ${H}`,role:"img"});
+  // grid
+  const steps=5;for(let k=0;k<=steps;k++){const v=lo+(hi-lo)*k/steps;el("line",{x1:m.l,x2:W_-m.r,y1:y(v),y2:y(v),stroke:"var(--grid)","stroke-width":1},svg);
+    const t=el("text",{x:W_-m.r+6,y:y(v)+4,"font-size":11,fill:"var(--muted)","font-family":"IBM Plex Mono, monospace"},svg);t.textContent=yFmt(v)}
+  bands.forEach(b=>{el("rect",{x:m.l,width:W_-m.l-m.r,y:y(Math.max(b.from,b.to)),height:Math.abs(y(b.from)-y(b.to)),fill:b.type==="res"?"var(--zone-res)":"var(--zone-sup)"},svg)});
+  refs.forEach(r=>{el("line",{x1:m.l,x2:W_-m.r,y1:y(r.v),y2:y(r.v),stroke:"var(--muted)","stroke-dasharray":"4 4","stroke-width":1},svg);
+    const t=el("text",{x:m.l+4,y:y(r.v)-4,"font-size":11,fill:"var(--muted)"},svg);t.textContent=r.label});
+  if(zero)el("line",{x1:m.l,x2:W_-m.r,y1:y(0),y2:y(0),stroke:"var(--muted)","stroke-width":1},svg);
+  // x labels
+  const every=Math.ceil(n/6);for(let i=0;i<n;i+=every){const t=el("text",{x:x(i),y:H-8,"font-size":11,fill:"var(--muted)","text-anchor":"middle","font-family":"IBM Plex Mono, monospace"},svg);const d=dates[i];t.textContent=d.slice(5,7)+"/"+d.slice(2,4)}
+  series.forEach(s=>{const dpath=s.values.map((v,i)=>(i?"L":"M")+x(i).toFixed(1)+","+y(v).toFixed(1)).join("");
+    el("path",{d:dpath,fill:"none",stroke:s.color,"stroke-width":s.w||2,"stroke-linejoin":"round","stroke-linecap":"round"},svg);
+    const lv=s.values[n-1];el("circle",{cx:x(n-1),cy:y(lv),r:3.5,fill:s.color,stroke:"var(--surface)","stroke-width":2},svg)});
+  // hover
+  const cross=el("line",{y1:m.t,y2:H-m.b,stroke:"var(--muted)","stroke-width":1,opacity:0},svg);
+  const ov=el("rect",{x:m.l,y:m.t,width:W_-m.l-m.r,height:H-m.t-m.b,fill:"transparent"},svg);
+  host.appendChild(svg);
+  const tip=document.createElement("div");tip.className="tip";tip.hidden=true;host.appendChild(tip);
+  function move(ev){const r=svg.getBoundingClientRect();const px=(ev.clientX-r.left)*W_/r.width;let i=Math.round((px-m.l)/((W_-m.l-m.r)/(n-1)));i=Math.max(0,Math.min(n-1,i));
+    cross.setAttribute("x1",x(i));cross.setAttribute("x2",x(i));cross.setAttribute("opacity",1);
+    tip.innerHTML=`<div class="d">${fmtD(dates[i])}</div>`+series.map(s=>`<div><i class="sw" style="background:${s.color}"></i> ${s.name}: <b>${yFmt(s.values[i])}</b></div>`).join("");
+    tip.hidden=false;const hx=x(i)*r.width/W_;tip.style.left=Math.min(Math.max(0,hx+12),r.width-tip.offsetWidth)+"px";tip.style.top="8px"}
+  ov.addEventListener("pointermove",move);ov.addEventListener("pointerleave",()=>{tip.hidden=true;cross.setAttribute("opacity",0)});
+}
+function barChart(host,{labels,values,fmt,h=220,color,neg,tipExtra}){
+  const W_=800,H=h,m={t:18,r:8,b:28,l:8};
+  const hi=Math.max(0,...values),lo=Math.min(0,...values);const lo2=lo<0?lo*1.15:lo,hi2=hi*1.15||1;
+  const y=v=>m.t+(hi2-v)*(H-m.t-m.b)/(hi2-lo2);const n=values.length,bw=(W_-m.l-m.r)/n;
+  const svg=el("svg",{viewBox:`0 0 ${W_} ${H}`,role:"img"});
+  el("line",{x1:m.l,x2:W_-m.r,y1:y(0),y2:y(0),stroke:"var(--muted)","stroke-width":1},svg);
+  const tip=document.createElement("div");tip.className="tip";tip.hidden=true;
+  values.forEach((v,i)=>{const x0=m.l+i*bw+bw*.18,w=bw*.64,y0=y(Math.max(v,0)),hh=Math.max(1,Math.abs(y(v)-y(0)));
+    const r=el("rect",{x:x0,y:y0,width:w,height:hh,rx:4,fill:v<0?(neg||"var(--s2)"):(color||"var(--s1)")},svg);
+    const t=el("text",{x:x0+w/2,y:v<0?y(v)+13:y0-5,"font-size":11.5,fill:"var(--ink)","text-anchor":"middle","font-family":"IBM Plex Mono, monospace"},svg);t.textContent=fmt(v);
+    const l=el("text",{x:x0+w/2,y:H-8,"font-size":11.5,fill:"var(--muted)","text-anchor":"middle"},svg);l.textContent=labels[i];
+    const hit=el("rect",{x:m.l+i*bw,y:m.t,width:bw,height:H-m.t-m.b,fill:"transparent"},svg);
+    hit.addEventListener("pointerenter",()=>{tip.innerHTML=`<div class="d">${labels[i]}</div><b>${fmt(v)}</b>${tipExtra?tipExtra(i):""}`;tip.hidden=false;const R=svg.getBoundingClientRect();tip.style.left=Math.min((m.l+i*bw)*R.width/W_,R.width-tip.offsetWidth)+"px";tip.style.top="0px"});
+    hit.addEventListener("pointerleave",()=>tip.hidden=true)});
+  host.appendChild(svg);host.appendChild(tip);
+}
+barChart(document.getElementById("c-rev"),{labels:HALF.map(r=>r[0]),values:HALF.map(r=>r[1]),fmt:v=>fmtN(v,2),h:200});
+barChart(document.getElementById("c-margin"),{labels:MARGIN.map(r=>r[0]),values:MARGIN.map(r=>r[1]),fmt:v=>fmtN(v,1)+" %",h:200});
+barChart(document.getElementById("c-seas"),{labels:MON,values:SEAS,fmt:v=>(v>0?"+":"")+fmtN(v,1),h:220,tipExtra:i=>`<div>${SEASHIT[i]} % der Jahre positiv</div>`});
+const BANDS=[{"from": 212, "to": 218.9, "type": "res"}, {"from": 186.3, "to": 191.5, "type": "sup"}, {"from": 170.1, "to": 177.6, "type": "sup"}], REFS=[{"v": 203.1, "label": "Trigger 203.10"}, {"v": 226.94, "label": "Allzeithoch 226.94"}];
+const wd=W.map(r=>r[0]);
+lineChart(document.getElementById("c-week"),{dates:wd,series:[{name:"Kurs",values:W.map(r=>r[1]),color:"var(--s1)",w:2.5},{name:"EMA 50",values:W.map(r=>r[2]),color:"var(--s2)"},{name:"EMA 200",values:W.map(r=>r[3]),color:"var(--s3)"}],bands:BANDS,yFmt:v=>fmtN(v,0),h:320});
+lineChart(document.getElementById("c-adw"),{dates:wd,series:[{name:"A/D Woche",values:W.map(r=>r[5]),color:"var(--s1)"}],yFmt:v=>fmtN(v,0),h:220,zero:true});
+lineChart(document.getElementById("c-rsiw"),{dates:wd,series:[{name:"RSI Woche",values:W.map(r=>r[4]),color:"var(--s1)"}],yFmt:v=>fmtN(v,0),h:220,refs:[{v:70,label:"70 überkauft"},{v:30,label:"30 überverkauft"}],pad:[10,90]});
+const dd=DD.map(r=>r[0]);
+lineChart(document.getElementById("c-day"),{dates:dd,series:[{name:"Kurs",values:DD.map(r=>r[1]),color:"var(--s1)",w:2.5},{name:"EMA 50",values:DD.map(r=>r[2]),color:"var(--s2)"},{name:"EMA 200",values:DD.map(r=>r[3]),color:"var(--s3)"}],bands:BANDS,refs:REFS,yFmt:v=>fmtN(v,0),h:260});
+lineChart(document.getElementById("c-add"),{dates:dd,series:[{name:"A/D Tag",values:DD.map(r=>r[4]),color:"var(--s1)"}],yFmt:v=>fmtN(v,0),h:260,zero:true});
+</script>

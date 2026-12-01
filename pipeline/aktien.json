@@ -2415,5 +2415,130 @@
   "pe_typ": "KGV",
   "zahlen": "",
   "artifact": "12NCT8EPt4cGxy57FdGV7g"
+ },
+ "TSM": {
+  "symbol": "TSM",
+  "name": "TSMC (Taiwan Semiconductor)",
+  "tags": [
+   "Wachstum",
+   "Qualität"
+  ],
+  "land": "Taiwan",
+  "region": "Asien",
+  "branche": "Halbleiter (Auftragsfertigung)",
+  "status": "beobachten",
+  "waehrung": "USD",
+  "kurs": 378.32,
+  "datenstand": "2026-12-01",
+  "kauf": [
+   [
+    318.5,
+    331.9
+   ],
+   [
+    273.4,
+    302.8
+   ]
+  ],
+  "widerstand": [
+   [
+    386.9,
+    397.4
+   ],
+   [
+    398.4,
+    434.7
+   ]
+  ],
+  "trigger": 386.9,
+  "abbruch": 313.8,
+  "pe": 24.6,
+  "pe_avg": null,
+  "pe_typ": "KGV",
+  "zahlen": "",
+  "artifact": "ES8T1f2t87PxovNJN6w99C"
+ },
+ "TKO": {
+  "symbol": "TKO",
+  "name": "TKO Group Holdings",
+  "tags": [
+   "Wachstum"
+  ],
+  "land": "USA",
+  "region": "USA",
+  "branche": "Sport und Unterhaltung (UFC, WWE)",
+  "status": "beobachten",
+  "waehrung": "USD",
+  "kurs": 202.73,
+  "datenstand": "2026-12-01",
+  "kauf": [
+   [
+    186.3,
+    191.5
+   ],
+   [
+    170.1,
+    177.6
+   ]
+  ],
+  "widerstand": [
+   [
+    212,
+    218.9
+   ],
+   [
+    224,
+    227
+   ]
+  ],
+  "trigger": 203.1,
+  "abbruch": 170,
+  "pe": 71.1,
+  "pe_avg": null,
+  "pe_typ": "KGV",
+  "zahlen": "",
+  "artifact": "3JpufwQQTEwhSJr5ykKFoN"
+ },
+ "ABBN": {
+  "symbol": "ABBN.SW",
+  "name": "ABB",
+  "tags": [
+   "Qualität",
+   "Wachstum"
+  ],
+  "land": "Schweiz",
+  "region": "Schweiz",
+  "branche": "Elektrifizierung und Automation",
+  "status": "beobachten",
+  "waehrung": "CHF",
+  "kurs": 69.22,
+  "datenstand": "2026-12-01",
+  "kauf": [
+   [
+    61.5,
+    63.4
+   ],
+   [
+    54.8,
+    57.0
+   ]
+  ],
+  "widerstand": [
+   [
+    71.2,
+    74.1
+   ],
+   [
+    78.9,
+    83.7
+   ]
+  ],
+  "trigger": 71.24,
+  "abbruch": 54.8,
+  "pe": 30.3,
+  "pe_avg": 23.1,
+  "pe_typ": "KGV",
+  "zahlen": "2027-01-28",
+  "artifact": "H7a9jRwqEwQ5vrHFjDY99f"
  }
 }
