@@ -172,6 +172,13 @@
    "eingang": "2026-12-01T11:43Z",
    "status": "offen",
    "hinweis": "Von Pascal im Chat gewünscht. ABB Ltd, Schweizer Firma, Notierung SIX Swiss Exchange ABBN.SW in CHF (nicht die frühere US-Notierung). Themen: Elektrifizierung, Rechenzentren und KI-Strombedarf, Robotik-Verkauf an SoftBank, Auftragseingang, Marge, Free Cashflow und Aktienrückkäufe. Dividende einmal jährlich nach der Generalversammlung, in CHF, teils aus Kapitaleinlagereserven (dann ohne 35 % Verrechnungssteuer) prüfen. Sell the News / Buy the Dip prüfen (ereignis-Feld), Marktstruktur mit Haltestellen."
+  },
+  {
+   "id": "chat-2026-12-01-SIE",
+   "text": "Siemens AG (SIE.DE)",
+   "eingang": "2026-12-01T11:43Z",
+   "status": "offen",
+   "hinweis": "Von Pascal im Chat gewünscht. Gemeint ist die Siemens AG (Xetra SIE.DE, EUR), nicht Siemens Energy (ENR.DE) oder Siemens Healthineers (SHL.DE). Themen: Digital Industries (Automatisierung, Software, Altair/Dotmatics-Zukäufe), Smart Infrastructure (Rechenzentren, Stromnetze), Mobility, geplante Abspaltung/Reduktion des Healthineers-Anteils, Auftragseingang, Free Cashflow und Aktienrückkäufe. Dividende einmal jährlich nach der Hauptversammlung (meist Februar), in EUR, deutsche Quellensteuer für Schweizer Anleger beachten. Sell the News / Buy the Dip prüfen (ereignis-Feld), Marktstruktur mit Haltestellen."
   }
  ],
  "stand": "2026-11-11T01:22Z"
