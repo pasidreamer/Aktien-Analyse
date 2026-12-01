@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-01",
+ "ticker": "GOOGL",
+ "name": "Alphabet",
+ "thema": "Kursbewegung",
+ "stand": "30.11.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "ALPHABET · KURSBEWEGUNG",
+   "titel": "Plus 7.4 % an einem Tag: Dreht Alphabet jetzt?",
+   "text": "Am Montag stieg Alphabet um 7.35 % auf 295.16 $. Eine Meldung der Firma gab es nicht, der ganze Technologiesektor war fest. Gehandelt wurden rund doppelt so viele Aktien wie im Schnitt.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "295.16 $"
+    },
+    {
+     "label": "AM MONTAG",
+     "wert": "+7.35 %",
+     "ton": "gruen"
+    },
+    {
+     "label": "UNTER DEM HOCH",
+     "wert": "−27.8 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Mehr als nur Google",
+   "text": "Alphabet verdient das meiste Geld mit Werbung in der Google-Suche und auf YouTube. Am schnellsten wächst Google Cloud: Dort mieten Firmen Rechenleistung, auch für KI.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Mountain View, USA"
+    },
+    {
+     "label": "Umsatz im Quartal",
+     "wert": "127.6 Mrd. $"
+    },
+    {
+     "label": "Mitarbeitende",
+     "wert": "204'757"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Cloud stark, Cashflow negativ",
+   "quelle": "Quelle: Alphabet Q3 2026, 28.10.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "127.6 Mrd. $ in drei Monaten",
+     "wert": "+25 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Google Cloud",
+     "sub": "30.7 Mrd. $, Vorjahr 15.2 Mrd. $",
+     "wert": "+103 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Suche und Werbung",
+     "sub": "63.4 Mrd. $ im Quartal",
+     "wert": "+12 %",
+     "ton": "orange"
+    },
+    {
+     "k": "Free Cashflow",
+     "sub": "Investitionen 51.4 Mrd. $",
+     "wert": "−9.1 Mrd. $",
+     "ton": "rot"
+    }
+   ],
+   "erklaerung": "Free Cashflow ist das Geld, das nach allen Investitionen übrig bleibt. Die Zahlen sind vom 28. Oktober."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Das Geschäft ist stark",
+   "name": "Qualität",
+   "wert": 85,
+   "punkte": [
+    "32 % operative Marge: Von 100 $ Umsatz bleiben 32 $ Betriebsgewinn.",
+    "265 Mrd. $ Bargeld und Wertpapiere. Damit kommt die Firma auch durch schwache Jahre.",
+    "Die Schwachstelle: Im dritten Quartal kaufte Alphabet keine eigenen Aktien zurück. Die Firma gab neue Aktien für 12.4 Mrd. $ aus."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Fehlausbruch unter das März-Tief?",
+   "name": "Timing",
+   "wert": 49,
+   "punkte": [
+    "Seit dem Hoch bei 408.61 $ im Mai macht die Aktie tiefere Hochs. Ende Oktober fiel sie unter das Juli-Tief.",
+    "Die Woche bis 20. November schloss unter dem März-Tief. Das Jahrestief lag bei 262.73 $.",
+    "Jetzt steht der Kurs wieder darüber, aber unter dem 200-Tage-Durchschnitt bei rund 321 $."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom März 2026",
+   "text": "Eine Woche schloss darunter, die nächste wieder darüber. Hält das, war es ein Fehlausbruch.",
+   "marke_label": "TIEF VOM MÄRZ 2026",
+   "marke": "272.11 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Dann läuft der Abwärtstrend weiter. Haltestellen sind die Range vom Herbst 2025 bei 236.57 $ bis 259.92 $, danach 185.23 $ bis 204.02 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann kann ein Boden entstehen. Widerstand liegt bei 299.66 $, danach bei 305.72 $ bis 338.00 $."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starker Tag, Trend noch abwärts",
+   "absaetze": [
+    "Ein Plus von 7.35 % ohne Firmenmeldung zeigt mir vor allem Stimmung. Das Geschäft wächst, aber die Rechenzentren verschlingen gerade den ganzen Cashflow.",
+    "Für mich zählt der Wochenschluss über 272.11 $. Ein Schluss über 299.66 $ wäre für mich ein erstes Zeichen, dass ein Boden entsteht."
+   ],
+   "frage": "Echter Boden oder nur ein Erholungstag? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Alphabet stieg am Montag um 7.35 % auf 295.16 $, ohne neue Meldung der Firma. Eine Woche zuvor schloss die Aktie noch unter dem März-Tief bei 272.11 $. Ob das ein Fehlausbruch war, zeigt sich in den nächsten Wochenschlüssen.",
+ "hashtags": [
+  "#alphabet",
+  "#aktien",
+  "#börse",
+  "#kursbewegung",
+  "#googl"
+ ]
+}
