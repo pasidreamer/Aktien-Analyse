@@ -2540,5 +2540,129 @@
   "pe_typ": "KGV",
   "zahlen": "2027-01-28",
   "artifact": "H7a9jRwqEwQ5vrHFjDY99f"
+ },
+ "SIE": {
+  "symbol": "SIE.DE",
+  "name": "Siemens",
+  "tags": [
+   "Qualität",
+   "Dividende"
+  ],
+  "land": "Deutschland",
+  "region": "Europa",
+  "branche": "Industrie: Automatisierung, Gebäudetechnik und Bahn",
+  "status": "beobachten",
+  "waehrung": "EUR",
+  "kurs": 260.95,
+  "datenstand": "2026-12-02",
+  "kauf": [
+   [
+    245,
+    255
+   ],
+   [
+    236,
+    240
+   ]
+  ],
+  "widerstand": [
+   [
+    270,
+    275
+   ],
+   [
+    280,
+    292
+   ]
+  ],
+  "trigger": 267,
+  "abbruch": 244,
+  "pe": 24.1,
+  "pe_avg": 19.1,
+  "pe_typ": "KGV",
+  "zahlen": "2027-02-11",
+  "artifact": "5JCzoyvvrETxNZJu7ZoJEL"
+ },
+ "RIO": {
+  "symbol": "RIO",
+  "name": "Rio Tinto",
+  "tags": [
+   "Dividende"
+  ],
+  "land": "Grossbritannien",
+  "region": "Europa",
+  "branche": "Bergbau (Eisenerz, Aluminium, Kupfer, Lithium)",
+  "status": "beobachten",
+  "waehrung": "USD",
+  "kurs": 78.62,
+  "datenstand": "2026-12-02",
+  "kauf": [
+   [
+    72,
+    75.7
+   ],
+   [
+    62.8,
+    64.8
+   ]
+  ],
+  "widerstand": [
+   [
+    81,
+    87
+   ],
+   [
+    94,
+    98
+   ]
+  ],
+  "trigger": 87,
+  "abbruch": 71.5,
+  "pe": 10.8,
+  "pe_avg": 10.0,
+  "pe_typ": "KGV",
+  "zahlen": "",
+  "artifact": "DJyBiLkyn7oHvjbEZ1TbYt"
+ },
+ "UBSG": {
+  "symbol": "UBSG.SW",
+  "name": "UBS Group",
+  "tags": [
+   "Dividende"
+  ],
+  "land": "Schweiz",
+  "region": "Schweiz",
+  "branche": "Bank und Vermögensverwaltung",
+  "status": "beobachten",
+  "waehrung": "CHF",
+  "kurs": 38.63,
+  "datenstand": "2026-12-02",
+  "kauf": [
+   [
+    36.6,
+    37.8
+   ],
+   [
+    34.3,
+    36.3
+   ]
+  ],
+  "widerstand": [
+   [
+    40.7,
+    41.7
+   ],
+   [
+    44.0,
+    45.1
+   ]
+  ],
+  "trigger": 39.6,
+  "abbruch": 36.4,
+  "pe": 15.3,
+  "pe_avg": 13.6,
+  "pe_typ": "KGV",
+  "zahlen": "2027-02-03",
+  "artifact": "UoJ5hFFKJLFrqh3NiZo3tP"
  }
 }

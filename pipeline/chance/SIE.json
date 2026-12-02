@@ -1,0 +1,104 @@
+{
+ "ticker": "SIE",
+ "sorgen": [
+  "Siemens fiel seit dem 12.11.2026 von 291 € bis auf 245.50 € (25.11.), ohne eigene schlechte Nachricht. Grund war der weltweite Ausverkauf bei KI- und Chipwerten: Die Börse handelt Siemens zunehmend wie eine Technologieaktie.",
+  "Am 23.11. pausierte Siemens den Aktienrückkauf (seit 1.7. rund 6.66 Mio. Aktien) wegen der Healthineers-Abspaltung. Laut Berichten sind Zukäufe bis 10 Mrd. € denkbar. Anleger fürchten teure Käufe statt Rückkäufe.",
+  "Die Abspaltung von Healthineers (1 Healthineers-Aktie für 2 Siemens-Aktien) braucht die Zustimmung der Hauptversammlung im Februar 2027. Ob die Einbuchung steuerfrei ist, ist laut Kapitalmarktexperten noch offen.",
+  "Die Aktie ist nicht billig: KGV 24.1 gegen einen eigenen Schnitt von 19.1, und die Kapitalrendite (ROIC) liegt nur bei 7.7 %."
+ ],
+ "sorgen_art": "stimmung",
+ "sorgen_art_text": "Das Geschäft lief im Geschäftsjahr 2026 so gut wie nie (Aufträge +22 %, Free Cashflow 12.1 Mrd. €, Prognose 2027 höher), der Rückgang kam vor allem mit dem KI-Ausverkauf und der Unsicherheit rund um die Abspaltung.",
+ "aufloeser": [
+  {
+   "was": "Die Zahlen zum 1. Quartal zeigen weiter hohe Aufträge und bestätigen das Ziel von 9 bis 11 % vergleichbarem Umsatzwachstum",
+   "wann": "Zahlen 11.02.2027"
+  },
+  {
+   "was": "Die Hauptversammlung stimmt der Healthineers-Abspaltung zu und Siemens klärt die Steuerfrage",
+   "wann": "Hauptversammlung Februar 2027 (geplant 11.02.2027, noch nicht bestätigt)"
+  },
+  {
+   "was": "Siemens nimmt den Aktienrückkauf wieder auf oder zeigt, dass Zukäufe diszipliniert bleiben",
+   "wann": "nach der Abspaltung, voraussichtlich spätes Frühjahr 2027"
+  },
+  {
+   "was": "Die Stimmung bei KI- und Technologiewerten beruhigt sich",
+   "wann": "offen"
+  }
+ ],
+ "schub_stufe": "mittel",
+ "schub_treiber": [
+  {
+   "titel": "Rechenzentren und Stromnetze",
+   "text": "Smart Infrastructure ist mit 25.1 Mrd. € Umsatz die grösste Sparte und wuchs im Geschäftsjahr 2026 um rund 9 %, die Aufträge im 4. Quartal um 40 % auf 8.7 Mrd. €. Stromverteilung für Rechenzentren und der Netzausbau sind sichtbare Treiber mit Marge um 19.5 %.",
+   "wann": "2027–2028"
+  },
+  {
+   "titel": "Industrie-KI und Software",
+   "text": "Das Digitalgeschäft wuchs laut Siemens um 16 %. Mit Altair (2025) und Dotmatics (5.1 Mrd. $) baut Siemens die Industriesoftware aus. Digital Industries wuchs 2026 um rund 11 % auf 19.7 Mrd. €, die Aufträge im 4. Quartal um 16 %. Ob die KI-Fantasie in schnelleres Wachstum übergeht, ist noch nicht bewiesen.",
+   "wann": "2027–2029"
+  },
+  {
+   "titel": "Fokussierter Konzern nach der Abspaltung",
+   "text": "Ohne Healthineers wird Siemens ein reiner Technologiekonzern für Automatisierung, Software und Elektrifizierung. Für 2027 erwartet Siemens einen Gewinn pro Aktie vor Kaufpreis-Abschreibungen von 10.20 bis 10.80 € nach 9.27 € (vergleichbar), also +10 bis +17 %. Ein kleinerer Konglomeratsabschlag ist möglich, aber nicht sicher.",
+   "wann": "2027"
+  }
+ ],
+ "schub_beweis": "Achte am 11.2.2027 auf das vergleichbare Umsatzwachstum (Ziel 9 bis 11 %) und die Aufträge bei Digital Industries und Smart Infrastructure: Wächst Digital Industries zweistellig und bleibt das Verhältnis Aufträge zu Umsatz über 1, kommt der Schub.",
+ "szenario": "Chancen-Szenario: Die Aufträge von 2026 werden 2027 zu Umsatz, Siemens wächst zweistellig beim Gewinn, und nach der Abspaltung bewertet die Börse den fokussierten Konzern höher. Dann wäre das Analysten-Ziel von rund 309 € erreichbar. Grösstes Risiko: Die KI-Stimmung kippt länger, Siemens kauft teuer zu, und bei einem KGV über dem eigenen Schnitt fehlt der Puffer nach unten.",
+ "quellen": [
+  {
+   "titel": "Siemens: Earnings Release Q4 FY 2026 (12.11.2026)",
+   "url": "https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026"
+  },
+  {
+   "titel": "aktiencheck: Siemens Aktienanalyse (25.11.2026)",
+   "url": "https://aktiencheck.de/artikel/siemens-aktienanalyse-auftragseingang-im-schlussquartal-58-prozent-aber-die"
+  },
+  {
+   "titel": "aktiencheck: Sechs-Monats-Tief (20.11.2026)",
+   "url": "https://aktiencheck.de/artikel/siemens-aktie-sechs-monats-tief-healthineers-woche-kw47-2026"
+  },
+  {
+   "titel": "Kapitalmarktexperten: Healthineers-Abstimmung im Februar 2027",
+   "url": "https://www.kapitalmarktexperten.de/siemens-healthineers-abstimmung-im-februar-2027/"
+  },
+  {
+   "titel": "StockAnalysis: Siemens Financials",
+   "url": "https://stockanalysis.com/quote/etr/SIE/financials/"
+  }
+ ],
+ "ereignis": {
+  "titel": "Zahlen und Abspaltungs-Votum am 11.2.2027",
+  "art": "buy_the_dip",
+  "termine": [
+   {
+    "was": "Pre-Close Calls (Hinweise vor Quartalsende)",
+    "wann": "ab 16.12.2026"
+   },
+   {
+    "was": "Zahlen 1. Quartal und Hauptversammlung (Healthineers-Abspaltung)",
+    "wann": "11.2.2027 (Hauptversammlung noch nicht bestätigt)"
+   },
+   {
+    "was": "Abspaltung wirksam",
+    "wann": "spätes Frühjahr 2027"
+   }
+  ],
+  "text": "Siemens ist rund 16 % unter das Hoch vom 12.11. gefallen, obwohl die Firma Rekordzahlen meldete. Das spricht für einen Rücksetzer bei intakter Firma (Buy the Dip). Bestätigt ist das aber nicht: Die Tiefs werden seit September tiefer und die A/D fällt. Wichtig für Anfänger: Am Tag der Abspaltung fällt der Siemens-Kurs um den Wert der eingebuchten Healthineers-Aktien. Das ist kein Verlust, du hast dann zwei Aktien im Depot. Rund um Hauptversammlung und Abspaltung kann der Kurs stark schwanken.",
+  "vorgehen": [
+   {
+    "titel": "Abwarten",
+    "text": "Bis ein Tagesschluss über 267 € (letztes tieferes Hoch vom 23.11.) den Abwärtsdruck im Tageschart bricht, oder bis die Zahlen am 11.2.2027 da sind. Sicherer, aber eventuell teurer."
+   },
+   {
+    "titel": "Kauf an der Unterkante",
+    "text": "In der Kaufzone 245 bis 255 € mit klarer Regel: Schliesst eine Woche unter 244 €, ist die Idee falsch und du steigst aus. Nächste Haltestellen wären 236 bis 240 € und 198 bis 216 €."
+   },
+   {
+    "titel": "In Tranchen",
+    "text": "Nicht alles auf einmal: zum Beispiel ein Drittel in der Kaufzone, ein Drittel nach den Zahlen am 11.2.2027 und ein Drittel nach der Abspaltung."
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01",
+ "stand": "2026-12-02",
  "aktien": [
   {
    "ticker": "APP",
@@ -23228,6 +23228,1198 @@
    ],
    "cheatsheet": "analysen/ABBN.html",
    "claude": "https://claude.ai/artifact/H7a9jRwqEwQ5vrHFjDY99f"
+  },
+  {
+   "ticker": "SIE",
+   "symbol": "SIE.DE",
+   "name": "Siemens",
+   "tags": [
+    "Qualität",
+    "Dividende"
+   ],
+   "land": "Deutschland",
+   "region": "Europa",
+   "branche": "Industrie: Automatisierung, Gebäudetechnik und Bahn",
+   "status": "beobachten",
+   "waehrung": "EUR",
+   "analyse": {
+    "datenstand": "2026-12-02",
+    "kurs": 260.95,
+    "q": 48,
+    "t": 49
+   },
+   "qualitaet": [
+    {
+     "k": "umsatz",
+     "name": "Umsatztrend",
+     "txt": "3 von 4 Quartalen über Vorjahr (März 2026 gleich hoch), zuletzt beschleunigt",
+     "p": 8,
+     "max": 15,
+     "auto": false
+    },
+    {
+     "k": "wachstum",
+     "name": "Wachstumstempo",
+     "txt": "Vergleichbar +8 % im Geschäftsjahr 2026",
+     "p": 6,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "marge",
+     "name": "Operative Marge",
+     "txt": "13.5 % (3 Pkt.), seit 2022 von 10.1 % gestiegen (6 Pkt.)",
+     "p": 9,
+     "max": 15,
+     "auto": false
+    },
+    {
+     "k": "eps",
+     "name": "Gewinnwachstum (EPS)",
+     "txt": "Ausgewiesen 3 Jahre rund +3 % pro Jahr (2 Pkt.), verzerrt durch Verkaufsgewinn 2025. Bereinigt: Gewinn im 4. Quartal +32 %, Ziel 2027 +10 bis 17 %. Mittelwert",
+     "p": 5,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "fcf",
+     "name": "Free Cashflow",
+     "txt": "Positiv, in 3 der letzten 4 Jahre gestiegen (2024 leicht tiefer), jetzt Rekord",
+     "p": 6,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "roic",
+     "name": "ROIC",
+     "txt": "7.7 % (2 Pkt.), leicht steigend (+1)",
+     "p": 3,
+     "max": 15,
+     "auto": false
+    },
+    {
+     "k": "schulden",
+     "name": "Schulden",
+     "txt": "Konzern 2.3 (5 Pkt.), Industriegeschäft 0.3 (9 Pkt.). Mittelwert, weil die Finanzierungs-Sparte die Konzernzahl aufbläht",
+     "p": 7,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "bewertung",
+     "name": "Bewertung vs. eigene Historie",
+     "txt": "KGV 24.1 statt Ø 19.1, rund 26 % teurer",
+     "p": 4,
+     "max": 15,
+     "auto": true
+    }
+   ],
+   "timing": [
+    {
+     "k": "trend_w",
+     "name": "Trend Woche (EMA 50/200)",
+     "txt": "Kurs knapp über beiden, EMA 50 über 200",
+     "p": 18,
+     "max": 20,
+     "auto": true
+    },
+    {
+     "k": "trend_d",
+     "name": "Trend Tag (EMA 50/200)",
+     "txt": "Kurs knapp unter beiden, EMA 50 aber noch über 200 (Rücksetzer)",
+     "p": 5,
+     "max": 10,
+     "auto": true
+    },
+    {
+     "k": "smc",
+     "name": "Struktur (SMC)",
+     "txt": "Seitwärts 245–292 € seit August, Tiefs zuletzt tiefer, im Tag tiefere Hochs seit 12.11.",
+     "p": 7,
+     "max": 20,
+     "auto": false
+    },
+    {
+     "k": "rsi",
+     "name": "RSI Tag/Woche",
+     "txt": "Tages-RSI dreht aus 36 nach oben, Wochentrend intakt, aber keine Divergenz",
+     "p": 10,
+     "max": 15,
+     "auto": true
+    },
+    {
+     "k": "ad",
+     "name": "A/D Tag/Woche",
+     "txt": "Beide fallen mit dem Kurs, Woche deutlich tiefer bei gleichem Kurs",
+     "p": 3,
+     "max": 20,
+     "auto": true
+    },
+    {
+     "k": "smart",
+     "name": "Smart Money",
+     "txt": "Start 3, Insider-Käufe älter als 6 Monate, Rückkauf rund 1 % pro Jahr und pausiert",
+     "p": 3,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "saison",
+     "name": "Saisonalität",
+     "txt": "Dezember stark (69 %), Januar und Februar gemischt (50 % und 47 %)",
+     "p": 3,
+     "max": 5,
+     "auto": true
+    }
+   ],
+   "bewertung": {
+    "wert": 24.1,
+    "schnitt": 19.1,
+    "typ": "KGV"
+   },
+   "zonen": {
+    "kauf": [
+     [
+      245,
+      255
+     ],
+     [
+      236,
+      240
+     ]
+    ],
+    "widerstand": [
+     [
+      270,
+      275
+     ],
+     [
+      280,
+      292
+     ]
+    ],
+    "trigger": 267,
+    "abbruch": 244
+   },
+   "zahlen": "2027-02-11",
+   "dividende": "2.1 %",
+   "div_info": {
+    "pro_jahr": 1,
+    "rhythmus": "jährlich",
+    "ex_monate": [
+     2
+    ],
+    "zahl_monate": [
+     2
+    ],
+    "zahl_text": "Mitte Februar, wenige Tage nach der Hauptversammlung (für 2027 geplant am 11.2.2027, noch nicht bestätigt; Ex-Tag ist in Deutschland der Handelstag nach der Hauptversammlung)",
+    "abstand_tage": 3,
+    "betrag": 5.5,
+    "system": "Deutsches System: eine Dividende pro Jahr für das Geschäftsjahr bis September, beschlossen an der Hauptversammlung im Februar und wenige Tage später ausbezahlt. Siemens verfolgt eine progressive Dividendenpolitik: Die Dividende soll jedes Jahr gleich bleiben oder steigen und laut Firma auch nach der Healthineers-Abspaltung weiter so gehandhabt werden (4.25 € für 2022, 4.70 €, 5.20 €, 5.35 €, Vorschlag 5.50 € für 2026). Ausschüttung rund 49 % des Gewinns.",
+    "form": "Bar in Euro aufs Konto. Deutschland zieht 26.375 % Quellensteuer ab. 15 % kannst du über die Schweizer Steuererklärung anrechnen lassen (Formular DA-1), die restlichen 11.375 % musst du in Deutschland zurückfordern (Bundeszentralamt für Steuern, innert rund 3 Jahren). Lohnt sich erst bei grösseren Beträgen."
+   },
+   "chance": {
+    "ticker": "SIE",
+    "sorgen": [
+     "Siemens fiel seit dem 12.11.2026 von 291 € bis auf 245.50 € (25.11.), ohne eigene schlechte Nachricht. Grund war der weltweite Ausverkauf bei KI- und Chipwerten: Die Börse handelt Siemens zunehmend wie eine Technologieaktie.",
+     "Am 23.11. pausierte Siemens den Aktienrückkauf (seit 1.7. rund 6.66 Mio. Aktien) wegen der Healthineers-Abspaltung. Laut Berichten sind Zukäufe bis 10 Mrd. € denkbar. Anleger fürchten teure Käufe statt Rückkäufe.",
+     "Die Abspaltung von Healthineers (1 Healthineers-Aktie für 2 Siemens-Aktien) braucht die Zustimmung der Hauptversammlung im Februar 2027. Ob die Einbuchung steuerfrei ist, ist laut Kapitalmarktexperten noch offen.",
+     "Die Aktie ist nicht billig: KGV 24.1 gegen einen eigenen Schnitt von 19.1, und die Kapitalrendite (ROIC) liegt nur bei 7.7 %."
+    ],
+    "sorgen_art": "stimmung",
+    "sorgen_art_text": "Das Geschäft lief im Geschäftsjahr 2026 so gut wie nie (Aufträge +22 %, Free Cashflow 12.1 Mrd. €, Prognose 2027 höher), der Rückgang kam vor allem mit dem KI-Ausverkauf und der Unsicherheit rund um die Abspaltung.",
+    "aufloeser": [
+     {
+      "was": "Die Zahlen zum 1. Quartal zeigen weiter hohe Aufträge und bestätigen das Ziel von 9 bis 11 % vergleichbarem Umsatzwachstum",
+      "wann": "Zahlen 11.02.2027"
+     },
+     {
+      "was": "Die Hauptversammlung stimmt der Healthineers-Abspaltung zu und Siemens klärt die Steuerfrage",
+      "wann": "Hauptversammlung Februar 2027 (geplant 11.02.2027, noch nicht bestätigt)"
+     },
+     {
+      "was": "Siemens nimmt den Aktienrückkauf wieder auf oder zeigt, dass Zukäufe diszipliniert bleiben",
+      "wann": "nach der Abspaltung, voraussichtlich spätes Frühjahr 2027"
+     },
+     {
+      "was": "Die Stimmung bei KI- und Technologiewerten beruhigt sich",
+      "wann": "offen"
+     }
+    ],
+    "schub_stufe": "mittel",
+    "schub_treiber": [
+     {
+      "titel": "Rechenzentren und Stromnetze",
+      "text": "Smart Infrastructure ist mit 25.1 Mrd. € Umsatz die grösste Sparte und wuchs im Geschäftsjahr 2026 um rund 9 %, die Aufträge im 4. Quartal um 40 % auf 8.7 Mrd. €. Stromverteilung für Rechenzentren und der Netzausbau sind sichtbare Treiber mit Marge um 19.5 %.",
+      "wann": "2027–2028"
+     },
+     {
+      "titel": "Industrie-KI und Software",
+      "text": "Das Digitalgeschäft wuchs laut Siemens um 16 %. Mit Altair (2025) und Dotmatics (5.1 Mrd. $) baut Siemens die Industriesoftware aus. Digital Industries wuchs 2026 um rund 11 % auf 19.7 Mrd. €, die Aufträge im 4. Quartal um 16 %. Ob die KI-Fantasie in schnelleres Wachstum übergeht, ist noch nicht bewiesen.",
+      "wann": "2027–2029"
+     },
+     {
+      "titel": "Fokussierter Konzern nach der Abspaltung",
+      "text": "Ohne Healthineers wird Siemens ein reiner Technologiekonzern für Automatisierung, Software und Elektrifizierung. Für 2027 erwartet Siemens einen Gewinn pro Aktie vor Kaufpreis-Abschreibungen von 10.20 bis 10.80 € nach 9.27 € (vergleichbar), also +10 bis +17 %. Ein kleinerer Konglomeratsabschlag ist möglich, aber nicht sicher.",
+      "wann": "2027"
+     }
+    ],
+    "schub_beweis": "Achte am 11.2.2027 auf das vergleichbare Umsatzwachstum (Ziel 9 bis 11 %) und die Aufträge bei Digital Industries und Smart Infrastructure: Wächst Digital Industries zweistellig und bleibt das Verhältnis Aufträge zu Umsatz über 1, kommt der Schub.",
+    "szenario": "Chancen-Szenario: Die Aufträge von 2026 werden 2027 zu Umsatz, Siemens wächst zweistellig beim Gewinn, und nach der Abspaltung bewertet die Börse den fokussierten Konzern höher. Dann wäre das Analysten-Ziel von rund 309 € erreichbar. Grösstes Risiko: Die KI-Stimmung kippt länger, Siemens kauft teuer zu, und bei einem KGV über dem eigenen Schnitt fehlt der Puffer nach unten.",
+    "quellen": [
+     {
+      "titel": "Siemens: Earnings Release Q4 FY 2026 (12.11.2026)",
+      "url": "https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026"
+     },
+     {
+      "titel": "aktiencheck: Siemens Aktienanalyse (25.11.2026)",
+      "url": "https://aktiencheck.de/artikel/siemens-aktienanalyse-auftragseingang-im-schlussquartal-58-prozent-aber-die"
+     },
+     {
+      "titel": "aktiencheck: Sechs-Monats-Tief (20.11.2026)",
+      "url": "https://aktiencheck.de/artikel/siemens-aktie-sechs-monats-tief-healthineers-woche-kw47-2026"
+     },
+     {
+      "titel": "Kapitalmarktexperten: Healthineers-Abstimmung im Februar 2027",
+      "url": "https://www.kapitalmarktexperten.de/siemens-healthineers-abstimmung-im-februar-2027/"
+     },
+     {
+      "titel": "StockAnalysis: Siemens Financials",
+      "url": "https://stockanalysis.com/quote/etr/SIE/financials/"
+     }
+    ],
+    "ereignis": {
+     "titel": "Zahlen und Abspaltungs-Votum am 11.2.2027",
+     "art": "buy_the_dip",
+     "termine": [
+      {
+       "was": "Pre-Close Calls (Hinweise vor Quartalsende)",
+       "wann": "ab 16.12.2026"
+      },
+      {
+       "was": "Zahlen 1. Quartal und Hauptversammlung (Healthineers-Abspaltung)",
+       "wann": "11.2.2027 (Hauptversammlung noch nicht bestätigt)"
+      },
+      {
+       "was": "Abspaltung wirksam",
+       "wann": "spätes Frühjahr 2027"
+      }
+     ],
+     "text": "Siemens ist rund 16 % unter das Hoch vom 12.11. gefallen, obwohl die Firma Rekordzahlen meldete. Das spricht für einen Rücksetzer bei intakter Firma (Buy the Dip). Bestätigt ist das aber nicht: Die Tiefs werden seit September tiefer und die A/D fällt. Wichtig für Anfänger: Am Tag der Abspaltung fällt der Siemens-Kurs um den Wert der eingebuchten Healthineers-Aktien. Das ist kein Verlust, du hast dann zwei Aktien im Depot. Rund um Hauptversammlung und Abspaltung kann der Kurs stark schwanken.",
+     "vorgehen": [
+      {
+       "titel": "Abwarten",
+       "text": "Bis ein Tagesschluss über 267 € (letztes tieferes Hoch vom 23.11.) den Abwärtsdruck im Tageschart bricht, oder bis die Zahlen am 11.2.2027 da sind. Sicherer, aber eventuell teurer."
+      },
+      {
+       "titel": "Kauf an der Unterkante",
+       "text": "In der Kaufzone 245 bis 255 € mit klarer Regel: Schliesst eine Woche unter 244 €, ist die Idee falsch und du steigst aus. Nächste Haltestellen wären 236 bis 240 € und 198 bis 216 €."
+      },
+      {
+       "titel": "In Tranchen",
+       "text": "Nicht alles auf einmal: zum Beispiel ein Drittel in der Kaufzone, ein Drittel nach den Zahlen am 11.2.2027 und ein Drittel nach der Abspaltung."
+      }
+     ]
+    }
+   },
+   "fazit": "Siemens ist der grösste Industriekonzern Europas. Das Geschäftsjahr 2026 (bis September) brachte Rekorde: Aufträge 108.2 Mrd. € (+22 %), Free Cashflow 12.1 Mrd. €, im 4. Quartal Aufträge +58 %. Für 2027 plant Siemens 9 bis 11 % Umsatzwachstum. Trotzdem fiel die Aktie seit dem 12.11. von 291 € auf bis zu 245.50 €. Grund war vor allem der Ausverkauf bei KI- und Technologiewerten, dazu die Pause im Aktienrückkauf. Qualität gelb (48): Das Wachstum ist nur mittel, die Kapitalrendite tief und die Aktie teurer als im eigenen Schnitt. Timing gelb (49): Langfristiger Aufwärtstrend intakt, aber seit August eine Seitwärtsspanne zwischen rund 245 und 292 € mit fallender A/D. Wichtige Termine: Zahlen und Hauptversammlung zur Healthineers-Abspaltung am 11.2.2027.",
+   "about": "Siemens verdient sein Geld mit drei Industriegeschäften. Digital Industries (19.7 Mrd. € Umsatz im Geschäftsjahr 2026, Marge 19.1 %): Steuerungen und Antriebe für Fabriken sowie Industriesoftware zum Planen und Simulieren (digitaler Zwilling), ausgebaut mit den Zukäufen Altair (2025) und Dotmatics (5.1 Mrd. $). Smart Infrastructure (25.1 Mrd. €, Marge 19.5 %): Gebäudetechnik, Stromverteilung und Stromnetze, auch für Rechenzentren. Mobility (13.0 Mrd. €, Marge 8.5 %): Züge, Signaltechnik und Bahnsoftware. Dazu hält Siemens rund 67 % an Siemens Healthineers (Medizintechnik, 23.6 Mrd. € Umsatz). Diese Beteiligung soll 2027 grossteils an die Aktionäre gehen: 1 Healthineers-Aktie für 2 Siemens-Aktien. Siemens gibt das Geschäftsjahr von Oktober bis September an. Wichtig: Ab 2027 zeigt Siemens Healthineers getrennt, die Zahlen sind dann nicht mehr direkt mit früher vergleichbar.",
+   "kpis": [
+    {
+     "ampel": "w",
+     "name": "Umsatzwachstum",
+     "wert": "+5.6 %",
+     "text": "Geschäftsjahr 2026: 83.4 Mrd. €. Ohne Währungs- und Zukaufeffekte (vergleichbar) +8 %. Im 4. Quartal +10.5 %. Ziel 2027 ohne Healthineers: vergleichbar +9 bis 11 %. Solide, aber kein Wachstumswert."
+    },
+    {
+     "ampel": "w",
+     "name": "Operative Marge",
+     "wert": "13.5 %",
+     "text": "Von 100 € Umsatz bleiben 13.50 € Betriebsgewinn (StockAnalysis, ganzer Konzern). Laut Siemens hat das Industriegeschäft 16.3 %, Digital Industries 19.1 %, Smart Infrastructure 19.5 %, Mobility nur 8.5 %. Seit 2022 (10.1 %) gestiegen."
+    },
+    {
+     "ampel": "w",
+     "name": "Gewinn pro Aktie (EPS)",
+     "wert": "10.94 €",
+     "text": "Geschäftsjahr 2026, 11 % tiefer als 2025, weil 2025 ein Verkaufsgewinn (Innomotics, 2.1 Mrd. €) dabei war. Vor Abschreibungen aus Zukäufen (EPS pre PPA): 11.76 €. Ziel 2027 ohne Healthineers: 10.20 bis 10.80 € nach 9.27 € (+10 bis +17 %)."
+    },
+    {
+     "ampel": "r",
+     "name": "ROIC",
+     "wert": "7.7 %",
+     "text": "Auf 100 € investiertes Kapital verdient Siemens knapp 8 € (StockAnalysis). Tief, auch weil grosse Zukäufe viel Kapital binden. Leicht steigend (2022: 5.0 %). Eigenkapitalrendite 13 %."
+    },
+    {
+     "ampel": "g",
+     "name": "Free Cashflow",
+     "wert": "12.1 Mrd. €",
+     "text": "Rekord, +12 % zum Vorjahr, 14.5 % vom Umsatz. Free Cashflow ist das Geld, das nach Investitionen übrig bleibt. Auf den Börsenwert gerechnet 6.1 % pro Jahr."
+    },
+    {
+     "ampel": "w",
+     "name": "Nettoschulden",
+     "wert": "34.3 Mrd. €",
+     "text": "Ganzer Konzern inklusive der Finanzierungs-Sparte (sie leiht Kunden Geld wie eine Bank): 2.3 Jahresgewinne vor Abschreibungen (EBITDA). Nur das Industriegeschäft laut Siemens: 4.8 Mrd. €, das 0.3-Fache des EBITDA. Gut tragbar."
+    },
+    {
+     "ampel": "w",
+     "name": "KGV",
+     "wert": "24.1",
+     "text": "Du zahlst gut 24 Jahresgewinne. Eigener Schnitt der Geschäftsjahre 2022 bis 2026: 19.1. Also rund 26 % teurer als üblich. Auf die erwarteten Gewinne gerechnet rund 21 bis 23."
+    },
+    {
+     "ampel": "w",
+     "name": "Dividende",
+     "wert": "2.1 %",
+     "text": "Vorschlag 5.50 € pro Aktie (Vorjahr 5.35 €), einmal im Jahr, Zahlung kurz nach der Hauptversammlung im Februar 2027 (geplant 11.2.2027, noch nicht bestätigt). In Euro, deutsche Quellensteuer 26.375 %, davon 15 % in der Schweiz anrechenbar."
+    }
+   ],
+   "zonen_text": [
+    {
+     "art": "r",
+     "wert": "280–292 €",
+     "text": "Widerstand: Hoch vom 5.11. (280.40 €), Hoch vom 12.11. (291.45 €) und Allzeithoch 291.70 €. Obergrenze der Seitwärtsspanne."
+    },
+    {
+     "art": "r",
+     "wert": "270–275 €",
+     "text": "Widerstand: Hochs vom 17. und 19.11. (272.35 bis 274.55 €)."
+    },
+    {
+     "art": "t",
+     "wert": "267 €",
+     "text": "Trigger: Tagesschluss über 266.55 € (letztes tieferes Hoch vom 23.11.), damit auch über der Tages-EMA 50 (266.2 €)."
+    },
+    {
+     "art": "s",
+     "wert": "245–255 €",
+     "text": "Kaufzone 1: Untergrenze der Spanne, Tiefs vom 23.10. (254.50 €) und 25.11. (245.50 €), Wochen-EMA 50 (258 €) knapp darüber."
+    },
+    {
+     "art": "s",
+     "wert": "236–240 €",
+     "text": "Kaufzone 2: Tiefs vom 24.2. (236.05 €) und 24.4.2026 (239.35 €), Ausbruchsbereich vom Frühling."
+    },
+    {
+     "art": "r",
+     "wert": "244 €",
+     "text": "Abbruch: Wochenschluss unter 244 €. Dann wäre die Spanne seit August nach unten gebrochen, nächste grosse Haltestelle 198 bis 216 €."
+    }
+   ],
+   "pro": [
+    "Rekordaufträge: 108.2 Mrd. € im Geschäftsjahr 2026, im 4. Quartal +58 %, Auftragsbestand 143 Mrd. €.",
+    "Rekord-Free-Cashflow von 12.1 Mrd. €, das Industriegeschäft hat kaum Nettoschulden (0.3× EBITDA).",
+    "Ziel 2027: Umsatz vergleichbar +9 bis 11 %, Gewinn pro Aktie ohne Healthineers +10 bis 17 %.",
+    "Stark bei Automatisierung, Industriesoftware und Stromtechnik für Rechenzentren. Margen in diesen Sparten über 19 %.",
+    "Dividende seit Jahren steigend (4.25 € für 2022, 5.50 € vorgeschlagen für 2026)."
+   ],
+   "contra": [
+    "Rund 26 % teurer als der eigene KGV-Schnitt, das Wachstum ist nur mittel.",
+    "Tiefe Kapitalrendite (ROIC 7.7 %) wegen grosser Zukäufe. Weitere Zukäufe bis 10 Mrd. € sind denkbar.",
+    "Die Aktie hängt zunehmend an der KI-Stimmung und fällt mit Chipwerten.",
+    "Mobility hat nur 8.5 % Marge, die Aufträge dort sind von Grossprojekten geprägt.",
+    "Rückkauf pausiert, offene Steuerfrage bei der Healthineers-Abspaltung, A/D fällt auf beiden Zeitebenen."
+   ],
+   "smart_money": [
+    "Siemens selbst: Rückkauf seit 1.7.2026 rund 6.66 Mio. Aktien, das sind knapp 1 % aller Aktien. In 12 Monaten sank die Aktienzahl um 1.2 % (StockAnalysis). Seit dem 20.11. pausiert der Rückkauf wegen der Healthineers-Abspaltung, ein neuer Start ist nicht bekannt. Laut Berichten sind Zukäufe bis 10 Mrd. € denkbar.",
+    "Insider: Am 26.3.2026 kauften zwei Personen aus dem Umfeld von Aufsichtsrätin Nathalie von Siemens je rund 500 Aktien zu 209.77 € (je rund 105'000 €). Das ist über 6 Monate her und klein. Neuere Insider-Geschäfte nicht gefunden.",
+    "Analysten: Eher positiv. FactSet (17./18.11.2026): 27 Analysten, Kursziel im Schnitt rund 309 € (232 bis 345 €), von den letzten 10 Studien 6× Kaufen, 3× Halten, 1× Verkaufen. Deutsche Bank am 20.11.: Halten, Ziel 275 €."
+   ],
+   "cheatsheet": "analysen/SIE.html",
+   "claude": "https://claude.ai/artifact/5JCzoyvvrETxNZJu7ZoJEL"
+  },
+  {
+   "ticker": "RIO",
+   "symbol": "RIO",
+   "name": "Rio Tinto",
+   "tags": [
+    "Dividende"
+   ],
+   "land": "Grossbritannien",
+   "region": "Europa",
+   "branche": "Bergbau (Eisenerz, Aluminium, Kupfer, Lithium)",
+   "status": "beobachten",
+   "waehrung": "USD",
+   "analyse": {
+    "datenstand": "2026-12-02",
+    "kurs": 78.62,
+    "q": 56,
+    "t": 42
+   },
+   "qualitaet": [
+    {
+     "k": "umsatz",
+     "name": "Umsatztrend",
+     "txt": "3 von 4 Halbjahren über Vorjahr (Beschleunigung, aber preisgetrieben)",
+     "p": 8,
+     "max": 15,
+     "auto": false
+    },
+    {
+     "k": "wachstum",
+     "name": "Wachstumstempo",
+     "txt": "+7.2 % in 12 Monaten, 2025 +7.4 %",
+     "p": 6,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "marge",
+     "name": "Operative Marge",
+     "txt": "26.7 % (9 Pkt.), über 5 Jahre fallend von 46 % (0 Pkt.)",
+     "p": 9,
+     "max": 15,
+     "auto": false
+    },
+    {
+     "k": "eps",
+     "name": "Gewinnwachstum (EPS)",
+     "txt": "Aktuell stark (Halbjahr bereinigt +42 %), 3-Jahres-Schnitt aber negativ: Mittelwert",
+     "p": 5,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "fcf",
+     "name": "Free Cashflow",
+     "txt": "Positiv, aber von 18.0 Mrd. $ (2021) auf 5.5 Mrd. $ gesunken",
+     "p": 3,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "roic",
+     "name": "ROIC",
+     "txt": "15.4 % (10 Pkt.), fallender Trend seit 2021 (−1)",
+     "p": 9,
+     "max": 15,
+     "auto": false
+    },
+    {
+     "k": "schulden",
+     "name": "Schulden",
+     "txt": "Nettoschulden/EBITDA 0.58",
+     "p": 9,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "bewertung",
+     "name": "Bewertung vs. eigene Historie",
+     "txt": "KGV 10.8 statt Ø 10.0, im Bereich ±10 % (zyklisch, mit Vorsicht)",
+     "p": 7,
+     "max": 15,
+     "auto": true
+    }
+   ],
+   "timing": [
+    {
+     "k": "trend_w",
+     "name": "Trend Woche (EMA 50/200)",
+     "txt": "Kurs knapp über EMA 200, unter EMA 50 (Rücksetzer im Aufwärtstrend)",
+     "p": 12,
+     "max": 20,
+     "auto": true
+    },
+    {
+     "k": "trend_d",
+     "name": "Trend Tag (EMA 50/200)",
+     "txt": "Kurs unter beiden, EMA 50 unter 200 seit 3.11.",
+     "p": 1,
+     "max": 10,
+     "auto": true
+    },
+    {
+     "k": "smc",
+     "name": "Struktur (SMC)",
+     "txt": "Tiefere Hochs und tiefere Tiefs, erste Erholung ab 72.13 $ ohne Bruch",
+     "p": 3,
+     "max": 20,
+     "auto": false
+    },
+    {
+     "k": "rsi",
+     "name": "RSI Tag/Woche",
+     "txt": "Bullische Divergenz im Tag, RSI dreht aus dem überverkauften Bereich, Woche schwach",
+     "p": 12,
+     "max": 15,
+     "auto": true
+    },
+    {
+     "k": "ad",
+     "name": "A/D Tag/Woche",
+     "txt": "Beide fallen mit dem Kurs, Woche zuletzt leicht steigend",
+     "p": 4,
+     "max": 20,
+     "auto": true
+    },
+    {
+     "k": "smart",
+     "name": "Smart Money",
+     "txt": "Start 3, kleine freie Insider-Käufe (+3 statt +4, weil sehr klein), keine Rückkäufe",
+     "p": 6,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "saison",
+     "name": "Saisonalität",
+     "txt": "Dezember bis Februar positiv, Trefferquote 50 bis 66 %",
+     "p": 4,
+     "max": 5,
+     "auto": true
+    }
+   ],
+   "bewertung": {
+    "wert": 10.8,
+    "schnitt": 10.0,
+    "typ": "KGV"
+   },
+   "zonen": {
+    "kauf": [
+     [
+      72,
+      75.7
+     ],
+     [
+      62.8,
+      64.8
+     ]
+    ],
+    "widerstand": [
+     [
+      81,
+      87
+     ],
+     [
+      94,
+      98
+     ]
+    ],
+    "trigger": 87,
+    "abbruch": 71.5
+   },
+   "zahlen": "",
+   "dividende": "5.9 %",
+   "div_info": {
+    "pro_jahr": 2,
+    "rhythmus": "halbjährlich",
+    "ex_monate": [
+     3,
+     8
+    ],
+    "zahl_monate": [
+     4,
+     9
+    ],
+    "zahl_text": "Schlussdividende: Ex-Tag ADR Anfang März, Zahltag Mitte April (2026: 6.3. und 16.4.). Zwischendividende: Ex-Tag ADR Mitte August, Zahltag Ende September (2026: 14.8. und 24.9.). Termine 2027 noch nicht veröffentlicht.",
+    "abstand_tage": 41,
+    "betrag": 2.11,
+    "system": "Britisch-australisches System: zwei Dividenden pro Jahr, die Höhe richtet sich nach dem bereinigten Gewinn. Rio zahlt über das Jahr rund 60 % aus (Zwischendividende 2026: 50 %), darum schwankt die Dividende mit den Rohstoffpreisen. 2026: Schlussdividende 2025 2.54 $ (Ex-Tag 6.3.), Zwischendividende 2026 2.11 $ (+43 %, Ex-Tag 14.8.). 2022 wurde sie um 37 % gekürzt.",
+    "form": "Bar in US-Dollar aufs Konto (ADR, ausbezahlt über die Depotbank JPMorgan, kleine ADR-Gebühren möglich: StockAnalysis zeigt für August 2026 2.09 $ statt 2.11 $). Grossbritannien zieht auf Dividenden keine Quellensteuer ab. In der Schweiz versteuerst du die Dividende normal als Einkommen. Anders bei Rio Tinto Limited in Australien (ASX: RIO): Dort kann australische Quellensteuer anfallen."
+   },
+   "chance": {
+    "ticker": "RIO",
+    "stand": "2026-12-02",
+    "sorgen": [
+     "Der Eisenerzpreis fiel von rund 112 $ pro Tonne (Mitte Mai 2026) auf rund 90 $ (22.10.2026), ein Dreijahrestief. Eisenerz bringt fast die Hälfte des Umsatzes (30.5 von 61.8 Mrd. $ in 12 Monaten).",
+     "China drückt aktiv auf die Preise: Die staatliche Einkaufsgesellschaft China Mineral Resources Group (CMRG) weist Stahlwerke an, weniger Erz von den grossen Minenfirmen abzunehmen, bis tiefere Preise vereinbart sind.",
+     "Im November 2026 verkauften Fonds breit Minenaktien (am 18.11. RIO −4.4 %, Branche −4.0 %). Dazu kommen hohe Investitionen von rund 13.5 Mrd. $ pro Jahr (Simandou, Kupfer, Lithium) und 250 Mio. $ für alte Schäden der Panguna-Mine (16.11.2026).",
+     "Seit dem Abbruch der Glencore-Gespräche (5.2.2026) fehlt ein grosser Schritt beim Kupfer. Rio bleibt stark vom Eisenerz und damit von China abhängig."
+    ],
+    "sorgen_art": "gemischt",
+    "sorgen_art_text": "Der tiefere Eisenerzpreis ist echt und trifft den Gewinn direkt, er ist aber Teil des normalen Rohstoffzyklus, während Produktion, Projekte und Bilanz laut Firma nach Plan laufen (Eisenerzverkäufe Q3 +3 %, Kupfer Oyu Tolgoi +27 %).",
+    "aufloeser": [
+     {
+      "was": "Der Eisenerzpreis stabilisiert sich über 90 $ pro Tonne, und China einigt sich mit den grossen Minenfirmen auf Lieferverträge",
+      "wann": "laufend, Winter 2026/27"
+     },
+     {
+      "was": "Produktionsbericht 4. Quartal zeigt Eisenerzverkäufe in der Prognose (343 bis 366 Mio. Tonnen) und weiteres Kupferwachstum",
+      "wann": "voraussichtlich Januar 2027 (2026: 21.1.)"
+     },
+     {
+      "was": "Jahreszahlen 2026 mit Schlussdividende und Ausblick 2027, Fortschritt beim Verkauf von Randgeschäften (Ziel rund 5 Mrd. $ bis Ende 2026, über 2 Mrd. $ schon angekündigt)",
+      "wann": "voraussichtlich Februar 2027 (2026: 19.2.)"
+     }
+    ],
+    "schub_stufe": "mittel",
+    "schub_treiber": [
+     {
+      "titel": "Simandou (Eisenerz aus Guinea)",
+      "text": "Sehr hochwertiges Erz, erste Verkäufe im April 2026. Im 3. Quartal lief die Mine mit rund 10 Mio. Tonnen pro Jahr (100 %), Ziel sind 60 Mio. Tonnen im 2. Halbjahr 2028. Hochwertiges Erz erzielt bessere Preise, aber es erhöht auch das Angebot in einem schwachen Markt.",
+      "wann": "2027–2028"
+     },
+     {
+      "titel": "Kupfer aus Oyu Tolgoi und Resolution",
+      "text": "Oyu Tolgoi (Mongolei) produzierte in 9 Monaten 29 % mehr Kupfer und lief im 3. Quartal mit rund 450'000 Tonnen pro Jahr. Konzernprognose Kupfer 2026: 800'000 bis 870'000 Tonnen. Resolution Copper (Arizona) ist nach dem Landtausch im März 2026 einen Schritt weiter, Produktion aber erst in vielen Jahren.",
+      "wann": "2026–2030"
+     },
+     {
+      "titel": "Lithium",
+      "text": "Seit dem Arcadium-Kauf baut Rio Lithium aus: Produktion in 9 Monaten +33 %, Ziel rund 200'000 Tonnen Lithiumcarbonat-Äquivalent Kapazität bis 2028 (2026: 61'000 bis 64'000 Tonnen). Der Lithiumpreis ist aber unsicher.",
+      "wann": "2027–2028"
+     },
+     {
+      "titel": "Kosten und Kapitalfreisetzung",
+      "text": "Sparprogramm mit 1.8 Mrd. $ pro Jahr bis Ende 2026 und 5 bis 10 Mrd. $ aus Verkäufen von Randgeschäften. Laut UBS strebt Rio bis 2030 40 bis 50 % mehr EBITDA und rund 3 % Mengenwachstum pro Jahr an.",
+      "wann": "bis 2030"
+     }
+    ],
+    "schub_beweis": "In den Jahreszahlen im Februar 2027: Anteil von Kupfer, Aluminium und Lithium am bereinigten EBITDA bleibt über 50 % (1. Halbjahr 2026: über 50 %) und Simandou liefert die angekündigten 5 bis 10 Mio. Tonnen.",
+    "szenario": "Chancen-Szenario: Der Eisenerzpreis findet einen Boden, während Kupfer und Simandou wachsen. Dann verdient Rio mehr aus weniger China-abhängigen Rohstoffen, und die Aktie wird ähnlich wie im ersten Halbjahr 2026 neu bewertet (Allzeithoch 112.58 $). Grösstes Risiko: China kauft länger weniger Erz, der Preis fällt unter 90 $, Gewinn und Dividende sinken wie 2022 und 2023 (Gewinn pro Aktie 2022 −41 %).",
+    "ereignis": {
+     "titel": "Eisenerz-Ausverkauf und Jahreszahlen im Februar",
+     "art": "buy_the_dip",
+     "termine": [
+      {
+       "was": "Produktionsbericht 4. Quartal",
+       "wann": "voraussichtlich Januar 2027"
+      },
+      {
+       "was": "Jahreszahlen 2026 und Schlussdividende",
+       "wann": "voraussichtlich Februar 2027"
+      }
+     ],
+     "text": "Die Aktie fiel vom Allzeithoch 112.58 $ (13.5.2026) bis 72.13 $ (25.11.2026), rund 36 %. Die Firma selbst lieferte im gleichen Zeitraum gute Zahlen. Gefallen ist vor allem der Eisenerzpreis. Das ist eine typische Buy-the-Dip-Lage, aber mit einem Haken: Bei Rohstofffirmen kann der Preis länger tief bleiben, und dann sinken Gewinn und Dividende wirklich. Am Tag der Jahreszahlen bewegt sich der Kurs oft stark, weil dann die Schlussdividende bekannt wird. Fällt sie wegen tieferer Preise kleiner aus, kann das kurzfristig enttäuschen.",
+     "vorgehen": [
+      {
+       "titel": "Abwarten",
+       "text": "Bis ein Tagesschluss über 87 $ (Hoch vom 9.11.) die Abwärtsstruktur bricht. Sicherer, aber rund 10 % teurer als heute."
+      },
+      {
+       "titel": "Kauf in Kaufzone 1",
+       "text": "Zwischen 72 und 75.7 $ (Tief vom 25.11., altes Hoch vom Oktober 2025, Wochen-EMA 200), mit klarer Regel: Schliesst eine Woche unter 71.5 $, ist die Idee falsch und du steigst aus. Nächste Haltestelle wäre dann 62.8 bis 64.8 $ (Hochs von 2025)."
+      },
+      {
+       "titel": "In Tranchen",
+       "text": "Zum Beispiel ein Drittel in Kaufzone 1, ein Drittel nach dem Produktionsbericht im Januar und ein Drittel nach den Jahreszahlen im Februar oder nach einem Tagesschluss über 87 $."
+      }
+     ]
+    },
+    "quellen": [
+     {
+      "titel": "Rio Tinto: Halbjahreszahlen 2026 (29.7.2026)",
+      "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-step-change-in-performance-delivering-higher-shareholder-returns"
+     },
+     {
+      "titel": "Rio Tinto: Produktion 3. Quartal 2026 (14.10.2026)",
+      "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-releases-third-quarter-2026-production-results"
+     },
+     {
+      "titel": "Motley Fool: Why have Rio Tinto shares lost 23% since June? (22.10.2026)",
+      "url": "https://www.fool.com.au/2026/10/22/why-have-rio-tinto-shares-lost-23-since-june/"
+     },
+     {
+      "titel": "Market Index: Rio Tinto and Glencore walk away (6.2.2026)",
+      "url": "https://www.marketindex.com.au/news/rio-tinto-and-glencore-walk-away-why-glen-tinto-failed-for-a-fourth-time"
+     },
+     {
+      "titel": "Yahoo Finance: UBS zu Rio Tinto nach Glencore",
+      "url": "https://finance.yahoo.com/news/rio-tinto-now-expected-refocus-133300815.html"
+     }
+    ]
+   },
+   "fazit": "Rio Tinto ist einer der grössten Bergbaukonzerne der Welt. Das erste Halbjahr 2026 war stark: Gewinn pro Aktie (bereinigt) +42 %, Free Cashflow +75 %, Dividende +43 %. Trotzdem fiel die Aktie vom Allzeithoch 112.58 $ (13.5.2026) bis auf 72.13 $ (25.11.2026), rund 36 %. Der Grund ist vor allem der Eisenerzpreis: Er fiel von rund 112 $ pro Tonne im Mai auf rund 90 $ im Oktober, ein Dreijahrestief. Dazu drückt China als grösster Käufer auf die Preise. Qualität gelb (56): solide Bilanz und hohe Dividende, aber die Firma ist stark vom Rohstoffzyklus abhängig, Marge und Free Cashflow sinken seit 2021. Timing orange (42): Der Abwärtstrend ist intakt, erste Bodenzeichen (RSI-Divergenz, Erholung seit dem 25.11.) gibt es. Ein Tagesschluss über 87 $ wäre die erste Bestätigung.",
+   "about": "Rio Tinto holt Rohstoffe aus dem Boden und verkauft sie an Industrie und Stahlwerke. Umsatz der letzten 12 Monate 61.8 Mrd. $. Davon Eisenerz rund 49 % (30.5 Mrd. $, vor allem aus der Pilbara in Westaustralien, Hauptkunde China), Aluminium und Lithium rund 30 % (18.7 Mrd. $), Kupfer rund 26 % (16.1 Mrd. $, Minen Oyu Tolgoi in der Mongolei und Kennecott in den USA). Die Anteile summieren sich wegen interner Verrechnungen auf über 100 %. Wichtig für Anfänger: Rio Tinto besteht aus zwei Firmen mit gleichen Rechten, Rio Tinto plc in London und Rio Tinto Limited in Australien. Die US-Aktie RIO ist ein Hinterlegungsschein (ADR) auf die Londoner plc-Aktie, 1 ADR entspricht 1 Aktie. Bei Saxo ist meist auch die Londoner Aktie RIO.L handelbar, sie notiert in Pence. Neu sind die Eisenerzmine Simandou in Guinea (erste Verkäufe im April 2026) und das Lithiumgeschäft (Kauf von Arcadium Lithium, abgeschlossen im März 2025).",
+   "kpis": [
+    {
+     "ampel": "w",
+     "name": "Umsatzwachstum",
+     "wert": "+7.2 %",
+     "text": "Letzte 12 Monate (bis Juni 2026). Im 1. Halbjahr 2026 +15.5 %, 2023 und 2024 aber leicht rückläufig. Der Umsatz hängt fast nur an den Rohstoffpreisen, nicht an der Firma allein."
+    },
+    {
+     "ampel": "w",
+     "name": "Operative Marge",
+     "wert": "26.7 %",
+     "text": "Von 100 $ Umsatz bleiben knapp 27 $ Betriebsgewinn. Gut für Bergbau, aber 2021 waren es 46 %. Seit dem Rohstoffboom fällt die Marge."
+    },
+    {
+     "ampel": "g",
+     "name": "Gewinn pro Aktie (EPS)",
+     "wert": "7.38 $",
+     "text": "Letzte 12 Monate laut StockAnalysis (2025: 6.08 $). Im 1. Halbjahr 2026 bereinigt 4.21 $ (+42 %). Aber: 2021 waren es 12.96 $. Der Gewinn schwankt stark mit den Preisen."
+    },
+    {
+     "ampel": "w",
+     "name": "ROIC",
+     "wert": "15.4 %",
+     "text": "Auf 100 $ investiertes Kapital verdient Rio gut 15 $. Ordentlich, aber seit 2021 (40 %) klar gesunken, weil die Firma viel in neue Minen investiert."
+    },
+    {
+     "ampel": "g",
+     "name": "Nettoschulden / EBITDA",
+     "wert": "0.58",
+     "text": "Die Schulden nach Abzug des Bargelds (13.3 Mrd. $) wären in gut einem halben Jahr aus dem Betriebsgewinn vor Abschreibungen bezahlt. Gesund, auch wenn die Schulden seit dem Arcadium-Kauf 2025 höher sind."
+    },
+    {
+     "ampel": "w",
+     "name": "Free Cashflow",
+     "wert": "5.5 Mrd. $",
+     "text": "Geld, das nach den Investitionen übrig bleibt (letzte 12 Monate). 2021 waren es 18.0 Mrd. $, 2025 nur 4.5 Mrd. $. Grund: Investitionen von rund 13.5 Mrd. $ pro Jahr in Simandou, Kupfer und Lithium."
+    },
+    {
+     "ampel": "w",
+     "name": "KGV",
+     "wert": "10.8",
+     "text": "Du zahlst knapp 11 Jahresgewinne. Eigener Schnitt 2021 bis 2025: rund 10.0. Achtung Zyklus: Bei Rohstofffirmen ist das KGV im Boom tief (Gewinn hoch) und kann täuschen. 2021 lag es bei 5.2, kurz bevor der Gewinn halbiert wurde."
+    },
+    {
+     "ampel": "g",
+     "name": "Dividende",
+     "wert": "5.9 %",
+     "text": "4.61 $ in 12 Monaten, 2× pro Jahr (Ex-Tag ADR März und August, Zahltag April und September). Rio zahlt 50 bis 60 % des bereinigten Gewinns aus, die Dividende schwankt also. Zwischendividende 2026: 2.11 $ (+43 %). In USD, Grossbritannien zieht keine Quellensteuer ab."
+    }
+   ],
+   "zonen_text": [
+    {
+     "art": "r",
+     "wert": "94–98 $",
+     "text": "Widerstand: Hochs von Ende September und Anfang Oktober 2026 (94.27 bis 97.00 $)."
+    },
+    {
+     "art": "r",
+     "wert": "81–87 $",
+     "text": "Widerstand: gebrochenes Tief vom 29.10. (81.21 $) und März-Tief (82.35 $), darüber die Hochs vom 28.10. (85.94 $) und 9.11. (87.00 $). Tages-EMA 50 bei 84.6 $."
+    },
+    {
+     "art": "t",
+     "wert": "87 $",
+     "text": "Trigger: Tagesschluss über 87 $ (Hoch vom 9.11.). Bestätigung über die Tages-EMA 200 (rund 90 $)."
+    },
+    {
+     "art": "s",
+     "wert": "72–75.7 $",
+     "text": "Kaufzone 1: Tief vom 25.11. (72.13 $), altes Hoch vom Oktober 2025 (73.76 $) und Wochen-EMA 200 (75.66 $)."
+    },
+    {
+     "art": "s",
+     "wert": "62.8–64.8 $",
+     "text": "Kaufzone 2: alte Hochs von Februar, Mai und Juli 2025 (62.80 bis 64.76 $)."
+    },
+    {
+     "art": "r",
+     "wert": "71.5 $",
+     "text": "Abbruch: Wochenschluss unter 71.5 $. Dann wäre das 52-Wochen-Tief gebrochen und der Weg Richtung Kaufzone 2 offen."
+    }
+   ],
+   "pro": [
+    "Starkes 1. Halbjahr 2026: bereinigter Gewinn +43 %, Free Cashflow +75 %, Rendite auf das eingesetzte Kapital 17 %.",
+    "Wachstum aus neuen Projekten: Simandou (Ziel 60 Mio. Tonnen pro Jahr bis 2. Halbjahr 2028), Kupfer aus Oyu Tolgoi (+29 % in 9 Monaten), Lithium bis rund 200'000 Tonnen bis 2028.",
+    "Solide Bilanz (Nettoschulden/EBITDA 0.58) und hohe Dividende (5.9 %), ohne britische Quellensteuer.",
+    "Kosten sinken: Sparprogramm mit 1.8 Mrd. $ pro Jahr bis Ende 2026, dazu 5 bis 10 Mrd. $ Geld aus Verkäufen von Randgeschäften.",
+    "Bodenzeichen im Chart: RSI-Divergenz, Halt am alten Hoch und an der Wochen-EMA 200, UBS-Hochstufung."
+   ],
+   "contra": [
+    "Fast die Hälfte des Umsatzes ist Eisenerz, der Preis ist auf ein Dreijahrestief gefallen und hängt an China.",
+    "China drückt über die staatliche Einkaufsgesellschaft CMRG aktiv auf die Preise.",
+    "Zyklisch: Marge (46 % → 27 %), ROIC (40 % → 15 %) und Free Cashflow (18.0 → 5.5 Mrd. $) sind seit 2021 klar gesunken. Ein tiefes KGV kann im Abschwung trügen.",
+    "Hohe Investitionen (rund 13.5 Mrd. $ pro Jahr) und Lithium mit unsicheren Preisen (Produktion 2026 am unteren Ende der Prognose).",
+    "Abwärtsstruktur intakt, A/D fällt auf beiden Zeitebenen, keine Rückkäufe wegen Chinalco."
+   ],
+   "smart_money": [
+    "Rio Tinto selbst: Keine Rückkäufe. Die Aktienzahl stieg in einem Jahr leicht (+0.2 %). Grund laut Market Index: Der chinesische Staatskonzern Chinalco hält rund 14.5 % der Londoner Aktien, ein Abkommen schränkt Rückkäufe ein. Rio gibt Geld lieber über die Dividende zurück.",
+    "Insider: Kleine Käufe, keine grossen Verkäufe. Verwaltungsrat Ben Wyatt kaufte 2026 dreimal (9.6., 30.7., 17.9.) je 200 bis 300 Aktien in Australien, zuletzt für rund 33'000 AUD. Verwaltungsrätin Jennifer Nason kaufte am 24.9. 47 ADR zu 94.74 $. Die übrigen Meldungen sind kleine Sparpläne oder Steuerverkäufe (Hargreaves Lansdown). Insider halten nur 0.01 % der Aktien.",
+    "Analysten: Eher positiv. StockAnalysis: 10 Analysten, Konsens «Kaufen», Kursziel im Schnitt 105.29 $. UBS stufte am 30.11.2026 von «Neutral» auf «Kaufen» hoch, Ziel 7'000 Pence in London (vorher 7'300), weil das Chance-Risiko-Verhältnis nach dem Ausverkauf besser sei. In Australien laut Motley Fool (22.10.) etwa die Hälfte Kaufen, die andere Hälfte Halten oder Verkaufen."
+   ],
+   "cheatsheet": "analysen/RIO.html",
+   "claude": "https://claude.ai/artifact/DJyBiLkyn7oHvjbEZ1TbYt"
+  },
+  {
+   "ticker": "UBSG",
+   "symbol": "UBSG.SW",
+   "name": "UBS Group",
+   "tags": [
+    "Dividende"
+   ],
+   "land": "Schweiz",
+   "region": "Schweiz",
+   "branche": "Bank und Vermögensverwaltung",
+   "status": "beobachten",
+   "waehrung": "CHF",
+   "analyse": {
+    "datenstand": "2026-12-02",
+    "kurs": 38.63,
+    "q": 60,
+    "t": 52
+   },
+   "qualitaet": [
+    {
+     "k": "umsatz",
+     "name": "Umsatztrend",
+     "txt": "4 von 4 Quartalen über Vorjahr, Tempo aber nicht schneller (+12 % bis +15 %)",
+     "p": 12,
+     "max": 15,
+     "auto": false
+    },
+    {
+     "k": "wachstum",
+     "name": "Wachstumstempo",
+     "txt": "Laut UBS +10 % bereinigt im 3. Quartal, 12 Monate +12.7 %",
+     "p": 8,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "marge",
+     "name": "Operative Marge",
+     "txt": "Vorsteuermarge 23.3 % (6 Pkt.), über 5 Jahre schwankend wegen CS, zuletzt steigend (3 Pkt.)",
+     "p": 9,
+     "max": 15,
+     "auto": false
+    },
+    {
+     "k": "eps",
+     "name": "Gewinnwachstum (EPS)",
+     "txt": "2025 +55 %, letzte 12 Monate +36 % (Erholung nach CS-Kosten)",
+     "p": 10,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "fcf",
+     "name": "Free Cashflow",
+     "txt": "Bei Banken nicht aussagekräftig (Daten fehlen: halbe Punkte)",
+     "p": 5,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "roic",
+     "name": "ROIC",
+     "txt": "Bei Banken RoCET1: 14.8 % (6 Pkt.), steigend seit 2024 (+1)",
+     "p": 7,
+     "max": 15,
+     "auto": false
+    },
+    {
+     "k": "schulden",
+     "name": "Schulden",
+     "txt": "Nettoschulden/EBITDA bei Banken nicht anwendbar. CET1 14.7 % über Ziel, aber neue Kapitalregeln offen: halbe Punkte",
+     "p": 5,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "bewertung",
+     "name": "Bewertung vs. eigene Historie",
+     "txt": "KGV 15.3 statt Ø 13.6, rund 12 % teurer",
+     "p": 4,
+     "max": 15,
+     "auto": true
+    }
+   ],
+   "timing": [
+    {
+     "k": "trend_w",
+     "name": "Trend Woche (EMA 50/200)",
+     "txt": "Kurs knapp über beiden, EMA 50 über 200",
+     "p": 18,
+     "max": 20,
+     "auto": true
+    },
+    {
+     "k": "trend_d",
+     "name": "Trend Tag (EMA 50/200)",
+     "txt": "Kurs unter EMA 50, knapp über EMA 200 (Rücksetzer im Aufwärtstrend)",
+     "p": 6,
+     "max": 10,
+     "auto": true
+    },
+    {
+     "k": "smc",
+     "name": "Struktur (SMC)",
+     "txt": "Tiefere Hochs und Tiefs seit September, Doppelboden 36.7 CHF noch ohne Bestätigung",
+     "p": 4,
+     "max": 20,
+     "auto": false
+    },
+    {
+     "k": "rsi",
+     "name": "RSI Tag/Woche",
+     "txt": "Bullische Divergenz im Tag (Tief 23.11. mit RSI 41 statt 26), Woche neutral",
+     "p": 11,
+     "max": 15,
+     "auto": true
+    },
+    {
+     "k": "ad",
+     "name": "A/D Tag/Woche",
+     "txt": "Beide fallen mit dem Kurs",
+     "p": 4,
+     "max": 20,
+     "auto": true
+    },
+    {
+     "k": "smart",
+     "name": "Smart Money",
+     "txt": "Start 3, Rückkäufe rund 2 % pro Jahr +3, keine Insider-Daten",
+     "p": 6,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "saison",
+     "name": "Saisonalität",
+     "txt": "Dezember bis Februar gemischt (48 %, 61 %, 45 %)",
+     "p": 3,
+     "max": 5,
+     "auto": true
+    }
+   ],
+   "bewertung": {
+    "wert": 15.3,
+    "schnitt": 13.6,
+    "typ": "KGV"
+   },
+   "zonen": {
+    "kauf": [
+     [
+      36.6,
+      37.8
+     ],
+     [
+      34.3,
+      36.3
+     ]
+    ],
+    "widerstand": [
+     [
+      40.7,
+      41.7
+     ],
+     [
+      44.0,
+      45.1
+     ]
+    ],
+    "trigger": 39.6,
+    "abbruch": 36.4
+   },
+   "zahlen": "2027-02-03",
+   "dividende": "2.2 %",
+   "div_info": {
+    "pro_jahr": 1,
+    "rhythmus": "jährlich",
+    "ex_monate": [
+     4
+    ],
+    "zahl_monate": [
+     4
+    ],
+    "zahl_text": "Mitte April, wenige Tage nach der Generalversammlung (2026: GV 15.4., Ex-Tag 21.4., Zahltag 23.4.; 2027: GV 8.4., Ex-Tag voraussichtlich 14.4., Zahltag voraussichtlich 16.4.)",
+    "abstand_tage": 2,
+    "betrag": 0.857,
+    "system": "Schweizer System: eine Dividende pro Jahr, beschlossen an der Generalversammlung im April. UBS legt sie in US-Dollar fest (für 2025: 1.10 $, +22 %) und zahlt an der SIX in Franken, umgerechnet zum Kurs vom Tag vor dem Ex-Tag (2026: 0.857 CHF). Für 2026 stellt UBS eine Erhöhung im mittleren Zehnerprozentbereich zurück. Seit 2020 jedes Jahr erhöht (0.37 → 0.50 → 0.55 → 0.70 → 0.90 → 1.10 $).",
+    "form": "Bar in Franken aufs Konto. Die Hälfte stammt aus Kapitaleinlagereserven: ohne Verrechnungssteuer und für Privatpersonen in der Regel einkommenssteuerfrei. Auf die andere Hälfte zieht die Bank 35 % Verrechnungssteuer ab, die du als Person mit Wohnsitz in der Schweiz mit der Steuererklärung zurückbekommst. Steigt der Franken gegenüber dem Dollar, bekommst du etwas weniger Franken.",
+    "serie": "5 Erhöhungen in Folge seit 2020 (für 2020 halbiert)."
+   },
+   "chance": {
+    "ticker": "UBSG",
+    "sorgen": [
+     "Neue Kapitalregeln: Der Ständerat (23.9.2026, 29 zu 16 Stimmen) und knapp die Nationalratskommission WAK-N (24.11.2026, 13 zu 12) wollen, dass UBS ihre Auslandstöchter zu 90 % mit hartem Eigenkapital unterlegt statt heute 45 %. Laut UBS braucht sie dafür rund 16 Mrd. $ zusätzliches Kapital, plus 2 Mrd. $ aus früheren Verordnungsänderungen.",
+     "Mehr Kapital heisst: weniger Geld für Rückkäufe und Dividenden und eine tiefere Rendite auf das Eigenkapital. UBS sagt selbst, Tempo und Höhe der Rückkäufe hängen vom Parlament ab.",
+     "Das Wachstum der Kerngeschäfte war im 3. Quartal 2026 mit +3 % schwach, der Reingewinn (2.69 Mrd. $) lag knapp unter der Erwartung (2.71 Mrd. $). Für das 4. Quartal erwartet UBS saisonal weniger Geschäft.",
+     "Neue US-Altlast: Ein Senatsausschuss erhöht den Druck auf UBS wegen alter Nazi-Konten aus der Credit Suisse (WSJ, 2.12.2026)."
+    ],
+    "sorgen_art": "gemischt",
+    "sorgen_art_text": "Das Geschäft läuft gut (Neugeld 55 Mrd. $ im Quartal, Gewinn pro Aktie +36 % in 12 Monaten), aber die Kapitalregeln sind ein echtes, dauerhaftes Problem für die Rendite der Aktionäre, nur ihre Höhe ist noch offen.",
+    "aufloeser": [
+     {
+      "was": "Der Nationalrat mildert die 90 % ab (die starke Minderheit wollte 80 %) oder schreibt die schonendere Equity-Methode für die Bewertung der Töchter ins Gesetz",
+      "wann": "Nationalrat 16.12.2026, Differenzen allenfalls März 2027"
+     },
+     {
+      "was": "UBS nennt bei den Jahreszahlen konkrete Rückkäufe für 2027 (finews rechnet mit einer ersten Tranche von rund 3.5 Mrd. $) und eine höhere Dividende",
+      "wann": "Zahlen 3.2.2027"
+     },
+     {
+      "was": "Lange Übergangsfristen: Bis UBS die neuen Regeln erfüllen muss, könnten laut SRF Monate bis Jahre vergehen. Ein Referendum der SP ist möglich, falls das Parlament die Regeln abschwächt",
+      "wann": "2027 bis 2030 (unsicher)"
+     }
+    ],
+    "schub_stufe": "mittel",
+    "schub_treiber": [
+     {
+      "titel": "Ende der CS-Integration",
+      "text": "Bis Ende 2026 erwartet UBS 13.7 Mrd. $ Kosteneinsparungen brutto, rund 90 % der alten CS-Programme sind schon abgeschaltet. Ab 2027 fallen die Integrationskosten (im 4. Quartal 2026 noch rund 1.1 Mrd. $) weg. Das hebt den ausgewiesenen Gewinn, auch ohne mehr Umsatz.",
+      "wann": "2027"
+     },
+     {
+      "titel": "Vermögensverwaltung in den USA und Asien",
+      "text": "Im 3. Quartal flossen 55.1 Mrd. $ Neugeld zu (4.5 % pro Jahr), vor allem aus Asien und Amerika. In Amerika stieg der Vorsteuergewinn um 28 %, die Marge auf 16 %. Dort ist noch viel Luft gegenüber US-Konkurrenten.",
+      "wann": "2026–2028"
+     },
+     {
+      "titel": "Höhere Gewinnziele bis 2028",
+      "text": "UBS hat im Februar 2026 Ziele für 2028 gesetzt. Analysten erwarten für die nächsten 3 Jahre rund 21 % Gewinnwachstum pro Jahr (StockAnalysis). Das hängt aber stark davon ab, wie viel Kapital die neuen Regeln binden.",
+      "wann": "2027–2028"
+     }
+    ],
+    "schub_beweis": "In den Zahlen vom 3.2.2027: Rendite auf das harte Kernkapital (RoCET1) bei oder über 15 %, Kosten-Ertrags-Verhältnis klar unter 70 % und weiter Neugeld über 4 % pro Jahr.",
+    "szenario": "Wie bei Banken nach einer grossen Übernahme: Sind die Altlasten weg und die Regeln klar, kann der Markt UBS wieder wie eine reine Vermögensverwalterin bewerten, mit steigenden Rückkäufen und Dividenden. Das grösste Risiko: Das Parlament bleibt bei 90 % oder mehr, UBS muss jahrelang Kapital aufbauen und die Rendite bleibt unter den Zielen.",
+    "quellen": [
+     {
+      "titel": "finews: UBS Q3 2026",
+      "url": "https://www.finews.com/news/english-news/74187-ubs-q3-results-integration-cs-switzerland-gwm-investmentbanking-switzerland"
+     },
+     {
+      "titel": "FX News Group: UBS Q3 2026 Ergebnisse",
+      "url": "https://fxnewsgroup.com/forex-news/institutional/ubs-group-registers-rise-in-profit-in-q3-2026/"
+     },
+     {
+      "titel": "SRF: Was der Ständerats-Entscheid bedeutet",
+      "url": "https://www.srf.ch/news/wirtschaft/90-prozent-eigenkapital-was-der-staenderats-entscheid-fuer-die-ubs-bedeutet"
+     },
+     {
+      "titel": "watson/SDA: Kommission bestätigt 90 %",
+      "url": "https://www.watson.ch/schweiz/banken/749342716-kommission-bestaetigt-bei-lex-ubs-eigenkapital-von-90-prozent"
+     },
+     {
+      "titel": "finews: Nationalrat am 16. Dezember",
+      "url": "https://www.finews.ch/news/banken/74647-wirtschaftskommission-des-nationalrats-eigenkapitalunterlegung-ubs-beteiligungen-90-prozent-staenderat"
+     }
+    ],
+    "ereignis": {
+     "titel": "Nationalrat zu den UBS-Kapitalregeln am 16.12.2026",
+     "art": "offen",
+     "termine": [
+      {
+       "was": "Nationalrat berät die Kapitalregeln",
+       "wann": "16.12.2026"
+      },
+      {
+       "was": "Zahlen 4. Quartal und Rückkaufpläne 2027",
+       "wann": "3.2.2027, vor Börsenbeginn"
+      },
+      {
+       "was": "Generalversammlung, Dividende",
+       "wann": "8.4.2027"
+      }
+     ],
+     "text": "Die 90 % sind seit dem Ständerat im September bekannt und zum grossen Teil im Kurs: Die Aktie fiel vom Hoch 45.04 CHF auf 36.66 CHF. Folgt der Nationalrat am 16.12. einfach der Kommission, ist die Unsicherheit kleiner, aber nicht weg (Referendum möglich). Dann ist eine Erleichterung möglich (Buy the Dip), weil das Schlimmste bekannt ist. Wählt der Nationalrat 80 % oder die Equity-Methode, kann der Kurs schnell steigen. Stimmt er für 100 % wie der Bundesrat, droht ein weiterer Rückschlag. Im November bewegte sich die Aktie an Nachrichtentagen um 3 bis 5 % (4.11. +4.6 %, 17.11. −3.3 %).",
+     "vorgehen": [
+      {
+       "titel": "Abwarten",
+       "text": "Bis der Entscheid am 16.12. da ist und ein Tagesschluss über 39.6 CHF die Wende anzeigt. Sicherer, aber teurer."
+      },
+      {
+       "titel": "Kauf im Doppelboden",
+       "text": "In Kaufzone 1 (36.6 bis 37.8 CHF) mit klarer Regel: Schliesst eine Woche unter 36.4 CHF, ist die Idee falsch. Nächste Haltestelle wäre dann 34.3 bis 36.3 CHF (Tiefs vom Mai und Juni 2026)."
+      },
+      {
+       "titel": "In Tranchen",
+       "text": "Ein Teil vor dem 16.12., ein Teil nach dem Entscheid und der Rest nach den Zahlen am 3.2.2027, wenn die Rückkäufe für 2027 bekannt sind."
+      }
+     ]
+    }
+   },
+   "fazit": "UBS ist die grösste Vermögensverwalterin der Welt und die einzige Schweizer Grossbank. Das Geschäft läuft gut: Umsatz in 12 Monaten +12.7 %, Gewinn pro Aktie 3.02 $ (2025: 2.36 $), Rendite auf das harte Kernkapital 14.8 % im 3. Quartal. Die Integration der Credit Suisse ist fast fertig. Trotzdem liegt die Aktie 14 % unter dem Hoch vom 8.9.2026. Grund ist vor allem die Politik: Ständerat und Nationalratskommission wollen, dass UBS ihre Auslandstöchter zu 90 % mit hartem Eigenkapital unterlegt. Das kostet laut UBS rund 16 Mrd. $ zusätzliches Kapital und bremst Rückkäufe. Am 16.12.2026 entscheidet der Nationalrat. Qualität hellgrün (60): gutes Geschäft, aber bei einer Bank sind Free Cashflow und Schulden kaum messbar, und die Bewertung liegt über dem eigenen Schnitt. Timing gelb (52): Abwärtsstruktur seit September, aber ein Doppelboden bei 36.7 CHF und eine bullische RSI-Divergenz. Ein Tagesschluss über 39.6 CHF wäre das erste Zeichen für eine Wende.",
+   "about": "UBS verdient auf vier Arten. Global Wealth Management (rund die Hälfte des Umsatzes): Vermögensverwaltung für reiche Privatkunden in Amerika, Asien, Europa und der Schweiz. Personal & Corporate Banking (rund 17 %): die Schweizer Bank für Private und Firmen, mit Hypotheken, Konten und Krediten. Asset Management (rund 6 %): Fonds und ETFs. Investment Bank (rund 25 %): Handel mit Aktien und Anleihen für grosse Kunden und Beratung bei Firmenkäufen. Dazu kommt «Non-Core and Legacy»: der Abbau der Altlasten aus der Credit Suisse. UBS verwaltet rund 7.3 Billionen $ Kundenvermögen (Ende September 2026). Wichtig für Anfänger: Bei einer Bank sind Free Cashflow und Nettoschulden kaum aussagekräftig, weil Kundengelder und Kredite das Rohmaterial des Geschäfts sind. Wichtiger sind die Rendite auf das Eigenkapital (UBS misst sie am harten Kernkapital, RoCET1), das harte Kernkapital selbst (CET1-Quote), das Kosten-Ertrags-Verhältnis und das Neugeld.",
+   "kpis": [
+    {
+     "ampel": "g",
+     "name": "Umsatzwachstum",
+     "wert": "+12.7 %",
+     "text": "Letzte 12 Monate bis September 2026 (StockAnalysis). Alle 4 letzten Quartale über dem Vorjahr. UBS selbst nennt für das 3. Quartal +10 % bereinigt, in den Kerngeschäften aber nur +3 %."
+    },
+    {
+     "ampel": "w",
+     "name": "Vorsteuermarge",
+     "wert": "23.3 %",
+     "text": "Von 100 $ Umsatz bleiben 23 $ Gewinn vor Steuern (letzte 12 Monate). Besser als 2024 (14.2 %) und 2025 (17.9 %), weil die CS-Kosten wegfallen. Vor der Übernahme (2022) waren es 28 %."
+    },
+    {
+     "ampel": "g",
+     "name": "Gewinn pro Aktie (EPS)",
+     "wert": "3.02 $",
+     "text": "Letzte 12 Monate. 2025 waren es 2.36 $ (+55 % zu 2024). Im 3. Quartal 2026 0.85 $ (Vorjahr 0.76 $)."
+    },
+    {
+     "ampel": "w",
+     "name": "Rendite auf hartes Kernkapital (RoCET1)",
+     "wert": "14.8 %",
+     "text": "Auf 100 $ hartes Kernkapital verdiente UBS im 3. Quartal knapp 15 $ pro Jahr. Ziel für 2026: rund 15 %. Bei Banken ersetzt diese Zahl den ROIC. Die klassische Eigenkapitalrendite (ROE) liegt mit 10.9 % tiefer, weil sie das ganze Eigenkapital zählt."
+    },
+    {
+     "ampel": "g",
+     "name": "Kernkapital (CET1)",
+     "wert": "14.7 %",
+     "text": "Das harte Eigenkapital im Verhältnis zu den Risiken (Ende September 2026). Über dem eigenen Ziel von rund 14 %. Achtung: Die neuen Schweizer Regeln würden rund 16 Mrd. $ zusätzlich binden."
+    },
+    {
+     "ampel": "w",
+     "name": "Kosten-Ertrags-Verhältnis",
+     "wert": "67.6 %",
+     "text": "Von 100 $ Ertrag gehen 68 $ für Kosten weg (letzte 12 Monate, selbst gerechnet aus StockAnalysis). 2025 waren es 71 %. Je tiefer, desto effizienter. Die CS-Integration drückt die Zahl nach unten."
+    },
+    {
+     "ampel": "w",
+     "name": "KGV",
+     "wert": "15.3",
+     "text": "Du zahlst gut 15 Jahresgewinne. Eigener Schnitt 2021, 2022, 2024 und 2025: 13.6 (2023 ohne Aussagekraft wegen des CS-Sondergewinns). Für 2027 erwarten Analysten ein KGV von 10.9. Kurs-Buchwert-Verhältnis (KBV) 1.56: Du zahlst das 1.6-Fache des Eigenkapitals, 2021 bis 2024 waren es nur 1.0 bis 1.2."
+    },
+    {
+     "ampel": "g",
+     "name": "Dividende",
+     "wert": "2.2 %",
+     "text": "1.10 $ pro Aktie für 2025 (+22 %), einmal pro Jahr im April, ausbezahlt in Franken (2026: 0.857 CHF). Die Hälfte kommt aus Kapitaleinlagereserven ohne Verrechnungssteuer. Für 2026 stellt UBS eine Erhöhung im mittleren Zehnerprozentbereich zurück."
+    }
+   ],
+   "zonen_text": [
+    {
+     "art": "r",
+     "wert": "44.0–45.1 CHF",
+     "text": "Widerstand: Hochs vom Juli bis September 2026 (43.99 bis 45.04 CHF), das Allzeithoch seit der CS-Übernahme."
+    },
+    {
+     "art": "r",
+     "wert": "40.7–41.7 CHF",
+     "text": "Widerstand: tiefere Hochs vom 13.10. (40.78), 11.11. (41.26) und 5.11. (41.70 CHF)."
+    },
+    {
+     "art": "t",
+     "wert": "39.6 CHF",
+     "text": "Trigger: Tagesschluss über 39.6 CHF (über dem Hoch vom 1.12. und der Tages-EMA 50). Bestätigung über 41.70 CHF."
+    },
+    {
+     "art": "s",
+     "wert": "36.6–37.8 CHF",
+     "text": "Kaufzone 1: Doppelboden vom 23. und 25.11. (36.66 und 36.69 CHF) bis zur Wochen-EMA 50 (37.82 CHF)."
+    },
+    {
+     "art": "s",
+     "wert": "34.3–36.3 CHF",
+     "text": "Kaufzone 2: Tiefs vom Mai und Juni 2026 (34.39 CHF am 12.5., 36.31 CHF am 4.6.), Ausgangspunkt des Sommeranstiegs."
+    },
+    {
+     "art": "r",
+     "wert": "36.4 CHF",
+     "text": "Abbruch: Wochenschluss unter 36.4 CHF. Dann wäre der Doppelboden gebrochen und Kaufzone 2 wird wichtig."
+    }
+   ],
+   "pro": [
+    "Weltweit grösste Vermögensverwalterin mit rund 7.3 Billionen $ Kundenvermögen und 55.1 Mrd. $ Neugeld im 3. Quartal 2026.",
+    "CS-Integration fast abgeschlossen: 13.7 Mrd. $ Kosteneinsparungen erwartet, über dem Ziel von 13.5 Mrd. $.",
+    "Gewinn steigt kräftig (EPS 12 Monate +36 %), Kernkapital 14.7 % über dem eigenen Ziel.",
+    "Dividende 1.10 $ (+22 %), die Hälfte ohne Verrechnungssteuer, dazu Rückkäufe von 3 Mrd. $ pro Jahr.",
+    "Doppelboden bei 36.7 CHF mit bullischer RSI-Divergenz, Analysten-Kursziel im Schnitt 45.43 CHF."
+   ],
+   "contra": [
+    "Neue Kapitalregeln: 90 % Unterlegung der Auslandstöchter würde laut UBS rund 16 Mrd. $ mehr hartes Kapital binden. Das bremst Rückkäufe und die Rendite.",
+    "Politisches Risiko bleibt lange: Nationalrat am 16.12.2026, mögliche Differenzen bis März 2027, ein Referendum ist möglich.",
+    "Bewertung über dem eigenen Schnitt (KGV 15.3 statt 13.6, KBV 1.56 statt rund 1.1).",
+    "Wachstum in den Kerngeschäften im 3. Quartal nur +3 %, das 4. Quartal wird laut UBS saisonal schwächer.",
+    "Neue Altlast in den USA: Ein Senatsausschuss setzt UBS wegen alter Nazi-Konten (aus der CS) unter Druck (WSJ, 2.12.2026). Dazu fällt die A/D auf beiden Zeitebenen."
+   ],
+   "smart_money": [
+    "UBS selbst: Rückkäufe von 3 Mrd. $ für 2026, im 3. Quartal 1.8 Mrd. $. Das sind rund 2 % des Börsenwerts pro Jahr. Die Aktienzahl sank in einem Jahr um 3.2 %. Wie viel 2027 zurückgekauft wird, will UBS am 3.2.2027 sagen. Es hängt auch vom Entscheid des Parlaments ab.",
+    "Insider: Keine Daten zu Käufen oder Verkäufen der Führung gefunden. Insider halten laut StockAnalysis 0.45 % der Aktien, Institutionen 50 %.",
+    "Analysten: Eher positiv. StockAnalysis: 17 Analysten, Durchschnitt «Kaufen», Kursziel im Schnitt 45.43 CHF (rund 18 % über dem Kurs). Goldman Sachs senkte am 1.12.2026 das Ziel von 49 auf 47 CHF (Neutral). JP Morgan bleibt bei Overweight, RBC bei Outperform."
+   ],
+   "cheatsheet": "analysen/UBSG.html",
+   "claude": "https://claude.ai/artifact/UoJ5hFFKJLFrqh3NiZo3tP"
   }
  ]
 }

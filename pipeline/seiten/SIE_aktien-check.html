@@ -1,0 +1,401 @@
+<title>Siemens Aktien-Check</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#F3F5F7; --surface:#FFFFFF; --ink:#141B24; --muted:#5A6573; --line:#DDE2E8; --grid:#E9EDF1;
+  --accent:#2F45B5; --accent-soft:#E6E9F8; --chip:#EBEEF2;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a;
+  --good:#1D7A4B; --good-bg:#E3F3EA; --warn:#9A6200; --warn-bg:#FBF0DC; --bad:#B2362A; --bad-bg:#FBE6E3;
+  --zone-sup:rgba(29,122,75,.10); --zone-res:rgba(178,54,42,.09);
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#10151C; --surface:#18202A; --ink:#E8ECF1; --muted:#9AA6B4; --line:#2A3441; --grid:#232C38;
+    --accent:#8C9DF2; --accent-soft:#252E52; --chip:#222B37;
+    --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+    --good:#6FD39B; --good-bg:#16342A; --warn:#F0BC5E; --warn-bg:#3A2C12; --bad:#F2897D; --bad-bg:#3E1D1A;
+    --zone-sup:rgba(111,211,155,.12); --zone-res:rgba(242,137,125,.11);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#10151C; --surface:#18202A; --ink:#E8ECF1; --muted:#9AA6B4; --line:#2A3441; --grid:#232C38;
+  --accent:#8C9DF2; --accent-soft:#252E52; --chip:#222B37;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+  --good:#6FD39B; --good-bg:#16342A; --warn:#F0BC5E; --warn-bg:#3A2C12; --bad:#F2897D; --bad-bg:#3E1D1A;
+  --zone-sup:rgba(111,211,155,.12); --zone-res:rgba(242,137,125,.11);
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55;padding-inline:16px;padding-block:24px 56px}
+.wrap{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:32px}
+h1,h2,h3{font-family:var(--display);font-stretch:85%;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,7vw,48px);font-weight:800;line-height:1}
+h2{font-size:24px;font-weight:700}
+h3{font-size:17px;font-weight:700;font-stretch:95%}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.muted{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+section{display:flex;flex-direction:column;gap:14px}
+.lead{max-width:68ch;color:var(--muted)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:stretch}
+.hero .id{display:flex;flex-direction:column;gap:10px;justify-content:space-between}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price b{font-family:var(--display);font-size:34px;font-weight:700}
+.meta{font-size:13px;color:var(--muted)}
+.verdict{font-size:15px;padding:12px 14px;border-radius:10px;background:var(--chip)}
+.scales{display:flex;flex-direction:column;gap:18px}
+.scale-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.scale-h span{font-size:13px;color:var(--muted)}
+.scale-h b{font-family:var(--display);font-size:28px;line-height:1}
+.track{position:relative;height:12px;border-radius:6px;background:linear-gradient(90deg,#C8412F 0%,#E0892F 30%,#E3B63A 50%,#8BBF4B 68%,#2E9A5B 100%);margin-top:8px}
+.pin{position:absolute;top:-5px;width:4px;height:22px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 2px var(--surface);transform:translateX(-2px)}
+.ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-family:var(--mono);margin-top:6px}
+.state{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;margin-top:8px}
+.st-good{background:var(--good-bg);color:var(--good)}
+.st-warn{background:var(--warn-bg);color:var(--warn)}
+.st-bad{background:var(--bad-bg);color:var(--bad)}
+/* tables */
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;color:var(--muted);font-weight:500;font-family:var(--mono);text-transform:uppercase;letter-spacing:.05em}
+td.num,th.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.total td{font-weight:700;border-bottom:none}
+.pts{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:6px;border-radius:3px;background:var(--chip);min-width:60px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:3px}
+/* grids */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;border-left:4px solid var(--line)}
+.kpi.g{border-left-color:var(--good)}.kpi.w{border-left-color:var(--warn)}.kpi.b{border-left-color:var(--bad)}
+.kpi span{font-size:12px;color:var(--muted)}
+.kpi b{font-family:var(--mono);font-size:19px;font-weight:500;font-variant-numeric:tabular-nums}
+.kpi em{font-style:normal;font-size:12.5px;color:var(--muted)}
+/* charts */
+.chart{position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:3px;border-radius:2px;display:inline-block}
+.swb{width:12px;height:10px;border-radius:2px;display:inline-block}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12.5px;box-shadow:0 4px 14px rgba(0,0,0,.12);white-space:nowrap;z-index:2}
+.tip b{font-family:var(--mono);font-weight:500}
+.tip .d{font-family:var(--mono);color:var(--muted);font-size:11.5px}
+.note{font-size:13.5px;color:var(--muted)}
+ul.clean{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.pro li::marker{color:var(--good)} .con li::marker{color:var(--bad)}
+.zones{display:flex;flex-direction:column;gap:8px}
+.zone{display:grid;grid-template-columns:120px 1fr;gap:10px;align-items:baseline;padding:10px 12px;border-radius:10px;background:var(--chip);font-size:14px}
+.zone b{font-family:var(--mono);font-weight:500}
+.zone.r{border-left:4px solid var(--bad)} .zone.s{border-left:4px solid var(--good)} .zone.t{border-left:4px solid var(--accent)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px;color:var(--muted);max-width:70ch}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+footer{font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:6px;max-width:80ch}
+footer a{color:var(--accent)}
+@media (max-width:760px){.hero,.two{grid-template-columns:1fr}.zone{grid-template-columns:1fr;gap:2px}}
+</style>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="card id">
+    <div>
+      <div class="eyebrow">Aktien-Check · 02.12.2026</div>
+      <h1>Siemens</h1>
+      <p class="meta">Siemens AG · Xetra: SIE · Automatisierung und Industriesoftware, Gebäudetechnik und Stromnetze, Bahntechnik, dazu die Beteiligung an Siemens Healthineers · München, Deutschland</p>
+    </div>
+    <div class="price"><b>260.95 €</b><span class="meta">Schluss 02.12.2026 · 52 Wochen: 198.00 – 291.70 € · Allzeithoch 291.70 € am 28.8.2026 · Börsenwert rund 199 Mrd. €</span></div>
+    <p class="verdict"><b>Kurz gesagt:</b> Siemens ist der grösste Industriekonzern Europas. Das Geschäftsjahr 2026 (bis September) brachte Rekorde: Aufträge 108.2 Mrd. € (+22 %), Free Cashflow 12.1 Mrd. €, im 4. Quartal Aufträge +58 %. Für 2027 plant Siemens 9 bis 11 % Umsatzwachstum. Trotzdem fiel die Aktie seit dem 12.11. von 291 € auf bis zu 245.50 €. Grund war vor allem der Ausverkauf bei KI- und Technologiewerten, dazu die Pause im Aktienrückkauf. Qualität gelb (48): Das Wachstum ist nur mittel, die Kapitalrendite tief und die Aktie teurer als im eigenen Schnitt. Timing gelb (49): Langfristiger Aufwärtstrend intakt, aber seit August eine Seitwärtsspanne zwischen rund 245 und 292 € mit fallender A/D. Wichtige Termine: Zahlen und Hauptversammlung zur Healthineers-Abspaltung am 11.2.2027.</p>
+  </div>
+  <div class="card scales">
+    <div>
+      <div class="scale-h"><span>Qualität · Ist die Firma kaufenswert?</span><b id="q-val">48</b></div>
+      <div class="track"><i class="pin" id="q-pin"></i></div>
+      <div class="ticks"><span>0</span><span>30</span><span>45</span><span>60</span><span>75</span><span>100</span></div>
+      <span class="state st-warn">▲ Gemischt</span>
+    </div>
+    <div>
+      <div class="scale-h"><span>Timing · Ist jetzt der Zeitpunkt?</span><b id="t-val">49</b></div>
+      <div class="track"><i class="pin" id="t-pin"></i></div>
+      <div class="ticks"><span>0</span><span>30</span><span>45</span><span>60</span><span>75</span><span>100</span></div>
+      <span class="state st-warn">▲ Warten auf Bestätigung</span>
+    </div>
+    <p class="note">Skala: unter 30 rot · 30–45 orange · 45–60 gelb · 60–75 hellgrün · ab 75 grün. Beide Werte setzen sich aus festen Kriterien zusammen, siehe unten.</p>
+  </div>
+</header>
+
+<section>
+  <h2>Was die Firma macht</h2>
+  <p class="lead">Siemens verdient sein Geld mit drei Industriegeschäften. Digital Industries (19.7 Mrd. € Umsatz im Geschäftsjahr 2026, Marge 19.1 %): Steuerungen und Antriebe für Fabriken sowie Industriesoftware zum Planen und Simulieren (digitaler Zwilling), ausgebaut mit den Zukäufen Altair (2025) und Dotmatics (5.1 Mrd. $). Smart Infrastructure (25.1 Mrd. €, Marge 19.5 %): Gebäudetechnik, Stromverteilung und Stromnetze, auch für Rechenzentren. Mobility (13.0 Mrd. €, Marge 8.5 %): Züge, Signaltechnik und Bahnsoftware. Dazu hält Siemens rund 67 % an Siemens Healthineers (Medizintechnik, 23.6 Mrd. € Umsatz). Diese Beteiligung soll 2027 grossteils an die Aktionäre gehen: 1 Healthineers-Aktie für 2 Siemens-Aktien. Siemens gibt das Geschäftsjahr von Oktober bis September an. Wichtig: Ab 2027 zeigt Siemens Healthineers getrennt, die Zahlen sind dann nicht mehr direkt mit früher vergleichbar.</p>
+  <p class="lead">Im Geschäftsjahr bis September 2026 stieg die Aktie von 224.45 € auf 275.50 € (+23 %). Am 23.3.2026 lag das Jahrestief bei 198 €, am 28.8. das Allzeithoch bei 291.70 €. Seither läuft sie seitwärts. Am 12.11. meldete Siemens starke Zahlen: Rekordaufträge, Gewinn pro Aktie vor Kaufpreis-Abschreibungen 11.76 € (über der eigenen Prognose von 11.20 bis 11.50 €) und eine höhere Dividende. Im Handel sprang der Kurs bis 291.45 €, schloss aber nur bei 281.70 €. Danach fiel die Aktie im weltweiten Ausverkauf von KI- und Chipwerten: am 20.11. um rund 4 %, am 24.11. nochmals knapp 4 %, Tief am 25.11. bei 245.50 €. Je stärker Siemens sich als «Industrie-KI»-Firma zeigt, desto mehr handelt die Börse sie wie eine Technologieaktie. Am 23.11. teilte Siemens mit, den Aktienrückkauf nach dem 20.11. wegen der Healthineers-Abspaltung zu pausieren. Seit Ende November erholt sich der Kurs leicht auf 260.95 €.</p>
+</section>
+
+<section>
+  <h2>Fundamental: die Zahlen</h2>
+  <div class="kpis">
+<div class="kpi w"><span>Umsatzwachstum</span><b>+5.6 %</b><em>Geschäftsjahr 2026: 83.4 Mrd. €. Ohne Währungs- und Zukaufeffekte (vergleichbar) +8 %. Im 4. Quartal +10.5 %. Ziel 2027 ohne Healthineers: vergleichbar +9 bis 11 %. Solide, aber kein Wachstumswert.</em></div>
+<div class="kpi w"><span>Operative Marge</span><b>13.5 %</b><em>Von 100 € Umsatz bleiben 13.50 € Betriebsgewinn (StockAnalysis, ganzer Konzern). Laut Siemens hat das Industriegeschäft 16.3 %, Digital Industries 19.1 %, Smart Infrastructure 19.5 %, Mobility nur 8.5 %. Seit 2022 (10.1 %) gestiegen.</em></div>
+<div class="kpi w"><span>Gewinn pro Aktie (EPS)</span><b>10.94 €</b><em>Geschäftsjahr 2026, 11 % tiefer als 2025, weil 2025 ein Verkaufsgewinn (Innomotics, 2.1 Mrd. €) dabei war. Vor Abschreibungen aus Zukäufen (EPS pre PPA): 11.76 €. Ziel 2027 ohne Healthineers: 10.20 bis 10.80 € nach 9.27 € (+10 bis +17 %).</em></div>
+<div class="kpi r"><span>ROIC</span><b>7.7 %</b><em>Auf 100 € investiertes Kapital verdient Siemens knapp 8 € (StockAnalysis). Tief, auch weil grosse Zukäufe viel Kapital binden. Leicht steigend (2022: 5.0 %). Eigenkapitalrendite 13 %.</em></div>
+<div class="kpi g"><span>Free Cashflow</span><b>12.1 Mrd. €</b><em>Rekord, +12 % zum Vorjahr, 14.5 % vom Umsatz. Free Cashflow ist das Geld, das nach Investitionen übrig bleibt. Auf den Börsenwert gerechnet 6.1 % pro Jahr.</em></div>
+<div class="kpi w"><span>Nettoschulden</span><b>34.3 Mrd. €</b><em>Ganzer Konzern inklusive der Finanzierungs-Sparte (sie leiht Kunden Geld wie eine Bank): 2.3 Jahresgewinne vor Abschreibungen (EBITDA). Nur das Industriegeschäft laut Siemens: 4.8 Mrd. €, das 0.3-Fache des EBITDA. Gut tragbar.</em></div>
+<div class="kpi w"><span>KGV</span><b>24.1</b><em>Du zahlst gut 24 Jahresgewinne. Eigener Schnitt der Geschäftsjahre 2022 bis 2026: 19.1. Also rund 26 % teurer als üblich. Auf die erwarteten Gewinne gerechnet rund 21 bis 23.</em></div>
+<div class="kpi w"><span>Dividende</span><b>2.1 %</b><em>Vorschlag 5.50 € pro Aktie (Vorjahr 5.35 €), einmal im Jahr, Zahlung kurz nach der Hauptversammlung im Februar 2027 (geplant 11.2.2027, noch nicht bestätigt). In Euro, deutsche Quellensteuer 26.375 %, davon 15 % in der Schweiz anrechenbar.</em></div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <h3>Umsatz pro Quartal (Mio. €)</h3>
+      <p class="note">Geschäftsjahr von Oktober bis September. 3 der letzten 4 Quartale über dem Vorjahr: +4.3 % (Dez 25), ±0 % (Mär 26, 1 Mio. € weniger), +7.3 % (Jun 26), +10.5 % (Sep 26). Das Wachstum beschleunigt sich. Inklusive Healthineers.</p>
+      <div class="chart" id="c-rev"></div>
+    </div>
+    <div class="card">
+      <h3>Operative Marge pro Jahr</h3>
+      <p class="note">Operative Marge des ganzen Konzerns nach StockAnalysis. 2025 drückten Sonderkosten im 4. Quartal (Marge 8.1 %). Siemens selbst nennt für das Industriegeschäft 16.3 % (2026).</p>
+      <div class="chart" id="c-margin"></div>
+    </div>
+  </div>
+  <div class="card tbl">
+    <table>
+      <thead><tr><th>Jahr</th><th class="num">Umsatz Mio. €</th><th class="num">Wachstum</th><th class="num">Op. Marge</th><th class="num">EPS €</th><th class="num">Free Cashflow</th><th class="num">ROIC</th><th class="num">KGV</th></tr></thead>
+      <tbody id="fin-rows"></tbody>
+    </table>
+  </div>
+  <p class="note"><b>Hinweis:</b> Geschäftsjahre bis 30. September. Zahlen nach StockAnalysis (inklusive Healthineers). EPS = Gewinn pro Aktie, 2025 mit Verkaufsgewinn Innomotics. KGV zum Geschäftsjahresende, Schnitt 2022 bis 2026: 19.1. Die letzte Zeile zeigt das Geschäftsjahr 2026 mit dem KGV zum Kurs vom 2.12.2026.</p>
+</section>
+
+<section>
+  <h2>Qualität: 48 von 100</h2>
+  <div class="card tbl"><table id="q-tbl"></table></div>
+</section>
+
+<section>
+  <h2>Technik: Wochenchart (2 Jahre)</h2>
+  <div class="card">
+    <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Kurs</span><span><i class="sw" style="background:var(--s2)"></i>EMA 50</span><span><i class="sw" style="background:var(--s3)"></i>EMA 200</span><span><i class="swb" style="background:var(--zone-sup);border:1px solid var(--good)"></i>Unterstützung</span><span><i class="swb" style="background:var(--zone-res);border:1px solid var(--bad)"></i>Widerstand</span></div>
+    <div class="chart" id="c-week"></div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <h3>A/D-Linie, Woche</h3>
+      <p class="note">Steigt, wenn die Kurse eher nahe am Wochenhoch schliessen (Käufer), fällt bei Schluss nahe am Tief (Verkäufer). Werte in Mio. Aktien. Negativ: Im August stand die Wochen-A/D bei 169.8 (Kurs 289.85 €). Mitte September lag der Kurs mit 264 € fast gleich hoch wie heute, die A/D bei 167.5. Heute steht sie bei 153.3. Bei ähnlichem Kurs also deutlich tiefer: Grosse Anleger haben eher verkauft.</p>
+      <div class="chart" id="c-adw"></div>
+    </div>
+    <div class="card">
+      <h3>RSI, Woche</h3>
+      <p class="note">Unter 30 überverkauft, über 70 überkauft. Seit Mai zwischen 44 und 65. Heute 48: neutral, kein Signal.</p>
+      <div class="chart" id="c-rsiw"></div>
+    </div>
+  </div>
+
+  <h2>Technik: Tageschart (1 Jahr)</h2>
+  <div class="two">
+    <div class="card">
+      <h3>Kurs, Tag</h3>
+      <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>Kurs</span><span><i class="sw" style="background:var(--s2)"></i>EMA 50</span><span><i class="sw" style="background:var(--s3)"></i>EMA 200</span></div>
+      <div class="chart" id="c-day"></div>
+    </div>
+    <div class="card">
+      <h3>A/D-Linie, Tag</h3>
+      <p class="note">Negativ: Am Tief vom 15.9. (257.65 €) lag die Tages-A/D bei 10.1, am Tief vom 23.10. (254.50 €) bei 7.7, am Tief vom 25.11. (245.50 €) nur noch bei 3.3. Kurs und A/D machen tiefere Tiefs. Seit dem 30.11. dreht die A/D leicht nach oben (0.6 → 2.1).</p>
+      <div class="chart" id="c-add"></div>
+    </div>
+  </div>
+
+  <div class="card tbl">
+    <table>
+      <thead><tr><th>Indikator</th><th>Tag</th><th>Woche</th><th>Bedeutung</th></tr></thead>
+      <tbody>
+<tr><td>Kurs vs. EMA 50</td><td class="pts">261.0 &lt; 266.2</td><td class="pts">261.0 &gt; 258.0</td><td>Tag: unter der mittelfristigen Linie. Woche: knapp darüber.</td></tr>
+<tr><td>Kurs vs. EMA 200</td><td class="pts">261.0 &lt; 261.9 (knapp)</td><td class="pts">261.0 &gt; 209.3</td><td>Tag: seit dem 24.11. knapp unter der langfristigen Linie. Woche: weit darüber.</td></tr>
+<tr><td>EMA 50 vs. EMA 200</td><td class="pts">50 über 200 (seit 23.4.2026)</td><td class="pts">50 über 200 (seit Oktober 2020)</td><td>Beide Zeitebenen im Aufwärtstrend, der Abstand im Tag schrumpft.</td></tr>
+<tr><td>RSI (14)</td><td class="pts">48.3</td><td class="pts">48.1</td><td>Tag: am 25.11. bei 36, jetzt steigend. Keine bullische Divergenz, das Tief vom 25.11. hatte den tiefsten RSI.</td></tr>
+<tr><td>A/D</td><td class="pts">tiefere Tiefs mit dem Kurs</td><td class="pts">fällt seit August</td><td>Auf beiden Zeitebenen eher Verkäufe.</td></tr>
+<tr><td>Volumen</td><td colspan="2">Ø 20 Tage 1.17 Mio. vs. Ø 100 Tage 1.01 Mio. Aktien</td><td>Mehr Handel im Abverkauf.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>Struktur und Zonen (Smart Money Concept)</h2>
+  <p class="lead">Im Wochenchart ist der grosse Trend aufwärts: Tief 162.38 € (April 2025), 202.40 € (März 2026), danach Allzeithoch 291.70 € (28.8.2026). Seit August läuft Siemens seitwärts. Oben: Hochs 291.70 € (28.8.), 286.30 € (29.9.) und 291.45 € (12.11.). Unten: Tiefs 257.65 € (15.9.), 254.50 € (23.10.) und 245.50 € (25.11.). Die Tiefs werden tiefer, die Hochs halten sich: eher Verteilung (Verkäufer geben ab) als Sammeln, dazu passt die fallende A/D. Nach dem Hoch vom 12.11. folgten im Tageschart tiefere Hochs: 280.30 € (13.11.), 274.55 € (17.11.), 272.35 € (19.11.), 266.55 € (23.11.). Ein Tagesschluss über 266.55 € wäre ein erster Change of Character nach oben (Wechsel der Richtung). Haltestellen darunter: 245 bis 255 € (Tiefs Oktober und November), dann 236 bis 240 € (Tiefs vom 24.2. und 24.4.2026), dann 198 bis 216 € (Tiefs März 2026 und November 2025).</p>
+  <div class="zones">
+<div class="zone r"><b>280–292 €</b><span>Widerstand: Hoch vom 5.11. (280.40 €), Hoch vom 12.11. (291.45 €) und Allzeithoch 291.70 €. Obergrenze der Seitwärtsspanne.</span></div>
+<div class="zone r"><b>270–275 €</b><span>Widerstand: Hochs vom 17. und 19.11. (272.35 bis 274.55 €).</span></div>
+<div class="zone t"><b>267 €</b><span><b>Trigger:</b> Tagesschluss über 266.55 € (letztes tieferes Hoch vom 23.11.), damit auch über der Tages-EMA 50 (266.2 €).</span></div>
+<div class="zone s"><b>245–255 €</b><span><b>Kaufzone 1:</b> Untergrenze der Spanne, Tiefs vom 23.10. (254.50 €) und 25.11. (245.50 €), Wochen-EMA 50 (258 €) knapp darüber.</span></div>
+<div class="zone s"><b>236–240 €</b><span><b>Kaufzone 2:</b> Tiefs vom 24.2. (236.05 €) und 24.4.2026 (239.35 €), Ausbruchsbereich vom Frühling.</span></div>
+<div class="zone r"><b>244 €</b><span>Abbruch: Wochenschluss unter 244 €. Dann wäre die Spanne seit August nach unten gebrochen, nächste grosse Haltestelle 198 bis 216 €.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Smart Money, Insider und Saisonalität</h2>
+  <div class="two">
+    <div class="card">
+      <h3>Wer kauft, wer verkauft?</h3>
+      <ul class="clean" style="margin-top:8px">
+<li><b>Siemens selbst:</b> Rückkauf seit 1.7.2026 rund 6.66 Mio. Aktien, das sind knapp 1 % aller Aktien. In 12 Monaten sank die Aktienzahl um 1.2 % (StockAnalysis). Seit dem 20.11. pausiert der Rückkauf wegen der Healthineers-Abspaltung, ein neuer Start ist nicht bekannt. Laut Berichten sind Zukäufe bis 10 Mrd. € denkbar.</li>
+<li><b>Insider:</b> Am 26.3.2026 kauften zwei Personen aus dem Umfeld von Aufsichtsrätin Nathalie von Siemens je rund 500 Aktien zu 209.77 € (je rund 105'000 €). Das ist über 6 Monate her und klein. Neuere Insider-Geschäfte nicht gefunden.</li>
+<li><b>Analysten:</b> Eher positiv. FactSet (17./18.11.2026): 27 Analysten, Kursziel im Schnitt rund 309 € (232 bis 345 €), von den letzten 10 Studien 6× Kaufen, 3× Halten, 1× Verkaufen. Deutsche Bank am 20.11.: Halten, Ziel 275 €.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Saisonalität seit 1996</h3>
+      <p class="note">Durchschnittliche Monatsrendite in %. Seit 1996. Dezember im Schnitt +3.0 % (69 % positive Jahre), Januar +1.1 % (50 %), Februar −0.6 % (47 %). Stärkster Monat November (+5.2 %, 80 %).</p>
+      <div class="chart" id="c-seas"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Timing: 49 von 100</h2>
+  <div class="card tbl"><table id="t-tbl"></table></div>
+</section>
+
+<section>
+  <h2>Worauf du achten solltest: Unterbewertung und Wachstumsschub</h2>
+  <div class="card"><h3>Was die Börse befürchtet</h3><p class="note" style="margin:4px 0">Vor allem Stimmung: Das Geschäft lief im Geschäftsjahr 2026 so gut wie nie (Aufträge +22 %, Free Cashflow 12.1 Mrd. €, Prognose 2027 höher), der Rückgang kam vor allem mit dem KI-Ausverkauf und der Unsicherheit rund um die Abspaltung.</p><ul class="clean"><li>Siemens fiel seit dem 12.11.2026 von 291 € bis auf 245.50 € (25.11.), ohne eigene schlechte Nachricht. Grund war der weltweite Ausverkauf bei KI- und Chipwerten: Die Börse handelt Siemens zunehmend wie eine Technologieaktie.</li><li>Am 23.11. pausierte Siemens den Aktienrückkauf (seit 1.7. rund 6.66 Mio. Aktien) wegen der Healthineers-Abspaltung. Laut Berichten sind Zukäufe bis 10 Mrd. € denkbar. Anleger fürchten teure Käufe statt Rückkäufe.</li><li>Die Abspaltung von Healthineers (1 Healthineers-Aktie für 2 Siemens-Aktien) braucht die Zustimmung der Hauptversammlung im Februar 2027. Ob die Einbuchung steuerfrei ist, ist laut Kapitalmarktexperten noch offen.</li><li>Die Aktie ist nicht billig: KGV 24.1 gegen einen eigenen Schnitt von 19.1, und die Kapitalrendite (ROIC) liegt nur bei 7.7 %.</li></ul><h3 style="margin-top:12px">Was die Sorgen beenden könnte</h3><ul class="clean"><li>Die Zahlen zum 1. Quartal zeigen weiter hohe Aufträge und bestätigen das Ziel von 9 bis 11 % vergleichbarem Umsatzwachstum <span class="muted">(Zahlen 11.02.2027)</span></li><li>Die Hauptversammlung stimmt der Healthineers-Abspaltung zu und Siemens klärt die Steuerfrage <span class="muted">(Hauptversammlung Februar 2027 (geplant 11.02.2027, noch nicht bestätigt))</span></li><li>Siemens nimmt den Aktienrückkauf wieder auf oder zeigt, dass Zukäufe diszipliniert bleiben <span class="muted">(nach der Abspaltung, voraussichtlich spätes Frühjahr 2027)</span></li><li>Die Stimmung bei KI- und Technologiewerten beruhigt sich <span class="muted">(offen)</span></li></ul><h3 style="margin-top:12px">Wachstumsschub: Wachstumsschub möglich</h3><ul class="clean"><li><b>Rechenzentren und Stromnetze:</b> Smart Infrastructure ist mit 25.1 Mrd. € Umsatz die grösste Sparte und wuchs im Geschäftsjahr 2026 um rund 9 %, die Aufträge im 4. Quartal um 40 % auf 8.7 Mrd. €. Stromverteilung für Rechenzentren und der Netzausbau sind sichtbare Treiber mit Marge um 19.5 %. <span class="muted">(2027–2028)</span></li><li><b>Industrie-KI und Software:</b> Das Digitalgeschäft wuchs laut Siemens um 16 %. Mit Altair (2025) und Dotmatics (5.1 Mrd. $) baut Siemens die Industriesoftware aus. Digital Industries wuchs 2026 um rund 11 % auf 19.7 Mrd. €, die Aufträge im 4. Quartal um 16 %. Ob die KI-Fantasie in schnelleres Wachstum übergeht, ist noch nicht bewiesen. <span class="muted">(2027–2029)</span></li><li><b>Fokussierter Konzern nach der Abspaltung:</b> Ohne Healthineers wird Siemens ein reiner Technologiekonzern für Automatisierung, Software und Elektrifizierung. Für 2027 erwartet Siemens einen Gewinn pro Aktie vor Kaufpreis-Abschreibungen von 10.20 bis 10.80 € nach 9.27 € (vergleichbar), also +10 bis +17 %. Ein kleinerer Konglomeratsabschlag ist möglich, aber nicht sicher. <span class="muted">(2027)</span></li></ul><p style="margin:10px 0 0"><b>Woran du es erkennst:</b> Achte am 11.2.2027 auf das vergleichbare Umsatzwachstum (Ziel 9 bis 11 %) und die Aufträge bei Digital Industries und Smart Infrastructure: Wächst Digital Industries zweistellig und bleibt das Verhältnis Aufträge zu Umsatz über 1, kommt der Schub.</p><p style="margin:10px 0 0"><b>Das Chancen-Szenario:</b> Chancen-Szenario: Die Aufträge von 2026 werden 2027 zu Umsatz, Siemens wächst zweistellig beim Gewinn, und nach der Abspaltung bewertet die Börse den fokussierten Konzern höher. Dann wäre das Analysten-Ziel von rund 309 € erreichbar. Grösstes Risiko: Die KI-Stimmung kippt länger, Siemens kauft teuer zu, und bei einem KGV über dem eigenen Schnitt fehlt der Puffer nach unten.</p><p class="note" style="margin:10px 0 0">Quellen: <a href="https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026" target="_blank" rel="noopener">Siemens: Earnings Release Q4 FY 2026 (12.11.2026)</a>, <a href="https://aktiencheck.de/artikel/siemens-aktienanalyse-auftragseingang-im-schlussquartal-58-prozent-aber-die" target="_blank" rel="noopener">aktiencheck: Siemens Aktienanalyse (25.11.2026)</a>, <a href="https://aktiencheck.de/artikel/siemens-aktie-sechs-monats-tief-healthineers-woche-kw47-2026" target="_blank" rel="noopener">aktiencheck: Sechs-Monats-Tief (20.11.2026)</a>, <a href="https://www.kapitalmarktexperten.de/siemens-healthineers-abstimmung-im-februar-2027/" target="_blank" rel="noopener">Kapitalmarktexperten: Healthineers-Abstimmung im Februar 2027</a>, <a href="https://stockanalysis.com/quote/etr/SIE/financials/" target="_blank" rel="noopener">StockAnalysis: Siemens Financials</a></p></div>
+</section>
+
+<section>
+  <h2>Dividende</h2>
+  <div class="card tbl"><table><tr><td style="white-space:nowrap;color:var(--muted)">Wie oft</td><td>1× pro Jahr (jährlich)</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Ex-Tag im</td><td>Februar</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Geld auf dem Konto im</td><td>Februar</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Zahltage</td><td>Mitte Februar, wenige Tage nach der Hauptversammlung (für 2027 geplant am 11.2.2027, noch nicht bestätigt; Ex-Tag ist in Deutschland der Handelstag nach der Hauptversammlung)</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Letzte Zahlung</td><td>5.50 € pro Aktie</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Rendite</td><td>2.1 %</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">System</td><td>Deutsches System: eine Dividende pro Jahr für das Geschäftsjahr bis September, beschlossen an der Hauptversammlung im Februar und wenige Tage später ausbezahlt. Siemens verfolgt eine progressive Dividendenpolitik: Die Dividende soll jedes Jahr gleich bleiben oder steigen und laut Firma auch nach der Healthineers-Abspaltung weiter so gehandhabt werden (4.25 € für 2022, 4.70 €, 5.20 €, 5.35 €, Vorschlag 5.50 € für 2026). Ausschüttung rund 49 % des Gewinns.</td></tr><tr><td style="white-space:nowrap;color:var(--muted)">Form</td><td>Bar in Euro aufs Konto. Deutschland zieht 26.375 % Quellensteuer ab. 15 % kannst du über die Schweizer Steuererklärung anrechnen lassen (Formular DA-1), die restlichen 11.375 % musst du in Deutschland zurückfordern (Bundeszentralamt für Steuern, innert rund 3 Jahren). Lohnt sich erst bei grösseren Beträgen.</td></tr></table><p class="note" style="margin:10px 0 0"><b>Ex-Tag:</b> Du bekommst die Dividende nur, wenn du die Aktie am Abend vor dem Ex-Tag besitzt. <b>Zahltag:</b> An diesem Tag kommt das Geld aufs Konto (in der Währung der Aktie, abzüglich Quellensteuer). Die nächsten genauen Termine zeigt die App unter «Termine».</p></div>
+</section>
+
+<section>
+  <h2>Pro und Contra</h2>
+  <div class="two">
+    <div class="card pro"><h3>Spricht dafür</h3><ul class="clean" style="margin-top:8px">
+<li>Rekordaufträge: 108.2 Mrd. € im Geschäftsjahr 2026, im 4. Quartal +58 %, Auftragsbestand 143 Mrd. €.</li>
+<li>Rekord-Free-Cashflow von 12.1 Mrd. €, das Industriegeschäft hat kaum Nettoschulden (0.3× EBITDA).</li>
+<li>Ziel 2027: Umsatz vergleichbar +9 bis 11 %, Gewinn pro Aktie ohne Healthineers +10 bis 17 %.</li>
+<li>Stark bei Automatisierung, Industriesoftware und Stromtechnik für Rechenzentren. Margen in diesen Sparten über 19 %.</li>
+<li>Dividende seit Jahren steigend (4.25 € für 2022, 5.50 € vorgeschlagen für 2026).</li>
+    </ul></div>
+    <div class="card con"><h3>Spricht dagegen</h3><ul class="clean" style="margin-top:8px">
+<li>Rund 26 % teurer als der eigene KGV-Schnitt, das Wachstum ist nur mittel.</li>
+<li>Tiefe Kapitalrendite (ROIC 7.7 %) wegen grosser Zukäufe. Weitere Zukäufe bis 10 Mrd. € sind denkbar.</li>
+<li>Die Aktie hängt zunehmend an der KI-Stimmung und fällt mit Chipwerten.</li>
+<li>Mobility hat nur 8.5 % Marge, die Aufträge dort sind von Grossprojekten geprägt.</li>
+<li>Rückkauf pausiert, offene Steuerfrage bei der Healthineers-Abspaltung, A/D fällt auf beiden Zeitebenen.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>Was jetzt zu tun ist</h2>
+  <div class="zones">
+<div class="zone t"><b>Beobachten</b><span>Alarm bei 267 € (Trigger) und bei 255 € (oberes Ende Kaufzone 1).</span></div>
+<div class="zone s"><b>Timing grün</b><span>Tagesschluss über 267 € mit steigender A/D, danach über 275 €. Fundamental: Aufträge im 1. Quartal 2027 bleiben hoch, Prognose 2027 bestätigt.</span></div>
+<div class="zone r"><b>Abbruch</b><span>Wochenschluss unter 244 €. Dann Kaufzone 2 (236–240 €) und darunter 198–216 € beobachten.</span></div>
+<div class="zone "><b>Nächste Zahlen</b><span>11. Februar 2027 (1. Quartal Geschäftsjahr 2027), gleicher Tag wie die geplante Hauptversammlung mit Abstimmung über die Healthineers-Abspaltung (noch nicht bestätigt).</span></div>
+  </div>
+</section>
+
+<footer>
+  <span>Kursdaten und Indikatoren (EMA, RSI 14, A/D) selbst berechnet aus Yahoo-Finance-Tages-, Wochen- und Monatsdaten, Stand 02.12.2026. <a href="https://stockanalysis.com/quote/etr/SIE/financials/" target="_blank" rel="noopener">StockAnalysis.com</a> (Stand 2.12.2026), <a href="https://stockanalysis.com/quote/etr/SIE/financials/ratios/" target="_blank" rel="noopener">StockAnalysis: Kennzahlen</a>, <a href="https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026" target="_blank" rel="noopener">Siemens Q4 GJ 2026 (12.11.2026)</a>, <a href="https://www.siemens.com/de-de/company/investor-relations/financial-calendar/" target="_blank" rel="noopener">Siemens Finanzkalender</a>, <a href="https://aktiencheck.de/artikel/siemens-aktienanalyse-auftragseingang-im-schlussquartal-58-prozent-aber-die" target="_blank" rel="noopener">aktiencheck: Analyse 25.11.2026</a>, <a href="https://aktiencheck.de/artikel/siemens-aktie-sechs-monats-tief-healthineers-woche-kw47-2026" target="_blank" rel="noopener">aktiencheck: Sechs-Monats-Tief 20.11.2026</a>, <a href="https://www.kapitalmarktexperten.de/siemens-healthineers-abstimmung-im-februar-2027/" target="_blank" rel="noopener">Kapitalmarktexperten: Abspaltung</a>, <a href="https://goldesel.de/aktien/news/siemens-aktie-im-fokus-insiderkaufe-von-von-siemens-familie-am-xetra-tag-analysten-bleiben-vorsichtig" target="_blank" rel="noopener">Goldesel: Insiderkäufe</a>.</span>
+  <span>Persönliche Analyse, keine Anlageberatung. Vergangene Kurse und Saisonalität sagen nichts Sicheres über die Zukunft.</span>
+</footer>
+</div>
+
+<script>
+const Q=[["Umsatztrend", "3 von 4 Quartalen über Vorjahr (März 2026 gleich hoch), zuletzt beschleunigt", 8, 15], ["Wachstumstempo", "Vergleichbar +8 % im Geschäftsjahr 2026", 6, 10], ["Operative Marge", "13.5 % (3 Pkt.), seit 2022 von 10.1 % gestiegen (6 Pkt.)", 9, 15], ["Gewinnwachstum (EPS)", "Ausgewiesen 3 Jahre rund +3 % pro Jahr (2 Pkt.), verzerrt durch Verkaufsgewinn 2025. Bereinigt: Gewinn im 4. Quartal +32 %, Ziel 2027 +10 bis 17 %. Mittelwert", 5, 10], ["Free Cashflow", "Positiv, in 3 der letzten 4 Jahre gestiegen (2024 leicht tiefer), jetzt Rekord", 6, 10], ["ROIC", "7.7 % (2 Pkt.), leicht steigend (+1)", 3, 15], ["Schulden", "Konzern 2.3 (5 Pkt.), Industriegeschäft 0.3 (9 Pkt.). Mittelwert, weil die Finanzierungs-Sparte die Konzernzahl aufbläht", 7, 10], ["Bewertung vs. eigene Historie", "KGV 24.1 statt Ø 19.1, rund 26 % teurer", 4, 15]];
+const T=[["Trend Woche (EMA 50/200)", "Kurs knapp über beiden, EMA 50 über 200", 18, 20], ["Trend Tag (EMA 50/200)", "Kurs knapp unter beiden, EMA 50 aber noch über 200 (Rücksetzer)", 5, 10], ["Struktur (SMC)", "Seitwärts 245–292 € seit August, Tiefs zuletzt tiefer, im Tag tiefere Hochs seit 12.11.", 7, 20], ["RSI Tag/Woche", "Tages-RSI dreht aus 36 nach oben, Wochentrend intakt, aber keine Divergenz", 10, 15], ["A/D Tag/Woche", "Beide fallen mit dem Kurs, Woche deutlich tiefer bei gleichem Kurs", 3, 20], ["Smart Money", "Start 3, Insider-Käufe älter als 6 Monate, Rückkauf rund 1 % pro Jahr und pausiert", 3, 10], ["Saisonalität", "Dezember stark (69 %), Januar und Februar gemischt (50 % und 47 %)", 3, 5]];
+const FIN=[["GJ 2022", 71977, "+15.6 %", "10.1 %", 4.59, 8157, "5.0 %", "21.5"], ["GJ 2023", 74882, "+4.0 %", "12.6 %", 9.91, 10093, "7.9 %", "13.5"], ["GJ 2024", 75930, "+1.4 %", "12.5 %", 10.38, 9577, "8.3 %", "17.0"], ["GJ 2025", 78914, "+3.9 %", "11.5 %", 12.11, 10812, "6.9 %", "18.5"], ["GJ 2026", 83372, "+5.6 %", "13.5 %", 10.82, 12096, "7.7 %", "24.9"], ["Letzte 12 Mt.", 83372, "+5.6 %", "13.5 %", 10.82, 12096, "7.7 %", "24.1"]];
+const HALF=[["Dez 24", 18353], ["Mär 25", 19757], ["Jun 25", 19377], ["Sep 25", 21426], ["Dez 25", 19139], ["Mär 26", 19756], ["Jun 26", 20794], ["Sep 26", 23683]];
+const MARGIN=[["2022", 10.1], ["2023", 12.6], ["2024", 12.5], ["2025", 11.5], ["2026", 13.5], ["12 Mt.", 13.5]];
+const SEAS=[1.1, -0.6, 1.3, 0.5, -0.6, 2.6, -1.5, -2.3, 1.6, 0.0, 5.2, 3.0];
+const SEASHIT=[50.0, 47.0, 57.0, 53.0, 50.0, 63.0, 43.0, 50.0, 48.0, 0.0, 80.0, 69.0];
+const MON=["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"];
+const W=`2024-11-25,183.16,170.31,145.19,56,129.3;2024-12-02,193.7,171.23,145.67,62,134.5;2024-12-09,191.38,172.02,146.13,60,130.6;2024-12-16,189.26,172.7,146.56,58,127.6;2024-12-23,189.6,173.36,146.98,59,128.5;2024-12-30,186.78,173.89,147.38,56,126.9;2025-01-06,194.5,174.69,147.85,61,129.4;2025-01-13,200.85,175.72,148.38,65,135.6;2025-01-20,208.45,177,148.97,69,139.2;2025-01-27,207.45,178.2,149.56,68,145.1;2025-02-03,207.45,179.34,150.13,68,149.1;2025-02-10,225.2,181.14,150.88,75,157.8;2025-02-17,221.45,182.72,151.58,72,153.5;2025-02-24,221.2,184.23,152.27,71,154.7;2025-03-03,234.3,186.2,153.09,76,158.7;2025-03-10,231.75,187.98,153.87,74,162.1;2025-03-17,228.85,189.58,154.62,71,154.6;2025-03-30,185.62,189.43,154.93,43,147;2025-04-06,180.68,189.09,155.18,41,146.6;2025-04-13,187.02,189.01,155.5,44,147.5;2025-04-20,206.8,189.7,156.01,54,153.7;2025-04-27,209.8,190.49,156.55,55,159.3;2025-05-04,214.05,191.41,157.12,57,163.1;2025-05-11,219.95,192.53,157.74,59,162.4;2025-05-18,212.3,193.31,158.29,55,159.4;2025-05-25,211.8,194.03,158.82,54,152.7;2025-06-01,218.8,195.01,159.42,58,156.2;2025-06-08,214.95,195.79,159.97,55,154.5;2025-06-15,209.3,196.32,160.46,52,149.8;2025-06-22,222.75,197.35,161.08,58,155.2;2025-06-29,216,198.09,161.63,55,152.1;2025-07-06,223.05,199.06,162.24,58,153.4;2025-07-13,224.2,200.05,162.85,58,154.9;2025-07-20,227.3,201.12,163.49,60,156.2;2025-07-27,212.95,201.58,163.99,51,151.2;2025-08-03,232.4,202.79,164.67,60,156.7;2025-08-10,234.25,204.02,165.36,60,158.3;2025-08-17,236.9,205.31,166.07,61,159.6;2025-08-24,236.6,206.54,166.77,61,160.2;2025-08-31,226,207.3,167.36,54,156.9;2025-09-07,228.55,208.14,167.97,56,156.3;2025-09-14,228.4,208.93,168.57,56,157.1;2025-09-21,228.75,209.71,169.17,56,160;2025-09-28,241.2,210.94,169.89,62,163.9;2025-10-05,242.3,212.17,170.61,63,161.7;2025-10-12,237.9,213.18,171.28,59,159.6;2025-10-19,243.6,214.38,172,62,162;2025-10-27,245.55,215.6,172.73,63,161.2;2025-11-03,237.3,216.45,173.37,57,159.2;2025-11-10,230.35,216.99,173.94,52,154.8;2025-11-17,219.15,217.08,174.39,45,151.5;2025-11-24,228.3,217.52,174.93,51,155.6;2025-12-01,233.45,218.14,175.51,53,158.9;2025-12-08,237.05,218.88,176.12,55,159.8;2025-12-15,236,219.56,176.72,55,159.7;2025-12-22,237.8,220.27,177.32,56,159.7;2025-12-29,241.1,221.09,177.96,58,161.2;2026-01-05,254.2,222.39,178.72,65,164.1;2026-01-12,260.25,223.87,179.53,67,166.4;2026-01-19,254.4,225.07,180.27,62,165.8;2026-01-26,256.3,226.29,181.03,63,165.9;2026-02-02,250.5,227.24,181.72,59,164.6;2026-02-09,251.05,228.18,182.41,59,159.5;2026-02-16,245.15,228.84,183.04,54,161.5;2026-02-23,247.4,229.57,183.68,56,164.9;2026-03-02,224.8,229.38,184.09,41,159.2;2026-03-09,220.35,229.03,184.45,39,156.7;2026-03-16,203.75,228.04,184.64,33,147.5;2026-03-29,213.35,227.46,184.92,39,151;2026-04-05,229.45,227.54,185.37,48,155.3;2026-04-12,247.65,228.33,185.99,56,160.6;2026-04-19,243.1,228.91,186.55,54,159.9;2026-04-26,252.55,229.83,187.21,58,162.4;2026-05-03,264.95,231.21,187.98,62,164.8;2026-05-10,259.6,232.32,188.7,59,159.7;2026-05-17,268.6,233.75,189.49,62,163.6;2026-05-24,269.8,235.16,190.29,63,160.9;2026-05-31,268.8,236.48,191.07,62,157.2;2026-06-07,264.5,237.58,191.8,59,157.8;2026-06-14,274.5,239.03,192.63,63,158.5;2026-06-21,267.5,240.14,193.37,59,155;2026-06-28,284.1,241.87,194.27,65,160.2;2026-07-05,272.85,243.08,195.06,59,160.2;2026-07-12,264.55,243.92,195.75,55,158.2;2026-07-19,272.25,245.04,196.51,58,161.6;2026-07-26,282.65,246.51,197.37,61,164.1;2026-08-02,279.8,247.82,198.19,60,164.3;2026-08-09,284,249.23,199.04,61,167.3;2026-08-16,280.35,250.45,199.85,59,167.2;2026-08-23,289.85,252,200.74,63,169.8;2026-08-30,272.65,252.81,201.46,53,167;2026-09-06,264.65,253.27,202.09,50,166.4;2026-09-13,264,253.69,202.7,49,167.5;2026-09-20,278.3,254.66,203.46,56,169.7;2026-09-27,276.1,255.5,204.18,55,168;2026-10-04,272.1,256.15,204.86,53,168.3;2026-10-11,270.65,256.72,205.51,52,167.6;2026-10-18,256.8,256.72,206.02,45,163.8;2026-10-26,265.65,257.07,206.61,50,163.7;2026-11-02,263.65,257.33,207.18,49,158.8;2026-11-09,279.4,258.2,207.9,56,159.8;2026-11-16,254.65,258.06,208.37,45,154.3;2026-11-23,252.6,257.84,208.81,44,152.9;2026-12-02,260.95,257.97,209.32,48,153.3`.split(";").map(r=>{const a=r.split(",");return [a[0],...a.slice(1).map(Number)]});
+const DD=`2025-11-24,223,234.51,223.39,9.1;2025-11-25,227,234.22,223.43,9.9;2025-11-26,228.1,233.98,223.47,10.2;2025-11-27,227.55,233.72,223.51,10.2;2025-11-28,228.3,233.51,223.56,10.3;2025-12-01,226.2,233.23,223.59,10.7;2025-12-02,227.3,232.99,223.63,10.5;2025-12-03,228.75,232.83,223.68,10.9;2025-12-04,230.2,232.72,223.74,10.2;2025-12-05,233.45,232.75,223.84,10.5;2025-12-08,234.35,232.81,223.94,10.8;2025-12-09,234.05,232.86,224.04,11.2;2025-12-10,231.6,232.81,224.12,11;2025-12-11,238.85,233.05,224.26,11.7;2025-12-12,237.05,233.21,224.39,10.9;2025-12-15,239.15,233.44,224.54,11.3;2025-12-16,237.5,233.6,224.67,11.3;2025-12-17,232.65,233.56,224.75,10.2;2025-12-18,235.8,233.65,224.86,11.1;2025-12-19,236,233.74,224.97,11.2;2025-12-22,236.65,233.86,225.08,10.8;2025-12-23,237.8,234.01,225.21,11.2;2025-12-29,237.05,234.13,225.33,10.9;2025-12-30,239.15,234.33,225.47,11.3;2026-01-02,241.1,234.59,225.62,12;2026-01-05,244.6,234.98,225.81,12.3;2026-01-06,247.55,235.48,226.03,12.8;2026-01-07,256.25,236.29,226.33,14;2026-01-08,251.8,236.9,226.58,13;2026-01-09,254.2,237.58,226.86,13.6;2026-01-12,258.35,238.39,227.17,14.2;2026-01-13,261.75,239.31,227.51,14.8;2026-01-14,259.05,240.08,227.83,14.3;2026-01-15,260.85,240.9,228.16,14.4;2026-01-16,260.25,241.66,228.47,15;2026-01-19,256,242.22,228.75,15.9;2026-01-20,253.7,242.67,229,16.3;2026-01-21,253.1,243.08,229.24,16.7;2026-01-22,258,243.66,229.52,17;2026-01-23,254.4,244.08,229.77,16.4;2026-01-26,254.55,244.5,230.02,16.9;2026-01-27,253.4,244.84,230.25,16.4;2026-01-28,250.9,245.08,230.46,15.7;2026-01-29,255.95,245.51,230.71,14.6;2026-01-30,256.3,245.93,230.96,15;2026-02-02,260.35,246.5,231.26,15.7;2026-02-03,260.7,247.05,231.55,14.4;2026-02-04,242,246.86,231.65,11.7;2026-02-05,244.5,246.76,231.78,12.1;2026-02-06,250.5,246.91,231.97,12.9;2026-02-09,255.95,247.26,232.21,13.5;2026-02-10,258.1,247.69,232.46,14.2;2026-02-11,256.25,248.02,232.7,13.6;2026-02-12,257,248.38,232.94,11.1;2026-02-13,251.05,248.48,233.12,12.3;2026-02-16,234.95,247.95,233.14,10.5;2026-02-17,235.75,247.47,233.17,11.4;2026-02-18,244.8,247.37,233.28,12;2026-02-19,240.55,247.1,233.35,11.5;2026-02-20,245.15,247.02,233.47,12.5;2026-02-23,240.65,246.77,233.54,11.9;2026-02-24,239.5,246.49,233.6,12.1;2026-02-25,244.1,246.39,233.71,12.3;2026-02-26,248.65,246.48,233.86,12.9;2026-02-27,247.4,246.52,233.99,13;2026-03-02,238.2,246.19,234.03,12.9;2026-03-03,226.45,245.42,233.96,11.9;2026-03-04,232.9,244.93,233.95,13;2026-03-05,224.8,244.14,233.86,11.8;2026-03-06,224.8,243.38,233.77,11.6;2026-03-09,221.1,242.51,233.64,12.8;2026-03-10,232.15,242.1,233.62,13.6;2026-03-11,228.2,241.56,233.57,13.6;2026-03-12,224.7,240.89,233.48,14.1;2026-03-13,220.35,240.09,233.35,13.8;2026-03-16,220.3,239.31,233.22,14;2026-03-17,219.15,238.52,233.08,13.3;2026-03-18,218.1,237.72,232.93,12.2;2026-03-19,210.3,236.65,232.71,11.8;2026-03-20,203.75,235.36,232.42,8.5;2026-03-23,211.3,234.41,232.21,8.9;2026-03-24,209.2,233.42,231.98,8.7;2026-03-25,211.8,232.58,231.78,8.2;2026-03-26,209.75,231.68,231.56,8.5;2026-03-27,204.9,230.63,231.29,7.9;2026-03-30,205.4,229.64,231.04,8.4;2026-03-31,205.7,228.7,230.78,8.2;2026-04-01,215.35,228.18,230.63,9.6;2026-04-02,213.35,227.6,230.46,10.9;2026-04-07,210,226.91,230.26,10.3;2026-04-08,231.5,227.09,230.27,11.7;2026-04-09,226.75,227.07,230.23,11.1;2026-04-10,229.45,227.17,230.23,10.6;2026-04-13,228.7,227.23,230.21,11.1;2026-04-14,237.25,227.62,230.28,11.9;2026-04-15,237.4,228,230.35,11.4;2026-04-16,239.6,228.46,230.44,11.5;2026-04-17,247.65,229.21,230.61,12.8;2026-04-20,242.55,229.73,230.73,12.9;2026-04-21,241.6,230.2,230.84,12.2;2026-04-22,241.65,230.65,230.95,11.1;2026-04-23,243.4,231.15,231.07,11.7;2026-04-24,243.1,231.62,231.19,12.9;2026-04-27,251.85,232.41,231.4,13.3;2026-04-28,251.15,233.15,231.59,12.7;2026-04-29,246.75,233.68,231.75,12.4;2026-04-30,252.55,234.42,231.95,13.8;2026-05-04,249.55,235.01,232.13,12.7;2026-05-05,260.5,236.01,232.41,13.8;2026-05-06,268.3,237.28,232.77,14.3;2026-05-07,266.2,238.41,233.1,13.1;2026-05-08,264.95,239.45,233.42,13;2026-05-11,268.65,240.6,233.77,14;2026-05-12,264.6,241.54,234.07,13.5;2026-05-13,266.8,242.53,234.4,13.9;2026-05-14,273.7,243.75,234.79,14.1;2026-05-15,259.6,244.37,235.04,13;2026-05-18,260.5,245.01,235.29,13;2026-05-19,256.8,245.47,235.5,12.4;2026-05-20,264.1,246.2,235.79,12.7;2026-05-21,264.05,246.9,236.07,12.6;2026-05-22,268.6,247.75,236.39,13;2026-05-25,276.75,248.89,236.8,13.6;2026-05-26,272.55,249.82,237.15,13;2026-05-27,274.05,250.77,237.52,12.5;2026-05-28,271.65,251.58,237.86,12.5;2026-05-29,269.8,252.3,238.18,11.3;2026-06-01,272.65,253.1,238.52,11.4;2026-06-02,278.7,254.1,238.92,11.8;2026-06-03,275,254.92,239.28,11.5;2026-06-04,272.05,255.59,239.6,11.3;2026-06-05,268.8,256.11,239.89,10.9;2026-06-08,268,256.58,240.17,11.7;2026-06-09,264.3,256.88,240.41,11.2;2026-06-10,258.4,256.94,240.59,10.5;2026-06-11,258.5,257,240.77,9.9;2026-06-12,264.5,257.29,241.01,9.3;2026-06-15,270.35,257.81,241.3,8.6;2026-06-16,273.05,258.4,241.62,8.4;2026-06-17,273.1,258.98,241.93,8.1;2026-06-18,276.8,259.68,242.28,9.2;2026-06-19,274.5,260.26,242.6,6.9;2026-06-22,279,261,242.96,7.5;2026-06-23,272.25,261.44,243.25,7.5;2026-06-24,271.4,261.83,243.53,7.9;2026-06-25,272.4,262.24,243.82,7.5;2026-06-26,267.5,262.45,244.05,6.9;2026-06-29,269.2,262.71,244.3,7.3;2026-06-30,281.15,263.44,244.67,8.5;2026-07-01,273.45,263.83,244.96,7.5;2026-07-02,276.9,264.34,245.27,8;2026-07-03,284.1,265.12,245.66,8.5;2026-07-06,281.6,265.76,246.02,8.7;2026-07-07,269.6,265.91,246.25,7.8;2026-07-08,265.55,265.9,246.44,7.9;2026-07-09,273.8,266.21,246.72,8.7;2026-07-10,272.85,266.47,246.98,8.8;2026-07-13,272.1,266.69,247.23,9.3;2026-07-14,272.9,266.93,247.48,9.8;2026-07-15,270.1,267.06,247.71,9.4;2026-07-16,270.7,267.2,247.94,9.7;2026-07-17,264.55,267.1,248.1,10.4;2026-07-20,265.15,267.02,248.27,10.4;2026-07-21,270.45,267.15,248.49,11.2;2026-07-22,271.25,267.32,248.72,11.5;2026-07-23,268.2,267.35,248.91,11.2;2026-07-24,272.25,267.54,249.14,11.8;2026-07-27,272.75,267.75,249.38,11;2026-07-28,271.75,267.9,249.6,11.3;2026-07-29,271.25,268.03,249.82,10.9;2026-07-30,281.1,268.55,250.13,11.5;2026-07-31,282.65,269.1,250.45,11.2;2026-08-03,285.3,269.74,250.8,11.9;2026-08-04,287.45,270.43,251.16,11.7;2026-08-05,285.95,271.04,251.51,11.3;2026-08-06,273.1,271.12,251.72,12.4;2026-08-07,279.8,271.46,252,12.9;2026-08-10,276.95,271.68,252.25,12.5;2026-08-11,280.25,272.01,252.53,12.9;2026-08-12,281.95,272.4,252.82,13.1;2026-08-13,284.1,272.86,253.13,13.3;2026-08-14,284,273.3,253.44,13.5;2026-08-17,282.3,273.65,253.73,12.9;2026-08-18,275.8,273.73,253.95,12.3;2026-08-19,276.65,273.85,254.17,12;2026-08-20,276,273.93,254.39,12;2026-08-21,280.35,274.18,254.65,12.4;2026-08-24,280.6,274.44,254.91,12.5;2026-08-25,285.55,274.87,255.21,12.7;2026-08-26,288.1,275.39,255.54,12.7;2026-08-27,286.95,275.84,255.85,12.5;2026-08-28,289.85,276.39,256.19,12.6;2026-08-31,285.6,276.75,256.48,11.6;2026-09-01,277.85,276.8,256.7,10.7;2026-09-02,273.8,276.68,256.87,10.3;2026-09-03,270.6,276.44,257,10.2;2026-09-04,272.65,276.29,257.16,10.7;2026-09-07,270.4,276.06,257.29,10.2;2026-09-08,272.5,275.92,257.44,10.7;2026-09-09,264.4,275.47,257.51,10.3;2026-09-10,258.1,274.79,257.52,9;2026-09-11,264.65,274.39,257.59,9.6;2026-09-14,261.8,273.9,257.63,10.6;2026-09-15,258.8,273.31,257.64,10.1;2026-09-16,260.5,272.8,257.67,9.9;2026-09-17,266.6,272.56,257.76,10.4;2026-09-18,264,272.22,257.82,7;2026-09-21,273.5,272.27,257.98,7.7;2026-09-22,273.85,272.34,258.13,7.7;2026-09-23,273.95,272.4,258.29,7.3;2026-09-24,274.8,272.49,258.46,7.2;2026-09-25,278.3,272.72,258.65,6.9;2026-09-28,278.45,272.95,258.85,6.8;2026-09-29,282,273.3,259.08,6.7;2026-09-30,275.5,273.39,259.24,5.7;2026-10-01,271.9,273.33,259.37,4.8;2026-10-02,276.1,273.44,259.54,5.5;2026-10-05,275,273.5,259.69,5.8;2026-10-06,279,273.71,259.88,6.1;2026-10-07,271.2,273.62,260,5.6;2026-10-08,264.25,273.25,260.04,5.1;2026-10-09,272.1,273.2,260.16,5.7;2026-10-12,275.75,273.3,260.31,6.2;2026-10-13,274.5,273.35,260.45,5.8;2026-10-14,275.05,273.42,260.6,5.2;2026-10-15,270.65,273.31,260.7,6.7;2026-10-16,270.65,273.2,260.8,6.7;2026-10-19,266.2,272.93,260.85,6.6;2026-10-20,260.25,272.43,260.85,7.7;2026-10-21,266.75,272.21,260.9,8.4;2026-10-22,255.7,271.56,260.85,7.5;2026-10-23,256.8,270.98,260.81,7.7;2026-10-26,261.4,270.61,260.82,8.3;2026-10-27,266.2,270.43,260.87,8.9;2026-10-28,270.05,270.42,260.96,9.5;2026-10-29,273.75,270.55,261.09,10.1;2026-10-30,265.65,270.36,261.14,9.3;2026-11-02,270.35,270.36,261.23,9.7;2026-11-03,269.75,270.33,261.31,9.8;2026-11-04,275.65,270.54,261.46,10.6;2026-11-05,273.25,270.65,261.57,10.2;2026-11-06,263.65,270.37,261.59,9.4;2026-11-09,271,270.4,261.69,10.2;2026-11-10,271.55,270.44,261.79,8.8;2026-11-11,277,270.7,261.94,9.2;2026-11-12,281.7,271.13,262.13,8;2026-11-13,279.4,271.46,262.3,8.9;2026-11-16,272.55,271.5,262.41,8.2;2026-11-17,269.8,271.43,262.48,7.3;2026-11-18,266,271.22,262.52,6.7;2026-11-19,266.9,271.05,262.56,6;2026-11-20,254.65,270.41,262.48,4.5;2026-11-23,265.15,270.2,262.51,5.3;2026-11-24,254.65,269.59,262.43,4.3;2026-11-25,245.5,268.65,262.26,3.3;2026-11-26,250.3,267.93,262.14,2.5;2026-11-27,252.6,267.33,262.05,2.3;2026-11-30,252.9,266.76,261.96,0.6;2026-12-01,258.55,266.44,261.92,1.6;2026-12-02,260.95,266.22,261.91,2.1`.split(";").map(r=>{const a=r.split(",");return [a[0],...a.slice(1).map(Number)]});
+
+const fmtN=(v,d=2)=>v.toLocaleString("de-CH",{minimumFractionDigits:d,maximumFractionDigits:d});
+const fmtD=s=>{const [y,m,d]=s.split("-");return d+"."+m+"."+y.slice(2)};
+const NS="http://www.w3.org/2000/svg";
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+
+function scoreTable(id,rows){
+  let tot=0,max=0;
+  const html='<thead><tr><th>Kriterium</th><th>Stand</th><th class="num">Punkte</th><th style="width:22%"></th></tr></thead><tbody>'+rows.map(r=>{tot+=r[2];max+=r[3];const p=r[2]/r[3];const c=p>=.75?"var(--good)":p>=.45?"var(--warn)":"var(--bad)";
+    return `<tr><td>${r[0]}</td><td class="muted">${r[1]}</td><td class="num">${r[2]} / ${r[3]}</td><td><div class="bar"><i style="width:${p*100}%;background:${c}"></i></div></td></tr>`}).join("")+`<tr class="total"><td>Total</td><td></td><td class="num">${tot} / ${max}</td><td></td></tr></tbody>`;
+  document.getElementById(id).innerHTML=html;return tot;
+}
+const qs=scoreTable("q-tbl",Q), ts=scoreTable("t-tbl",T);
+document.getElementById("q-val").textContent=qs;document.getElementById("t-val").textContent=ts;
+document.getElementById("q-pin").style.left=qs+"%";document.getElementById("t-pin").style.left=ts+"%";
+
+document.getElementById("fin-rows").innerHTML=FIN.map(r=>`<tr><td>${r[0]}</td><td class="num">${r[1].toLocaleString("de-CH")}</td><td class="num">${r[2]}</td><td class="num">${r[3]}</td><td class="num">${fmtN(r[4])}</td><td class="num">${r[5].toLocaleString("de-CH")}</td><td class="num">${r[6]}</td><td class="num">${r[7]}</td></tr>`).join("");
+
+/* generic line chart */
+function lineChart(host,{dates,series,bands=[],yFmt=v=>fmtN(v),h=300,zero=false,refs=[],pad}){
+  const W_=800,H=h,m={t:12,r:56,b:28,l:8};
+  const all=series.flatMap(s=>s.values).concat(bands.flatMap(b=>[b.from,b.to])).concat(refs.map(r=>r.v));
+  if(zero)all.push(0);
+  let lo=Math.min(...all),hi=Math.max(...all);const sp=(hi-lo)||1;lo-=sp*.06;hi+=sp*.06;
+  if(pad){lo=pad[0];hi=pad[1]}
+  const n=dates.length,x=i=>m.l+i*(W_-m.l-m.r)/(n-1),y=v=>m.t+(hi-v)*(H-m.t-m.b)/(hi-lo);
+  const svg=el("svg",{viewBox:`0 0 ${W_} ${H}`,role:"img"});
+  // grid
+  const steps=5;for(let k=0;k<=steps;k++){const v=lo+(hi-lo)*k/steps;el("line",{x1:m.l,x2:W_-m.r,y1:y(v),y2:y(v),stroke:"var(--grid)","stroke-width":1},svg);
+    const t=el("text",{x:W_-m.r+6,y:y(v)+4,"font-size":11,fill:"var(--muted)","font-family":"IBM Plex Mono, monospace"},svg);t.textContent=yFmt(v)}
+  bands.forEach(b=>{el("rect",{x:m.l,width:W_-m.l-m.r,y:y(Math.max(b.from,b.to)),height:Math.abs(y(b.from)-y(b.to)),fill:b.type==="res"?"var(--zone-res)":"var(--zone-sup)"},svg)});
+  refs.forEach(r=>{el("line",{x1:m.l,x2:W_-m.r,y1:y(r.v),y2:y(r.v),stroke:"var(--muted)","stroke-dasharray":"4 4","stroke-width":1},svg);
+    const t=el("text",{x:m.l+4,y:y(r.v)-4,"font-size":11,fill:"var(--muted)"},svg);t.textContent=r.label});
+  if(zero)el("line",{x1:m.l,x2:W_-m.r,y1:y(0),y2:y(0),stroke:"var(--muted)","stroke-width":1},svg);
+  // x labels
+  const every=Math.ceil(n/6);for(let i=0;i<n;i+=every){const t=el("text",{x:x(i),y:H-8,"font-size":11,fill:"var(--muted)","text-anchor":"middle","font-family":"IBM Plex Mono, monospace"},svg);const d=dates[i];t.textContent=d.slice(5,7)+"/"+d.slice(2,4)}
+  series.forEach(s=>{const dpath=s.values.map((v,i)=>(i?"L":"M")+x(i).toFixed(1)+","+y(v).toFixed(1)).join("");
+    el("path",{d:dpath,fill:"none",stroke:s.color,"stroke-width":s.w||2,"stroke-linejoin":"round","stroke-linecap":"round"},svg);
+    const lv=s.values[n-1];el("circle",{cx:x(n-1),cy:y(lv),r:3.5,fill:s.color,stroke:"var(--surface)","stroke-width":2},svg)});
+  // hover
+  const cross=el("line",{y1:m.t,y2:H-m.b,stroke:"var(--muted)","stroke-width":1,opacity:0},svg);
+  const ov=el("rect",{x:m.l,y:m.t,width:W_-m.l-m.r,height:H-m.t-m.b,fill:"transparent"},svg);
+  host.appendChild(svg);
+  const tip=document.createElement("div");tip.className="tip";tip.hidden=true;host.appendChild(tip);
+  function move(ev){const r=svg.getBoundingClientRect();const px=(ev.clientX-r.left)*W_/r.width;let i=Math.round((px-m.l)/((W_-m.l-m.r)/(n-1)));i=Math.max(0,Math.min(n-1,i));
+    cross.setAttribute("x1",x(i));cross.setAttribute("x2",x(i));cross.setAttribute("opacity",1);
+    tip.innerHTML=`<div class="d">${fmtD(dates[i])}</div>`+series.map(s=>`<div><i class="sw" style="background:${s.color}"></i> ${s.name}: <b>${yFmt(s.values[i])}</b></div>`).join("");
+    tip.hidden=false;const hx=x(i)*r.width/W_;tip.style.left=Math.min(Math.max(0,hx+12),r.width-tip.offsetWidth)+"px";tip.style.top="8px"}
+  ov.addEventListener("pointermove",move);ov.addEventListener("pointerleave",()=>{tip.hidden=true;cross.setAttribute("opacity",0)});
+}
+function barChart(host,{labels,values,fmt,h=220,color,neg,tipExtra}){
+  const W_=800,H=h,m={t:18,r:8,b:28,l:8};
+  const hi=Math.max(0,...values),lo=Math.min(0,...values);const lo2=lo<0?lo*1.15:lo,hi2=hi*1.15||1;
+  const y=v=>m.t+(hi2-v)*(H-m.t-m.b)/(hi2-lo2);const n=values.length,bw=(W_-m.l-m.r)/n;
+  const svg=el("svg",{viewBox:`0 0 ${W_} ${H}`,role:"img"});
+  el("line",{x1:m.l,x2:W_-m.r,y1:y(0),y2:y(0),stroke:"var(--muted)","stroke-width":1},svg);
+  const tip=document.createElement("div");tip.className="tip";tip.hidden=true;
+  values.forEach((v,i)=>{const x0=m.l+i*bw+bw*.18,w=bw*.64,y0=y(Math.max(v,0)),hh=Math.max(1,Math.abs(y(v)-y(0)));
+    const r=el("rect",{x:x0,y:y0,width:w,height:hh,rx:4,fill:v<0?(neg||"var(--s2)"):(color||"var(--s1)")},svg);
+    const t=el("text",{x:x0+w/2,y:v<0?y(v)+13:y0-5,"font-size":11.5,fill:"var(--ink)","text-anchor":"middle","font-family":"IBM Plex Mono, monospace"},svg);t.textContent=fmt(v);
+    const l=el("text",{x:x0+w/2,y:H-8,"font-size":11.5,fill:"var(--muted)","text-anchor":"middle"},svg);l.textContent=labels[i];
+    const hit=el("rect",{x:m.l+i*bw,y:m.t,width:bw,height:H-m.t-m.b,fill:"transparent"},svg);
+    hit.addEventListener("pointerenter",()=>{tip.innerHTML=`<div class="d">${labels[i]}</div><b>${fmt(v)}</b>${tipExtra?tipExtra(i):""}`;tip.hidden=false;const R=svg.getBoundingClientRect();tip.style.left=Math.min((m.l+i*bw)*R.width/W_,R.width-tip.offsetWidth)+"px";tip.style.top="0px"});
+    hit.addEventListener("pointerleave",()=>tip.hidden=true)});
+  host.appendChild(svg);host.appendChild(tip);
+}
+barChart(document.getElementById("c-rev"),{labels:HALF.map(r=>r[0]),values:HALF.map(r=>r[1]),fmt:v=>fmtN(v,0),h:200});
+barChart(document.getElementById("c-margin"),{labels:MARGIN.map(r=>r[0]),values:MARGIN.map(r=>r[1]),fmt:v=>fmtN(v,1)+" %",h:200});
+barChart(document.getElementById("c-seas"),{labels:MON,values:SEAS,fmt:v=>(v>0?"+":"")+fmtN(v,1),h:220,tipExtra:i=>`<div>${SEASHIT[i]} % der Jahre positiv</div>`});
+const BANDS=[{"from": 280, "to": 292, "type": "res"}, {"from": 270, "to": 275, "type": "res"}, {"from": 245, "to": 255, "type": "sup"}, {"from": 236, "to": 240, "type": "sup"}], REFS=[{"v": 267, "label": "Trigger 267"}];
+const wd=W.map(r=>r[0]);
+lineChart(document.getElementById("c-week"),{dates:wd,series:[{name:"Kurs",values:W.map(r=>r[1]),color:"var(--s1)",w:2.5},{name:"EMA 50",values:W.map(r=>r[2]),color:"var(--s2)"},{name:"EMA 200",values:W.map(r=>r[3]),color:"var(--s3)"}],bands:BANDS,yFmt:v=>fmtN(v,0),h:320});
+lineChart(document.getElementById("c-adw"),{dates:wd,series:[{name:"A/D Woche",values:W.map(r=>r[5]),color:"var(--s1)"}],yFmt:v=>fmtN(v,0),h:220,zero:true});
+lineChart(document.getElementById("c-rsiw"),{dates:wd,series:[{name:"RSI Woche",values:W.map(r=>r[4]),color:"var(--s1)"}],yFmt:v=>fmtN(v,0),h:220,refs:[{v:70,label:"70 überkauft"},{v:30,label:"30 überverkauft"}],pad:[10,90]});
+const dd=DD.map(r=>r[0]);
+lineChart(document.getElementById("c-day"),{dates:dd,series:[{name:"Kurs",values:DD.map(r=>r[1]),color:"var(--s1)",w:2.5},{name:"EMA 50",values:DD.map(r=>r[2]),color:"var(--s2)"},{name:"EMA 200",values:DD.map(r=>r[3]),color:"var(--s3)"}],bands:BANDS,refs:REFS,yFmt:v=>fmtN(v,0),h:260});
+lineChart(document.getElementById("c-add"),{dates:dd,series:[{name:"A/D Tag",values:DD.map(r=>r[4]),color:"var(--s1)"}],yFmt:v=>fmtN(v,0),h:260,zero:true});
+</script>

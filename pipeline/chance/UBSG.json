@@ -1,0 +1,46 @@
+{
+ "ticker": "UBSG",
+ "sorgen": [
+  "Neue Kapitalregeln: Der Ständerat (23.9.2026, 29 zu 16 Stimmen) und knapp die Nationalratskommission WAK-N (24.11.2026, 13 zu 12) wollen, dass UBS ihre Auslandstöchter zu 90 % mit hartem Eigenkapital unterlegt statt heute 45 %. Laut UBS braucht sie dafür rund 16 Mrd. $ zusätzliches Kapital, plus 2 Mrd. $ aus früheren Verordnungsänderungen.",
+  "Mehr Kapital heisst: weniger Geld für Rückkäufe und Dividenden und eine tiefere Rendite auf das Eigenkapital. UBS sagt selbst, Tempo und Höhe der Rückkäufe hängen vom Parlament ab.",
+  "Das Wachstum der Kerngeschäfte war im 3. Quartal 2026 mit +3 % schwach, der Reingewinn (2.69 Mrd. $) lag knapp unter der Erwartung (2.71 Mrd. $). Für das 4. Quartal erwartet UBS saisonal weniger Geschäft.",
+  "Neue US-Altlast: Ein Senatsausschuss erhöht den Druck auf UBS wegen alter Nazi-Konten aus der Credit Suisse (WSJ, 2.12.2026)."
+ ],
+ "sorgen_art": "gemischt",
+ "sorgen_art_text": "Das Geschäft läuft gut (Neugeld 55 Mrd. $ im Quartal, Gewinn pro Aktie +36 % in 12 Monaten), aber die Kapitalregeln sind ein echtes, dauerhaftes Problem für die Rendite der Aktionäre, nur ihre Höhe ist noch offen.",
+ "aufloeser": [
+  {"was": "Der Nationalrat mildert die 90 % ab (die starke Minderheit wollte 80 %) oder schreibt die schonendere Equity-Methode für die Bewertung der Töchter ins Gesetz", "wann": "Nationalrat 16.12.2026, Differenzen allenfalls März 2027"},
+  {"was": "UBS nennt bei den Jahreszahlen konkrete Rückkäufe für 2027 (finews rechnet mit einer ersten Tranche von rund 3.5 Mrd. $) und eine höhere Dividende", "wann": "Zahlen 3.2.2027"},
+  {"was": "Lange Übergangsfristen: Bis UBS die neuen Regeln erfüllen muss, könnten laut SRF Monate bis Jahre vergehen. Ein Referendum der SP ist möglich, falls das Parlament die Regeln abschwächt", "wann": "2027 bis 2030 (unsicher)"}
+ ],
+ "schub_stufe": "mittel",
+ "schub_treiber": [
+  {"titel": "Ende der CS-Integration", "text": "Bis Ende 2026 erwartet UBS 13.7 Mrd. $ Kosteneinsparungen brutto, rund 90 % der alten CS-Programme sind schon abgeschaltet. Ab 2027 fallen die Integrationskosten (im 4. Quartal 2026 noch rund 1.1 Mrd. $) weg. Das hebt den ausgewiesenen Gewinn, auch ohne mehr Umsatz.", "wann": "2027"},
+  {"titel": "Vermögensverwaltung in den USA und Asien", "text": "Im 3. Quartal flossen 55.1 Mrd. $ Neugeld zu (4.5 % pro Jahr), vor allem aus Asien und Amerika. In Amerika stieg der Vorsteuergewinn um 28 %, die Marge auf 16 %. Dort ist noch viel Luft gegenüber US-Konkurrenten.", "wann": "2026–2028"},
+  {"titel": "Höhere Gewinnziele bis 2028", "text": "UBS hat im Februar 2026 Ziele für 2028 gesetzt. Analysten erwarten für die nächsten 3 Jahre rund 21 % Gewinnwachstum pro Jahr (StockAnalysis). Das hängt aber stark davon ab, wie viel Kapital die neuen Regeln binden.", "wann": "2027–2028"}
+ ],
+ "schub_beweis": "In den Zahlen vom 3.2.2027: Rendite auf das harte Kernkapital (RoCET1) bei oder über 15 %, Kosten-Ertrags-Verhältnis klar unter 70 % und weiter Neugeld über 4 % pro Jahr.",
+ "szenario": "Wie bei Banken nach einer grossen Übernahme: Sind die Altlasten weg und die Regeln klar, kann der Markt UBS wieder wie eine reine Vermögensverwalterin bewerten, mit steigenden Rückkäufen und Dividenden. Das grösste Risiko: Das Parlament bleibt bei 90 % oder mehr, UBS muss jahrelang Kapital aufbauen und die Rendite bleibt unter den Zielen.",
+ "quellen": [
+  {"titel": "finews: UBS Q3 2026", "url": "https://www.finews.com/news/english-news/74187-ubs-q3-results-integration-cs-switzerland-gwm-investmentbanking-switzerland"},
+  {"titel": "FX News Group: UBS Q3 2026 Ergebnisse", "url": "https://fxnewsgroup.com/forex-news/institutional/ubs-group-registers-rise-in-profit-in-q3-2026/"},
+  {"titel": "SRF: Was der Ständerats-Entscheid bedeutet", "url": "https://www.srf.ch/news/wirtschaft/90-prozent-eigenkapital-was-der-staenderats-entscheid-fuer-die-ubs-bedeutet"},
+  {"titel": "watson/SDA: Kommission bestätigt 90 %", "url": "https://www.watson.ch/schweiz/banken/749342716-kommission-bestaetigt-bei-lex-ubs-eigenkapital-von-90-prozent"},
+  {"titel": "finews: Nationalrat am 16. Dezember", "url": "https://www.finews.ch/news/banken/74647-wirtschaftskommission-des-nationalrats-eigenkapitalunterlegung-ubs-beteiligungen-90-prozent-staenderat"}
+ ],
+ "ereignis": {
+  "titel": "Nationalrat zu den UBS-Kapitalregeln am 16.12.2026",
+  "art": "offen",
+  "termine": [
+   {"was": "Nationalrat berät die Kapitalregeln", "wann": "16.12.2026"},
+   {"was": "Zahlen 4. Quartal und Rückkaufpläne 2027", "wann": "3.2.2027, vor Börsenbeginn"},
+   {"was": "Generalversammlung, Dividende", "wann": "8.4.2027"}
+  ],
+  "text": "Die 90 % sind seit dem Ständerat im September bekannt und zum grossen Teil im Kurs: Die Aktie fiel vom Hoch 45.04 CHF auf 36.66 CHF. Folgt der Nationalrat am 16.12. einfach der Kommission, ist die Unsicherheit kleiner, aber nicht weg (Referendum möglich). Dann ist eine Erleichterung möglich (Buy the Dip), weil das Schlimmste bekannt ist. Wählt der Nationalrat 80 % oder die Equity-Methode, kann der Kurs schnell steigen. Stimmt er für 100 % wie der Bundesrat, droht ein weiterer Rückschlag. Im November bewegte sich die Aktie an Nachrichtentagen um 3 bis 5 % (4.11. +4.6 %, 17.11. −3.3 %).",
+  "vorgehen": [
+   {"titel": "Abwarten", "text": "Bis der Entscheid am 16.12. da ist und ein Tagesschluss über 39.6 CHF die Wende anzeigt. Sicherer, aber teurer."},
+   {"titel": "Kauf im Doppelboden", "text": "In Kaufzone 1 (36.6 bis 37.8 CHF) mit klarer Regel: Schliesst eine Woche unter 36.4 CHF, ist die Idee falsch. Nächste Haltestelle wäre dann 34.3 bis 36.3 CHF (Tiefs vom Mai und Juni 2026)."},
+   {"titel": "In Tranchen", "text": "Ein Teil vor dem 16.12., ein Teil nach dem Entscheid und der Rest nach den Zahlen am 3.2.2027, wenn die Rückkäufe für 2027 bekannt sind."}
+  ]
+ }
+}

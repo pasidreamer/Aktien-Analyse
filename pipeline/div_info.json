@@ -1016,5 +1016,53 @@
   "system": "Schweizer System: eine Dividende pro Jahr in Franken, beschlossen an der Generalversammlung im März und wenige Tage später ausbezahlt. ABB schüttet rund 43 % des Gewinns aus und erhöht die Dividende jedes Jahr leicht (2021: 0.80 CHF, 2026: 0.94 CHF).",
   "form": "Bar in Franken aufs Konto. Auf Schweizer Dividenden werden 35 % Verrechnungssteuer abgezogen, die du als Person mit Wohnsitz in der Schweiz mit der Steuererklärung zurückbekommst. Ob ein Teil aus Kapitaleinlagereserven (ohne Verrechnungssteuer) kommt, ist nicht bestätigt: in der Einladung zur Generalversammlung prüfen.",
   "serie": "Seit 2021 jedes Jahr erhöht (0.80, 0.82, 0.84, 0.87, 0.90, 0.94 CHF)."
+ },
+ "SIE": {
+  "pro_jahr": 1,
+  "rhythmus": "jährlich",
+  "ex_monate": [
+   2
+  ],
+  "zahl_monate": [
+   2
+  ],
+  "zahl_text": "Mitte Februar, wenige Tage nach der Hauptversammlung (für 2027 geplant am 11.2.2027, noch nicht bestätigt; Ex-Tag ist in Deutschland der Handelstag nach der Hauptversammlung)",
+  "abstand_tage": 3,
+  "betrag": 5.5,
+  "system": "Deutsches System: eine Dividende pro Jahr für das Geschäftsjahr bis September, beschlossen an der Hauptversammlung im Februar und wenige Tage später ausbezahlt. Siemens verfolgt eine progressive Dividendenpolitik: Die Dividende soll jedes Jahr gleich bleiben oder steigen und laut Firma auch nach der Healthineers-Abspaltung weiter so gehandhabt werden (4.25 € für 2022, 4.70 €, 5.20 €, 5.35 €, Vorschlag 5.50 € für 2026). Ausschüttung rund 49 % des Gewinns.",
+  "form": "Bar in Euro aufs Konto. Deutschland zieht 26.375 % Quellensteuer ab. 15 % kannst du über die Schweizer Steuererklärung anrechnen lassen (Formular DA-1), die restlichen 11.375 % musst du in Deutschland zurückfordern (Bundeszentralamt für Steuern, innert rund 3 Jahren). Lohnt sich erst bei grösseren Beträgen."
+ },
+ "RIO": {
+  "pro_jahr": 2,
+  "rhythmus": "halbjährlich",
+  "ex_monate": [
+   3,
+   8
+  ],
+  "zahl_monate": [
+   4,
+   9
+  ],
+  "zahl_text": "Schlussdividende: Ex-Tag ADR Anfang März, Zahltag Mitte April (2026: 6.3. und 16.4.). Zwischendividende: Ex-Tag ADR Mitte August, Zahltag Ende September (2026: 14.8. und 24.9.). Termine 2027 noch nicht veröffentlicht.",
+  "abstand_tage": 41,
+  "betrag": 2.11,
+  "system": "Britisch-australisches System: zwei Dividenden pro Jahr, die Höhe richtet sich nach dem bereinigten Gewinn. Rio zahlt über das Jahr rund 60 % aus (Zwischendividende 2026: 50 %), darum schwankt die Dividende mit den Rohstoffpreisen. 2026: Schlussdividende 2025 2.54 $ (Ex-Tag 6.3.), Zwischendividende 2026 2.11 $ (+43 %, Ex-Tag 14.8.). 2022 wurde sie um 37 % gekürzt.",
+  "form": "Bar in US-Dollar aufs Konto (ADR, ausbezahlt über die Depotbank JPMorgan, kleine ADR-Gebühren möglich: StockAnalysis zeigt für August 2026 2.09 $ statt 2.11 $). Grossbritannien zieht auf Dividenden keine Quellensteuer ab. In der Schweiz versteuerst du die Dividende normal als Einkommen. Anders bei Rio Tinto Limited in Australien (ASX: RIO): Dort kann australische Quellensteuer anfallen."
+ },
+ "UBSG": {
+  "pro_jahr": 1,
+  "rhythmus": "jährlich",
+  "ex_monate": [
+   4
+  ],
+  "zahl_monate": [
+   4
+  ],
+  "zahl_text": "Mitte April, wenige Tage nach der Generalversammlung (2026: GV 15.4., Ex-Tag 21.4., Zahltag 23.4.; 2027: GV 8.4., Ex-Tag voraussichtlich 14.4., Zahltag voraussichtlich 16.4.)",
+  "abstand_tage": 2,
+  "betrag": 0.857,
+  "system": "Schweizer System: eine Dividende pro Jahr, beschlossen an der Generalversammlung im April. UBS legt sie in US-Dollar fest (für 2025: 1.10 $, +22 %) und zahlt an der SIX in Franken, umgerechnet zum Kurs vom Tag vor dem Ex-Tag (2026: 0.857 CHF). Für 2026 stellt UBS eine Erhöhung im mittleren Zehnerprozentbereich zurück. Seit 2020 jedes Jahr erhöht (0.37 → 0.50 → 0.55 → 0.70 → 0.90 → 1.10 $).",
+  "form": "Bar in Franken aufs Konto. Die Hälfte stammt aus Kapitaleinlagereserven: ohne Verrechnungssteuer und für Privatpersonen in der Regel einkommenssteuerfrei. Auf die andere Hälfte zieht die Bank 35 % Verrechnungssteuer ab, die du als Person mit Wohnsitz in der Schweiz mit der Steuererklärung zurückbekommst. Steigt der Franken gegenüber dem Dollar, bekommst du etwas weniger Franken.",
+  "serie": "5 Erhöhungen in Folge seit 2020 (für 2020 halbiert)."
  }
 }

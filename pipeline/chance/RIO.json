@@ -1,0 +1,102 @@
+{
+ "ticker": "RIO",
+ "stand": "2026-12-02",
+ "sorgen": [
+  "Der Eisenerzpreis fiel von rund 112 $ pro Tonne (Mitte Mai 2026) auf rund 90 $ (22.10.2026), ein Dreijahrestief. Eisenerz bringt fast die Hälfte des Umsatzes (30.5 von 61.8 Mrd. $ in 12 Monaten).",
+  "China drückt aktiv auf die Preise: Die staatliche Einkaufsgesellschaft China Mineral Resources Group (CMRG) weist Stahlwerke an, weniger Erz von den grossen Minenfirmen abzunehmen, bis tiefere Preise vereinbart sind.",
+  "Im November 2026 verkauften Fonds breit Minenaktien (am 18.11. RIO −4.4 %, Branche −4.0 %). Dazu kommen hohe Investitionen von rund 13.5 Mrd. $ pro Jahr (Simandou, Kupfer, Lithium) und 250 Mio. $ für alte Schäden der Panguna-Mine (16.11.2026).",
+  "Seit dem Abbruch der Glencore-Gespräche (5.2.2026) fehlt ein grosser Schritt beim Kupfer. Rio bleibt stark vom Eisenerz und damit von China abhängig."
+ ],
+ "sorgen_art": "gemischt",
+ "sorgen_art_text": "Der tiefere Eisenerzpreis ist echt und trifft den Gewinn direkt, er ist aber Teil des normalen Rohstoffzyklus, während Produktion, Projekte und Bilanz laut Firma nach Plan laufen (Eisenerzverkäufe Q3 +3 %, Kupfer Oyu Tolgoi +27 %).",
+ "aufloeser": [
+  {
+   "was": "Der Eisenerzpreis stabilisiert sich über 90 $ pro Tonne, und China einigt sich mit den grossen Minenfirmen auf Lieferverträge",
+   "wann": "laufend, Winter 2026/27"
+  },
+  {
+   "was": "Produktionsbericht 4. Quartal zeigt Eisenerzverkäufe in der Prognose (343 bis 366 Mio. Tonnen) und weiteres Kupferwachstum",
+   "wann": "voraussichtlich Januar 2027 (2026: 21.1.)"
+  },
+  {
+   "was": "Jahreszahlen 2026 mit Schlussdividende und Ausblick 2027, Fortschritt beim Verkauf von Randgeschäften (Ziel rund 5 Mrd. $ bis Ende 2026, über 2 Mrd. $ schon angekündigt)",
+   "wann": "voraussichtlich Februar 2027 (2026: 19.2.)"
+  }
+ ],
+ "schub_stufe": "mittel",
+ "schub_treiber": [
+  {
+   "titel": "Simandou (Eisenerz aus Guinea)",
+   "text": "Sehr hochwertiges Erz, erste Verkäufe im April 2026. Im 3. Quartal lief die Mine mit rund 10 Mio. Tonnen pro Jahr (100 %), Ziel sind 60 Mio. Tonnen im 2. Halbjahr 2028. Hochwertiges Erz erzielt bessere Preise, aber es erhöht auch das Angebot in einem schwachen Markt.",
+   "wann": "2027–2028"
+  },
+  {
+   "titel": "Kupfer aus Oyu Tolgoi und Resolution",
+   "text": "Oyu Tolgoi (Mongolei) produzierte in 9 Monaten 29 % mehr Kupfer und lief im 3. Quartal mit rund 450'000 Tonnen pro Jahr. Konzernprognose Kupfer 2026: 800'000 bis 870'000 Tonnen. Resolution Copper (Arizona) ist nach dem Landtausch im März 2026 einen Schritt weiter, Produktion aber erst in vielen Jahren.",
+   "wann": "2026–2030"
+  },
+  {
+   "titel": "Lithium",
+   "text": "Seit dem Arcadium-Kauf baut Rio Lithium aus: Produktion in 9 Monaten +33 %, Ziel rund 200'000 Tonnen Lithiumcarbonat-Äquivalent Kapazität bis 2028 (2026: 61'000 bis 64'000 Tonnen). Der Lithiumpreis ist aber unsicher.",
+   "wann": "2027–2028"
+  },
+  {
+   "titel": "Kosten und Kapitalfreisetzung",
+   "text": "Sparprogramm mit 1.8 Mrd. $ pro Jahr bis Ende 2026 und 5 bis 10 Mrd. $ aus Verkäufen von Randgeschäften. Laut UBS strebt Rio bis 2030 40 bis 50 % mehr EBITDA und rund 3 % Mengenwachstum pro Jahr an.",
+   "wann": "bis 2030"
+  }
+ ],
+ "schub_beweis": "In den Jahreszahlen im Februar 2027: Anteil von Kupfer, Aluminium und Lithium am bereinigten EBITDA bleibt über 50 % (1. Halbjahr 2026: über 50 %) und Simandou liefert die angekündigten 5 bis 10 Mio. Tonnen.",
+ "szenario": "Chancen-Szenario: Der Eisenerzpreis findet einen Boden, während Kupfer und Simandou wachsen. Dann verdient Rio mehr aus weniger China-abhängigen Rohstoffen, und die Aktie wird ähnlich wie im ersten Halbjahr 2026 neu bewertet (Allzeithoch 112.58 $). Grösstes Risiko: China kauft länger weniger Erz, der Preis fällt unter 90 $, Gewinn und Dividende sinken wie 2022 und 2023 (Gewinn pro Aktie 2022 −41 %).",
+ "ereignis": {
+  "titel": "Eisenerz-Ausverkauf und Jahreszahlen im Februar",
+  "art": "buy_the_dip",
+  "termine": [
+   {
+    "was": "Produktionsbericht 4. Quartal",
+    "wann": "voraussichtlich Januar 2027"
+   },
+   {
+    "was": "Jahreszahlen 2026 und Schlussdividende",
+    "wann": "voraussichtlich Februar 2027"
+   }
+  ],
+  "text": "Die Aktie fiel vom Allzeithoch 112.58 $ (13.5.2026) bis 72.13 $ (25.11.2026), rund 36 %. Die Firma selbst lieferte im gleichen Zeitraum gute Zahlen. Gefallen ist vor allem der Eisenerzpreis. Das ist eine typische Buy-the-Dip-Lage, aber mit einem Haken: Bei Rohstofffirmen kann der Preis länger tief bleiben, und dann sinken Gewinn und Dividende wirklich. Am Tag der Jahreszahlen bewegt sich der Kurs oft stark, weil dann die Schlussdividende bekannt wird. Fällt sie wegen tieferer Preise kleiner aus, kann das kurzfristig enttäuschen.",
+  "vorgehen": [
+   {
+    "titel": "Abwarten",
+    "text": "Bis ein Tagesschluss über 87 $ (Hoch vom 9.11.) die Abwärtsstruktur bricht. Sicherer, aber rund 10 % teurer als heute."
+   },
+   {
+    "titel": "Kauf in Kaufzone 1",
+    "text": "Zwischen 72 und 75.7 $ (Tief vom 25.11., altes Hoch vom Oktober 2025, Wochen-EMA 200), mit klarer Regel: Schliesst eine Woche unter 71.5 $, ist die Idee falsch und du steigst aus. Nächste Haltestelle wäre dann 62.8 bis 64.8 $ (Hochs von 2025)."
+   },
+   {
+    "titel": "In Tranchen",
+    "text": "Zum Beispiel ein Drittel in Kaufzone 1, ein Drittel nach dem Produktionsbericht im Januar und ein Drittel nach den Jahreszahlen im Februar oder nach einem Tagesschluss über 87 $."
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "titel": "Rio Tinto: Halbjahreszahlen 2026 (29.7.2026)",
+   "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-step-change-in-performance-delivering-higher-shareholder-returns"
+  },
+  {
+   "titel": "Rio Tinto: Produktion 3. Quartal 2026 (14.10.2026)",
+   "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-releases-third-quarter-2026-production-results"
+  },
+  {
+   "titel": "Motley Fool: Why have Rio Tinto shares lost 23% since June? (22.10.2026)",
+   "url": "https://www.fool.com.au/2026/10/22/why-have-rio-tinto-shares-lost-23-since-june/"
+  },
+  {
+   "titel": "Market Index: Rio Tinto and Glencore walk away (6.2.2026)",
+   "url": "https://www.marketindex.com.au/news/rio-tinto-and-glencore-walk-away-why-glen-tinto-failed-for-a-fourth-time"
+  },
+  {
+   "titel": "Yahoo Finance: UBS zu Rio Tinto nach Glencore",
+   "url": "https://finance.yahoo.com/news/rio-tinto-now-expected-refocus-133300815.html"
+  }
+ ]
+}
