@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-02",
+ "ticker": "MRVL",
+ "name": "Marvell",
+ "thema": "Quartalszahlen",
+ "stand": "01.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "MARVELL · QUARTALSZAHLEN",
+   "titel": "Plus 52 % Umsatz, Aktie halbiert: Was ist los?",
+   "text": "Marvell setzt im Quartal 3.16 Mrd. $ um, so viel wie noch nie. Vor den Zahlen stieg die Aktie am Dienstag um 6.03 % auf 153.67 $. Nachbörslich gab sie rund 5 % nach.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "153.67 $"
+    },
+    {
+     "label": "UNTER DEM REKORD",
+     "wert": "−51.4 %",
+     "ton": "rot"
+    },
+    {
+     "label": "UMSATZ",
+     "wert": "+52 %",
+     "ton": "gruen"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Chips für KI-Rechenzentren",
+   "text": "Marvell entwickelt Chips, die Daten in Rechenzentren schnell verschieben. Dazu baut die Firma Spezialchips für grosse Cloud-Firmen. Im November kündigte Marvell an, den Optik-Hersteller Lumentum zu kaufen, bezahlt nur mit eigenen Aktien.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Santa Clara, USA"
+    },
+    {
+     "label": "Mitarbeitende",
+     "wert": "rund 7'500"
+    },
+    {
+     "label": "Anteil Rechenzentren",
+     "wert": "84 % vom Umsatz"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Rekord beim Umsatz",
+   "quelle": "Quelle: Marvell Q3 GJ 2027, 01.12.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "3.16 Mrd. $ in drei Monaten",
+     "wert": "+52 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Rechenzentren",
+     "sub": "2.65 Mrd. $ im Quartal",
+     "wert": "+75 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn je Aktie",
+     "sub": "bereinigt, nach Regeln 0.75 $",
+     "wert": "1.11 $",
+     "ton": ""
+    },
+    {
+     "k": "Ausblick",
+     "sub": "3.9 Mrd. $ Umsatz im 4. Quartal",
+     "wert": "+24 %",
+     "ton": "gruen"
+    }
+   ],
+   "erklaerung": "Bereinigt heisst: ohne Sonderkosten wie Übernahmen und Aktien für Mitarbeitende. Die +24 % beim Ausblick sind der Vergleich mit dem dritten Quartal."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Starkes Wachstum, dünne Rendite",
+   "name": "Qualität",
+   "wert": 48,
+   "punkte": [
+    "52.8 % Bruttomarge: Von 100 $ Umsatz bleiben nach den Herstellkosten 52.80 $.",
+    "Auf das eingesetzte Kapital verdient Marvell nur 7.4 % im Jahr. Das ist wenig.",
+    "Der Kauf von Lumentum wird mit neuen Aktien bezahlt. Die bisherigen Aktionäre besitzen danach rund 67 % der Firma."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Fehlausbruch unter das Tief?",
+   "name": "Timing",
+   "wert": 59,
+   "punkte": [
+    "Seit dem Rekordschluss im Juni bei 316.43 $ zeigt der Trend abwärts. Ende Oktober brach das Tief vom August bei 200.62 $.",
+    "Am 20. November schloss die Aktie bei 122.28 $, unter dem Tief von Anfang November.",
+    "Eine Woche später stand sie wieder über 132.54 $. Seit dem 20. November sind es plus 25.7 %."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief von Anfang November",
+   "text": "Eine Woche schloss darunter, die nächste wieder darüber. Hält das, war es ein Fehlausbruch.",
+   "marke_label": "TIEF ANFANG NOVEMBER",
+   "marke": "132.54 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Dann läuft der Abwärtstrend weiter. Haltestellen sind die Range von Dez. 2024 bis Jan. 2025 bei 111.90 $ bis 124.76 $, danach 102.77 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann kann ein Boden entstehen. Widerstand liegt bei 164.31 $ bis 176.89 $ (April bis Mai 2026), danach bei 200.62 $."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starkes Geschäft, teurer Deal",
+   "absaetze": [
+    "Das Geschäft mit Rechenzentren wächst um 75 %. Die Börse schaut trotzdem vor allem auf den Kauf von Lumentum, der bis Ende 2027 abgeschlossen sein soll.",
+    "Im Chart beobachte ich die 132.54 $. Ein Wochenschluss über 164.31 $ wäre für mich ein erstes Zeichen, dass ein Boden entsteht."
+   ],
+   "frage": "Starke Zahlen oder zu teurer Kauf? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Marvell setzt im Quartal 52 % mehr um, die Aktie liegt aber 51.4 % unter dem Rekord vom Juni. Das Geschäft mit Rechenzentren wächst um 75 %, die Börse sorgt sich um den Kauf von Lumentum mit eigenen Aktien. Im Chart entscheidet jetzt das Tief von Anfang November bei 132.54 $.",
+ "hashtags": [
+  "#marvell",
+  "#aktien",
+  "#börse",
+  "#quartalszahlen",
+  "#mrvl"
+ ]
+}
