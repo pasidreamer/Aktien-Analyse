@@ -328,6 +328,14 @@
     "zeit": "2026-12-01T07:30:41+01:00",
     "hinweis": "trotz Fehlermeldung online: Instagram 17841471326098764/media_publish: 403 {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_u"
    }
+  },
+  "2026-12-02": {
+   "quelle": "karussell/2026-12-02",
+   "instagram": {
+    "id": "18116872082462083",
+    "zeit": "2026-12-02T07:30:33+01:00",
+    "hinweis": "trotz Fehlermeldung online: Instagram 17841471326098764/media_publish: 403 {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_u"
+   }
   }
  },
  "reserve_benutzt": []
