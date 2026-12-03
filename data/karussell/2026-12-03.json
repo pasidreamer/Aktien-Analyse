@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-03",
+ "ticker": "CRM",
+ "name": "Salesforce",
+ "thema": "Quartalszahlen",
+ "stand": "02.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "SALESFORCE · QUARTALSZAHLEN",
+   "titel": "Gewinn plus 27 %, Aktie rutscht ab: Warum?",
+   "text": "Salesforce meldet für das dritte Quartal 11.6 Mrd. $ Umsatz, einen Rekord. Die Aktie schloss am Mittwoch bei 192.37 $. Nachbörslich fiel sie um mehr als 10 %.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "192.37 $"
+    },
+    {
+     "label": "UNTER DEM HOCH",
+     "wert": "−28.5 %",
+     "ton": "rot"
+    },
+    {
+     "label": "GEWINN JE AKTIE",
+     "wert": "+27 %",
+     "ton": "gruen"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Software für den Kundenkontakt",
+   "text": "Firmen verwalten mit Salesforce ihre Kunden und ihren Verkauf, alles in der Cloud. Seit Ende 2025 gehört der Datenspezialist Informatica dazu. Mit Agentforce verkauft Salesforce KI-Agenten, die Aufgaben selbst erledigen.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "San Francisco, USA"
+    },
+    {
+     "label": "Gegründet",
+     "wert": "1999"
+    },
+    {
+     "label": "Umsatzziel 2026/27",
+     "wert": "rund 46.3 Mrd. $"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Mehr Gewinn, weniger Tempo",
+   "quelle": "Quelle: Salesforce Q3 GJ 2027, 02.12.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "11.6 Mrd. $, davon 0.47 Mrd. $ Informatica",
+     "wert": "+13 %",
+     "ton": ""
+    },
+    {
+     "k": "Gewinn je Aktie",
+     "sub": "bereinigt 4.14 $, nach Regeln 2.47 $",
+     "wert": "+27 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Free Cashflow",
+     "sub": "1.5 Mrd. $ im Quartal",
+     "wert": "−33 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Ausblick",
+     "sub": "4. Quartal: 12.14 bis 12.29 Mrd. $",
+     "wert": "+8 bis 10 %",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Bereinigt heisst: ohne Sonderkosten wie Übernahmen. Free Cashflow ist das Geld, das nach allen Investitionen übrig bleibt."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Hohe Margen, weniger Wachstum",
+   "name": "Qualität",
+   "wert": 66,
+   "punkte": [
+    "77.3 % Bruttomarge: Von 100 $ Umsatz bleiben nach den Herstellkosten 77.30 $.",
+    "Für 25 Mrd. $ hat Salesforce 133 Mio. eigene Aktien zurückgekauft. Das sind rund 14 % aller Aktien.",
+    "Ohne Informatica wuchs der Umsatz im Quartal nur um rund 8 %."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Unter das Tief von 2023",
+   "name": "Timing",
+   "wert": 31,
+   "punkte": [
+    "Vom Hoch Ende Dezember 2025 bei 269.11 $ fiel die Aktie bis Juni 2026 auf 146.32 $.",
+    "Diese Woche rutschte sie unter das Tief vom Oktober 2023 bei 193.68 $. Schliesst die Woche darunter, ist die Marke gebrochen.",
+    "Der Kurs liegt unter dem Schnitt der letzten 200 Wochen, der RSI im Wochenchart bei 44."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom März 2026",
+   "text": "Es ist die nächste grosse Unterstützung im Wochenchart. Sie liegt 15 % unter dem Schlusskurs vom Mittwoch.",
+   "marke_label": "TIEF MÄRZ 2026",
+   "marke": "163.52 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Dann rückt das Tief vom Juni 2026 bei 146.32 $ in den Blick."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann kann sich zwischen 163.52 $ und 193.68 $ eine Range bilden. Widerstand danach: 207.47 $ bis 224.38 $."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Viel Geld, wenig Schwung",
+   "absaetze": [
+    "Salesforce verdient mehr pro Aktie, auch weil weniger Aktien im Umlauf sind. Das Wachstum ohne Zukauf liegt bei rund 8 %, und der Ausblick wird schwächer.",
+    "Im Chart beobachte ich das Tief vom März bei 163.52 $. Ein Wochenschluss zurück über 193.68 $ wäre für mich ein erstes Zeichen von Stärke."
+   ],
+   "frage": "Günstige Qualität oder Wachstum am Ende? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Salesforce steigert den Gewinn je Aktie um 27 %, trotzdem fiel die Aktie nachbörslich um mehr als 10 %. Der Ausblick zeigt für das vierte Quartal nur noch 8 bis 10 % Wachstum, ohne den Zukauf Informatica waren es zuletzt rund 8 %. Im Chart entscheidet jetzt das Tief vom März bei 163.52 $.",
+ "hashtags": [
+  "#salesforce",
+  "#aktien",
+  "#börse",
+  "#quartalszahlen",
+  "#crm"
+ ]
+}
