@@ -23,15 +23,15 @@
    "fcf_ttm": 4.87,
    "umsatz_ttm": 7.61,
    "aktien_mio": [
-    371.6,
-    362.6,
-    347.8,
-    342.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 1.06,
    "schulden": 3.54,
    "cash": 2.49,
-   "boersenwert_chf": 115.6,
+   "boersenwert_chf": 115.8,
    "k": {
     "wachstum": 112.3,
     "steigende_jahre": 3,
@@ -39,7 +39,7 @@
     "marge": 64.1,
     "rendite": 3.59,
     "schulden_jahre": 0.22,
-    "aktien_pa": -2.73,
+    "aktien_pa": null,
     "rueckgabe": 63.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -57,10 +57,10 @@
     "marge": 20,
     "rendite": 8,
     "schulden": 18,
-    "verwendung": 14,
+    "verwendung": 6,
     "nachhaltig": 9
    },
-   "score": 89
+   "score": 81
   },
   "UBER": {
    "waehrung": "USD",
@@ -85,15 +85,15 @@
    "fcf_ttm": 10.42,
    "umsatz_ttm": 56.53,
    "aktien_mio": [
-    1974.9,
-    2091.8,
-    2150.5,
-    2119.7
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 4.45,
    "schulden": 12.08,
    "cash": 7.63,
-   "boersenwert_chf": 115.2,
+   "boersenwert_chf": 115.4,
    "k": {
     "wachstum": 192.5,
     "steigende_jahre": 3,
@@ -101,7 +101,7 @@
     "marge": 18.4,
     "rendite": 7.71,
     "schulden_jahre": 0.43,
-    "aktien_pa": 2.39,
+    "aktien_pa": null,
     "rueckgabe": 38.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -147,23 +147,23 @@
    "fcf_ttm": 2.32,
    "umsatz_ttm": 9.72,
    "aktien_mio": [
-    1937.8,
-    1902.8,
-    1876.7,
-    1843.5
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 7.14,
    "schulden": 7.27,
    "cash": 0.13,
-   "boersenwert_chf": 62.5,
+   "boersenwert_chf": 62.6,
    "k": {
     "wachstum": 5.6,
     "steigende_jahre": 3,
     "jahre_n": 3,
     "marge": 23.9,
-    "rendite": 4.1,
+    "rendite": 4.09,
     "schulden_jahre": 3.08,
-    "aktien_pa": -1.65,
+    "aktien_pa": null,
     "rueckgabe": 97.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -189,10 +189,10 @@
     "marge": 17,
     "rendite": 11,
     "schulden": 4,
-    "verwendung": 14,
+    "verwendung": 7,
     "nachhaltig": 10
    },
-   "score": 68
+   "score": 61
   },
   "GOOGL": {
    "waehrung": "USD",
@@ -217,15 +217,15 @@
    "fcf_ttm": 19.75,
    "umsatz_ttm": 471.1,
    "aktien_mio": [
-    13159.0,
-    12722.0,
-    12447.0,
-    12230.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": -67.55,
    "schulden": 59.29,
    "cash": 126.84,
-   "boersenwert_chf": 3005.7,
+   "boersenwert_chf": 3011.6,
    "k": {
     "wachstum": 6.9,
     "steigende_jahre": 3,
@@ -233,7 +233,7 @@
     "marge": 4.2,
     "rendite": 0.56,
     "schulden_jahre": 0,
-    "aktien_pa": -2.41,
+    "aktien_pa": null,
     "rueckgabe": 89.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -259,10 +259,10 @@
     "marge": 2,
     "rendite": 0,
     "schulden": 20,
-    "verwendung": 15,
+    "verwendung": 7,
     "nachhaltig": 7
    },
-   "score": 59
+   "score": 51
   },
   "MSFT": {
    "waehrung": "USD",
@@ -287,15 +287,15 @@
    "fcf_ttm": 59.96,
    "umsatz_ttm": 346.44,
    "aktien_mio": [
-    7472.0,
-    7469.0,
-    7465.0,
-    7453.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": -19.82,
    "schulden": 56.83,
    "cash": 76.65,
-   "boersenwert_chf": 2957.1,
+   "boersenwert_chf": 2963.5,
    "k": {
     "wachstum": 4.0,
     "steigende_jahre": 1,
@@ -303,7 +303,7 @@
     "marge": 17.3,
     "rendite": 1.73,
     "schulden_jahre": 0,
-    "aktien_pa": -0.08,
+    "aktien_pa": null,
     "rueckgabe": 63.0,
     "abbau": 5.0,
     "verlustjahre": 0,
@@ -329,10 +329,10 @@
     "marge": 14,
     "rendite": 2,
     "schulden": 20,
-    "verwendung": 9,
+    "verwendung": 6,
     "nachhaltig": 8
    },
-   "score": 61
+   "score": 58
   },
   "V": {
    "waehrung": "USD",
@@ -357,15 +357,15 @@
    "fcf_ttm": 22.06,
    "umsatz_ttm": 45.9,
    "aktien_mio": [
-    2507.0,
-    2400.3,
-    2192.5,
-    2105.6
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 7.99,
    "schulden": 22.07,
    "cash": 14.08,
-   "boersenwert_chf": 685.6,
+   "boersenwert_chf": 686.9,
    "k": {
     "wachstum": 3.8,
     "steigende_jahre": 2,
@@ -373,7 +373,7 @@
     "marge": 48.1,
     "rendite": 2.74,
     "schulden_jahre": 0.36,
-    "aktien_pa": -5.65,
+    "aktien_pa": null,
     "rueckgabe": 104.0,
     "abbau": 1.0,
     "verlustjahre": 0,
@@ -395,10 +395,10 @@
     "marge": 20,
     "rendite": 5,
     "schulden": 18,
-    "verwendung": 15,
+    "verwendung": 7,
     "nachhaltig": 10
    },
-   "score": 78
+   "score": 70
   },
   "COST": {
    "waehrung": "USD",
@@ -423,15 +423,15 @@
    "fcf_ttm": 9.38,
    "umsatz_ttm": 303.15,
    "aktien_mio": [
-    444.5,
-    444.8,
-    444.8,
+    null,
+    null,
+    null,
     null
    ],
    "netto_schulden": -12.72,
    "schulden": 8.58,
    "cash": 21.3,
-   "boersenwert_chf": 413.8,
+   "boersenwert_chf": 414.6,
    "k": {
     "wachstum": 11.6,
     "steigende_jahre": 2,
@@ -439,7 +439,7 @@
     "marge": 3.1,
     "rendite": 1.93,
     "schulden_jahre": 0,
-    "aktien_pa": 0.04,
+    "aktien_pa": null,
     "rueckgabe": 59.0,
     "abbau": 4.0,
     "verlustjahre": 0,
@@ -465,10 +465,10 @@
     "marge": 2,
     "rendite": 2,
     "schulden": 20,
-    "verwendung": 9,
+    "verwendung": 6,
     "nachhaltig": 9
    },
-   "score": 58
+   "score": 55
   },
   "NOW": {
    "waehrung": "USD",
@@ -493,15 +493,15 @@
    "fcf_ttm": 4.75,
    "umsatz_ttm": 15.43,
    "aktien_mio": [
-    1020.0,
-    1030.0,
-    1040.0,
-    1047.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": -3.88,
    "schulden": 2.4,
    "cash": 6.28,
-   "boersenwert_chf": 78.3,
+   "boersenwert_chf": 78.5,
    "k": {
     "wachstum": 27.8,
     "steigende_jahre": 3,
@@ -509,7 +509,7 @@
     "marge": 30.8,
     "rendite": 5.17,
     "schulden_jahre": 0,
-    "aktien_pa": 0.87,
+    "aktien_pa": null,
     "rueckgabe": 24.0,
     "abbau": 1.0,
     "verlustjahre": 0,
@@ -527,10 +527,10 @@
     "marge": 20,
     "rendite": 13,
     "schulden": 20,
-    "verwendung": 3,
+    "verwendung": 2,
     "nachhaltig": 4
    },
-   "score": 80
+   "score": 79
   },
   "SYK": {
    "waehrung": "USD",
@@ -555,15 +555,15 @@
    "fcf_ttm": 4.57,
    "umsatz_ttm": 26.3,
    "aktien_mio": [
-    382.2,
-    383.7,
-    385.6,
-    386.5
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 11.76,
    "schulden": 15.86,
    "cash": 4.1,
-   "boersenwert_chf": 102.3,
+   "boersenwert_chf": 102.5,
    "k": {
     "wachstum": 28.1,
     "steigende_jahre": 3,
@@ -571,7 +571,7 @@
     "marge": 17.4,
     "rendite": 3.81,
     "schulden_jahre": 2.57,
-    "aktien_pa": 0.37,
+    "aktien_pa": null,
     "rueckgabe": 36.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -593,10 +593,10 @@
     "marge": 14,
     "rendite": 8,
     "schulden": 8,
-    "verwendung": 3,
+    "verwendung": 2,
     "nachhaltig": 10
    },
-   "score": 63
+   "score": 62
   },
   "META": {
    "waehrung": "USD",
@@ -621,15 +621,15 @@
    "fcf_ttm": 28.65,
    "umsatz_ttm": 241.6,
    "aktien_mio": [
-    2702.0,
-    2629.0,
-    2614.0,
-    2574.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 2.31,
    "schulden": 83.9,
    "cash": 81.59,
-   "boersenwert_chf": 1353.1,
+   "boersenwert_chf": 1355.7,
    "k": {
     "wachstum": 33.7,
     "steigende_jahre": 2,
@@ -637,7 +637,7 @@
     "marge": 11.9,
     "rendite": 1.8,
     "schulden_jahre": 0.08,
-    "aktien_pa": -1.6,
+    "aktien_pa": null,
     "rueckgabe": 70.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -663,10 +663,10 @@
     "marge": 10,
     "rendite": 2,
     "schulden": 18,
-    "verwendung": 13,
+    "verwendung": 6,
     "nachhaltig": 7
    },
-   "score": 68
+   "score": 61
   },
   "KO": {
    "waehrung": "USD",
@@ -691,15 +691,15 @@
    "fcf_ttm": 14.28,
    "umsatz_ttm": 51.05,
    "aktien_mio": [
-    4350.0,
-    4339.0,
-    4320.0,
-    4313.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 29.69,
    "schulden": 45.49,
    "cash": 15.81,
-   "boersenwert_chf": 347.8,
+   "boersenwert_chf": 348.5,
    "k": {
     "wachstum": -17.8,
     "steigende_jahre": 2,
@@ -707,7 +707,7 @@
     "marge": 28.0,
     "rendite": 3.5,
     "schulden_jahre": 2.08,
-    "aktien_pa": -0.28,
+    "aktien_pa": null,
     "rueckgabe": 133.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -733,10 +733,10 @@
     "marge": 17,
     "rendite": 8,
     "schulden": 8,
-    "verwendung": 10,
+    "verwendung": 7,
     "nachhaltig": 9
    },
-   "score": 56
+   "score": 53
   },
   "CL": {
    "waehrung": "USD",
@@ -761,15 +761,15 @@
    "fcf_ttm": 3.79,
    "umsatz_ttm": 21.29,
    "aktien_mio": [
-    838.8,
-    829.2,
-    823.2,
-    811.1
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 7.27,
    "schulden": 8.55,
    "cash": 1.29,
-   "boersenwert_chf": 67.2,
+   "boersenwert_chf": 67.4,
    "k": {
     "wachstum": 25.0,
     "steigende_jahre": 3,
@@ -777,7 +777,7 @@
     "marge": 17.8,
     "rendite": 4.8,
     "schulden_jahre": 1.92,
-    "aktien_pa": -1.11,
+    "aktien_pa": null,
     "rueckgabe": 103.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -803,10 +803,10 @@
     "marge": 14,
     "rendite": 11,
     "schulden": 12,
-    "verwendung": 14,
+    "verwendung": 7,
     "nachhaltig": 10
    },
-   "score": 81
+   "score": 74
   },
   "PG": {
    "waehrung": "USD",
@@ -831,15 +831,15 @@
    "fcf_ttm": 15.34,
    "umsatz_ttm": 87.92,
    "aktien_mio": [
-    2483.9,
-    2471.9,
-    2454.4,
-    2422.5
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 25.08,
    "schulden": 35.03,
    "cash": 9.94,
-   "boersenwert_chf": 346.9,
+   "boersenwert_chf": 347.6,
    "k": {
     "wachstum": 3.2,
     "steigende_jahre": 2,
@@ -847,7 +847,7 @@
     "marge": 17.4,
     "rendite": 3.77,
     "schulden_jahre": 1.64,
-    "aktien_pa": -0.83,
+    "aktien_pa": null,
     "rueckgabe": 105.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -869,10 +869,10 @@
     "marge": 14,
     "rendite": 8,
     "schulden": 12,
-    "verwendung": 12,
+    "verwendung": 7,
     "nachhaltig": 10
    },
-   "score": 66
+   "score": 61
   },
   "PEP": {
    "waehrung": "USD",
@@ -897,15 +897,15 @@
    "fcf_ttm": 10.47,
    "umsatz_ttm": 98.24,
    "aktien_mio": [
-    1387.0,
-    1383.0,
-    1378.0,
-    1373.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 40.37,
    "schulden": 49.9,
    "cash": 9.53,
-   "boersenwert_chf": 162.6,
+   "boersenwert_chf": 162.9,
    "k": {
     "wachstum": 11.0,
     "steigende_jahre": 2,
@@ -913,7 +913,7 @@
     "marge": 10.7,
     "rendite": 5.49,
     "schulden_jahre": 3.86,
-    "aktien_pa": -0.34,
+    "aktien_pa": null,
     "rueckgabe": 113.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -939,10 +939,10 @@
     "marge": 10,
     "rendite": 13,
     "schulden": 4,
-    "verwendung": 12,
+    "verwendung": 7,
     "nachhaltig": 9
    },
-   "score": 64
+   "score": 59
   },
   "JNJ": {
    "waehrung": "USD",
@@ -967,15 +967,15 @@
    "fcf_ttm": 19.59,
    "umsatz_ttm": 99.33,
    "aktien_mio": [
-    2663.9,
-    2560.4,
-    2429.4,
-    2429.4
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 27.83,
    "schulden": 47.93,
    "cash": 20.1,
-   "boersenwert_chf": 542.6,
+   "boersenwert_chf": 543.7,
    "k": {
     "wachstum": 4.0,
     "steigende_jahre": 3,
@@ -983,7 +983,7 @@
     "marge": 19.7,
     "rendite": 3.08,
     "schulden_jahre": 1.42,
-    "aktien_pa": -3.02,
+    "aktien_pa": null,
     "rueckgabe": 93.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -1009,10 +1009,10 @@
     "marge": 14,
     "rendite": 8,
     "schulden": 12,
-    "verwendung": 15,
+    "verwendung": 7,
     "nachhaltig": 9
    },
-   "score": 70
+   "score": 62
   },
   "IBM": {
    "waehrung": "USD",
@@ -1037,15 +1037,15 @@
    "fcf_ttm": 14.02,
    "umsatz_ttm": 69.87,
    "aktien_mio": [
-    912.3,
-    922.1,
-    937.2,
-    948.7
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 50.19,
    "schulden": 64.61,
    "cash": 14.42,
-   "boersenwert_chf": 219.4,
+   "boersenwert_chf": 219.8,
    "k": {
     "wachstum": 10.6,
     "steigende_jahre": 1,
@@ -1053,7 +1053,7 @@
     "marge": 20.1,
     "rendite": 5.45,
     "schulden_jahre": 3.58,
-    "aktien_pa": 1.31,
+    "aktien_pa": null,
     "rueckgabe": 61.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -1107,15 +1107,15 @@
    "fcf_ttm": 0.32,
    "umsatz_ttm": 2.73,
    "aktien_mio": [
-    326.3,
-    333.7,
-    341.4,
-    348.4
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": -0.58,
    "schulden": 3.52,
    "cash": 4.1,
-   "boersenwert_chf": 112.1,
+   "boersenwert_chf": 112.3,
    "k": {
     "wachstum": null,
     "steigende_jahre": 3,
@@ -1123,7 +1123,7 @@
     "marge": 11.8,
     "rendite": 0.24,
     "schulden_jahre": 0,
-    "aktien_pa": 2.21,
+    "aktien_pa": null,
     "rueckgabe": 0.0,
     "abbau": 0.0,
     "verlustjahre": 1,
@@ -1181,13 +1181,13 @@
    "netto_schulden": 22.59,
    "schulden": 27.6,
    "cash": 5.01,
-   "boersenwert_chf": 121.3,
+   "boersenwert_chf": 123.6,
    "k": {
     "wachstum": 6.6,
     "steigende_jahre": 1,
     "jahre_n": 3,
     "marge": 13.9,
-    "rendite": 5.33,
+    "rendite": 5.23,
     "schulden_jahre": 3.22,
     "aktien_pa": null,
     "rueckgabe": 83.0,
@@ -1239,15 +1239,15 @@
    "fcf_ttm": 7.99,
    "umsatz_ttm": 92.38,
    "aktien_mio": [
-    631.0,
-    584.0,
-    568.0,
-    560.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 43.7,
    "schulden": 44.68,
    "cash": 0.98,
-   "boersenwert_chf": 113.8,
+   "boersenwert_chf": 114.1,
    "k": {
     "wachstum": 4.2,
     "steigende_jahre": 1,
@@ -1255,7 +1255,7 @@
     "marge": 8.6,
     "rendite": 5.98,
     "schulden_jahre": 5.47,
-    "aktien_pa": -3.9,
+    "aktien_pa": null,
     "rueckgabe": 122.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -1281,10 +1281,10 @@
     "marge": 5,
     "rendite": 13,
     "schulden": 0,
-    "verwendung": 15,
+    "verwendung": 7,
     "nachhaltig": 10
    },
-   "score": 51
+   "score": 43
   },
   "BN": {
    "waehrung": "EUR",
@@ -1317,13 +1317,13 @@
    "netto_schulden": 7.85,
    "schulden": 14.42,
    "cash": 6.57,
-   "boersenwert_chf": 40.3,
+   "boersenwert_chf": 41.0,
    "k": {
     "wachstum": 9.2,
     "steigende_jahre": 2,
     "jahre_n": 3,
     "marge": 8.8,
-    "rendite": 5.54,
+    "rendite": 5.45,
     "schulden_jahre": 3.24,
     "aktien_pa": null,
     "rueckgabe": 56.0,
@@ -1387,13 +1387,13 @@
    "netto_schulden": 51.92,
    "schulden": 57.85,
    "cash": 5.93,
-   "boersenwert_chf": 224.5,
+   "boersenwert_chf": 228.3,
    "k": {
     "wachstum": 18.9,
     "steigende_jahre": 3,
     "jahre_n": 3,
     "marge": 13.7,
-    "rendite": 5.41,
+    "rendite": 5.32,
     "schulden_jahre": 4.28,
     "aktien_pa": null,
     "rueckgabe": 109.0,
@@ -1449,15 +1449,15 @@
    "fcf_ttm": 3.3,
    "umsatz_ttm": 103.57,
    "aktien_mio": [
-    3475.0,
-    3482.8,
-    3216.0,
-    3751.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": -29.34,
    "schulden": 14.72,
    "cash": 44.06,
-   "boersenwert_chf": 1358.1,
+   "boersenwert_chf": 1360.8,
    "k": {
     "wachstum": -6.3,
     "steigende_jahre": 1,
@@ -1465,7 +1465,7 @@
     "marge": 3.2,
     "rendite": 0.21,
     "schulden_jahre": 0,
-    "aktien_pa": 2.58,
+    "aktien_pa": null,
     "rueckgabe": 0.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -1525,7 +1525,7 @@
     "steigende_jahre": 3,
     "jahre_n": 3,
     "marge": 29.5,
-    "rendite": 5.16,
+    "rendite": 5.14,
     "schulden_jahre": 0,
     "aktien_pa": null,
     "rueckgabe": 18.0,
@@ -1573,15 +1573,15 @@
    "fcf_ttm": 3.6,
    "umsatz_ttm": 11.58,
    "aktien_mio": [
-    362.0,
-    357.4,
-    362.0,
-    362.7
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": -5.93,
    "schulden": 0.0,
    "cash": 5.93,
-   "boersenwert_chf": 126.8,
+   "boersenwert_chf": 127.1,
    "k": {
     "wachstum": 37.5,
     "steigende_jahre": 2,
@@ -1589,7 +1589,7 @@
     "marge": 31.1,
     "rendite": 2.42,
     "schulden_jahre": 0,
-    "aktien_pa": 0.06,
+    "aktien_pa": null,
     "rueckgabe": 97.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -1607,10 +1607,10 @@
     "marge": 20,
     "rendite": 5,
     "schulden": 20,
-    "verwendung": 10,
+    "verwendung": 7,
     "nachhaltig": 6
    },
-   "score": 79
+   "score": 76
   },
   "BSX": {
    "waehrung": "USD",
@@ -1635,15 +1635,15 @@
    "fcf_ttm": 1.52,
    "umsatz_ttm": 21.07,
    "aktien_mio": [
-    1439.7,
-    1463.5,
-    1485.9,
-    1494.5
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 9.47,
    "schulden": 11.44,
    "cash": 1.97,
-   "boersenwert_chf": 55.7,
+   "boersenwert_chf": 55.9,
    "k": {
     "wachstum": 55.0,
     "steigende_jahre": 3,
@@ -1651,7 +1651,7 @@
     "marge": 7.2,
     "rendite": 2.32,
     "schulden_jahre": 6.25,
-    "aktien_pa": 1.25,
+    "aktien_pa": null,
     "rueckgabe": 1.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -1701,15 +1701,15 @@
    "fcf_ttm": 6.76,
    "umsatz_ttm": 48.23,
    "aktien_mio": [
-    1764.0,
-    1749.0,
-    1748.0,
-    1749.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 4.92,
    "schulden": 13.86,
    "cash": 8.94,
-   "boersenwert_chf": 151.1,
+   "boersenwert_chf": 151.4,
    "k": {
     "wachstum": -1.8,
     "steigende_jahre": 2,
@@ -1717,7 +1717,7 @@
     "marge": 14.0,
     "rendite": 3.81,
     "schulden_jahre": 0.73,
-    "aktien_pa": -0.28,
+    "aktien_pa": null,
     "rueckgabe": 83.0,
     "abbau": 19.0,
     "verlustjahre": 0,
@@ -1743,10 +1743,10 @@
     "marge": 10,
     "rendite": 8,
     "schulden": 16,
-    "verwendung": 10,
+    "verwendung": 7,
     "nachhaltig": 9
    },
-   "score": 57
+   "score": 54
   },
   "ABF": {
    "waehrung": "GBP",
@@ -1779,13 +1779,13 @@
    "netto_schulden": 2.84,
    "schulden": 3.85,
    "cash": 1.01,
-   "boersenwert_chf": 15.1,
+   "boersenwert_chf": 15.0,
    "k": {
     "wachstum": 28.6,
     "steigende_jahre": 2,
     "jahre_n": 3,
     "marge": 6.3,
-    "rendite": 9.08,
+    "rendite": 9.1,
     "schulden_jahre": 2.3,
     "aktien_pa": null,
     "rueckgabe": 87.0,
@@ -1837,15 +1837,15 @@
    "fcf_ttm": 3.66,
    "umsatz_ttm": 39.9,
    "aktien_mio": [
-    1384.9,
-    1369.9,
-    1346.9,
-    1297.9
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 19.68,
    "schulden": 21.8,
    "cash": 2.12,
-   "boersenwert_chf": 72.6,
+   "boersenwert_chf": 72.7,
    "k": {
     "wachstum": 2.5,
     "steigende_jahre": 1,
@@ -1853,7 +1853,7 @@
     "marge": 9.2,
     "rendite": 4.29,
     "schulden_jahre": 5.38,
-    "aktien_pa": -2.14,
+    "aktien_pa": null,
     "rueckgabe": 129.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -1875,10 +1875,10 @@
     "marge": 5,
     "rendite": 11,
     "schulden": 0,
-    "verwendung": 15,
+    "verwendung": 7,
     "nachhaltig": 10
    },
-   "score": 46
+   "score": 38
   },
   "GIS": {
    "waehrung": "USD",
@@ -1903,10 +1903,10 @@
    "fcf_ttm": 1.55,
    "umsatz_ttm": 18.3,
    "aktien_mio": [
-    601.2,
-    579.5,
-    557.5,
-    537.7
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 13.49,
    "schulden": 13.94,
@@ -1919,7 +1919,7 @@
     "marge": 8.5,
     "rendite": 8.69,
     "schulden_jahre": 8.72,
-    "aktien_pa": -3.65,
+    "aktien_pa": null,
     "rueckgabe": 122.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -1945,10 +1945,10 @@
     "marge": 5,
     "rendite": 15,
     "schulden": 0,
-    "verwendung": 15,
+    "verwendung": 7,
     "nachhaltig": 10
    },
-   "score": 47
+   "score": 39
   },
   "KHC": {
    "waehrung": "USD",
@@ -1973,10 +1973,10 @@
    "fcf_ttm": 3.53,
    "umsatz_ttm": 24.78,
    "aktien_mio": [
-    1235.0,
-    1235.0,
-    1215.0,
-    1187.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 17.54,
    "schulden": 21.22,
@@ -1989,7 +1989,7 @@
     "marge": 14.3,
     "rendite": 11.72,
     "schulden_jahre": 4.97,
-    "aktien_pa": -1.31,
+    "aktien_pa": null,
     "rueckgabe": 89.0,
     "abbau": 7.0,
     "verlustjahre": 0,
@@ -2015,10 +2015,10 @@
     "marge": 10,
     "rendite": 15,
     "schulden": 4,
-    "verwendung": 14,
+    "verwendung": 7,
     "nachhaltig": 7
    },
-   "score": 70
+   "score": 63
   },
   "RACE": {
    "waehrung": "EUR",
@@ -2043,15 +2043,15 @@
    "fcf_ttm": 1.36,
    "umsatz_ttm": 7.48,
    "aktien_mio": [
-    183.1,
-    181.5,
-    180.0,
-    178.3
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 1.41,
    "schulden": 2.88,
    "cash": 1.47,
-   "boersenwert_chf": 60.5,
+   "boersenwert_chf": 60.6,
    "k": {
     "wachstum": 32.9,
     "steigende_jahre": 3,
@@ -2059,7 +2059,7 @@
     "marge": 18.2,
     "rendite": 2.07,
     "schulden_jahre": 1.04,
-    "aktien_pa": -0.88,
+    "aktien_pa": null,
     "rueckgabe": 100.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -2085,10 +2085,10 @@
     "marge": 14,
     "rendite": 5,
     "schulden": 12,
-    "verwendung": 12,
+    "verwendung": 7,
     "nachhaltig": 9
    },
-   "score": 72
+   "score": 67
   },
   "ADBE": {
    "waehrung": "USD",
@@ -2113,15 +2113,15 @@
    "fcf_ttm": 10.59,
    "umsatz_ttm": 25.97,
    "aktien_mio": [
-    471.0,
-    459.0,
-    450.0,
-    427.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 0.05,
    "schulden": 6.65,
    "cash": 6.59,
-   "boersenwert_chf": 76.7,
+   "boersenwert_chf": 76.8,
    "k": {
     "wachstum": 10.0,
     "steigende_jahre": 2,
@@ -2129,7 +2129,7 @@
     "marge": 40.8,
     "rendite": 11.77,
     "schulden_jahre": 0.01,
-    "aktien_pa": -3.22,
+    "aktien_pa": null,
     "rueckgabe": 99.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -2151,10 +2151,10 @@
     "marge": 20,
     "rendite": 15,
     "schulden": 18,
-    "verwendung": 15,
+    "verwendung": 7,
     "nachhaltig": 8
    },
-   "score": 92
+   "score": 84
   },
   "MA": {
    "waehrung": "USD",
@@ -2179,15 +2179,15 @@
    "fcf_ttm": 15.43,
    "umsatz_ttm": 36.29,
    "aktien_mio": [
-    971.0,
-    946.0,
-    927.0,
-    906.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 8.1,
    "schulden": 19.0,
    "cash": 10.9,
-   "boersenwert_chf": 508.2,
+   "boersenwert_chf": 509.2,
    "k": {
     "wachstum": 17.6,
     "steigende_jahre": 3,
@@ -2195,7 +2195,7 @@
     "marge": 42.5,
     "rendite": 2.59,
     "schulden_jahre": 0.53,
-    "aktien_pa": -2.28,
+    "aktien_pa": null,
     "rueckgabe": 97.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -2221,10 +2221,10 @@
     "marge": 20,
     "rendite": 5,
     "schulden": 16,
-    "verwendung": 15,
+    "verwendung": 7,
     "nachhaltig": 10
    },
-   "score": 86
+   "score": 78
   },
   "BKNG": {
    "waehrung": "USD",
@@ -2249,15 +2249,15 @@
    "fcf_ttm": 9.24,
    "umsatz_ttm": 28.13,
    "aktien_mio": [
-    1001.3,
-    913.2,
-    851.6,
-    816.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 2.09,
    "schulden": 19.29,
    "cash": 17.2,
-   "boersenwert_chf": 100.5,
+   "boersenwert_chf": 100.7,
    "k": {
     "wachstum": 13.7,
     "steigende_jahre": 3,
@@ -2265,7 +2265,7 @@
     "marge": 32.8,
     "rendite": 7.83,
     "schulden_jahre": 0.23,
-    "aktien_pa": -6.59,
+    "aktien_pa": null,
     "rueckgabe": 107.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -2291,10 +2291,10 @@
     "marge": 20,
     "rendite": 15,
     "schulden": 18,
-    "verwendung": 15,
+    "verwendung": 7,
     "nachhaltig": 9
    },
-   "score": 95
+   "score": 87
   },
   "AMZN": {
    "waehrung": "USD",
@@ -2319,15 +2319,15 @@
    "fcf_ttm": -46.89,
    "umsatz_ttm": 797.46,
    "aktien_mio": [
-    10189.0,
-    10492.0,
-    10721.0,
-    10827.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 29.96,
    "schulden": 152.99,
    "cash": 123.03,
-   "boersenwert_chf": 2367.1,
+   "boersenwert_chf": 2371.7,
    "k": {
     "wachstum": null,
     "steigende_jahre": 2,
@@ -2335,7 +2335,7 @@
     "marge": -5.9,
     "rendite": -1.69,
     "schulden_jahre": null,
-    "aktien_pa": 2.05,
+    "aktien_pa": null,
     "rueckgabe": 8.0,
     "abbau": 3.0,
     "verlustjahre": 1,
@@ -2393,13 +2393,13 @@
    "netto_schulden": 67.04,
    "schulden": 88.35,
    "cash": 21.31,
-   "boersenwert_chf": 31.6,
+   "boersenwert_chf": 31.9,
    "k": {
     "wachstum": null,
     "steigende_jahre": 1,
     "jahre_n": 3,
     "marge": -3.2,
-    "rendite": -11.88,
+    "rendite": -11.77,
     "schulden_jahre": null,
     "aktien_pa": null,
     "rueckgabe": 97.0,
@@ -2463,13 +2463,13 @@
    "netto_schulden": 4.0,
    "schulden": 4.93,
    "cash": 0.93,
-   "boersenwert_chf": 18.4,
+   "boersenwert_chf": 18.9,
    "k": {
     "wachstum": 1.9,
     "steigende_jahre": 2,
     "jahre_n": 3,
     "marge": 22.8,
-    "rendite": 6.96,
+    "rendite": 6.8,
     "schulden_jahre": 2.88,
     "aktien_pa": null,
     "rueckgabe": 117.0,
@@ -2525,15 +2525,15 @@
    "fcf_ttm": 0.4,
    "umsatz_ttm": 2.56,
    "aktien_mio": [
-    67.6,
-    68.2,
-    68.7,
-    68.4
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": -0.82,
    "schulden": 0.49,
    "cash": 1.32,
-   "boersenwert_chf": 8.2,
+   "boersenwert_chf": 8.3,
    "k": {
     "wachstum": 99.8,
     "steigende_jahre": 2,
@@ -2541,7 +2541,7 @@
     "marge": 15.7,
     "rendite": 4.16,
     "schulden_jahre": 0,
-    "aktien_pa": 0.42,
+    "aktien_pa": null,
     "rueckgabe": 51.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -2563,10 +2563,10 @@
     "marge": 14,
     "rendite": 11,
     "schulden": 20,
-    "verwendung": 5,
+    "verwendung": 4,
     "nachhaltig": 7
    },
-   "score": 75
+   "score": 74
   },
   "SIX2": {
    "waehrung": "EUR",
@@ -2605,7 +2605,7 @@
     "steigende_jahre": 2,
     "jahre_n": 3,
     "marge": -4.3,
-    "rendite": -5.59,
+    "rendite": -5.61,
     "schulden_jahre": null,
     "aktien_pa": null,
     "rueckgabe": 78.0,
@@ -2657,15 +2657,15 @@
    "fcf_ttm": 1.51,
    "umsatz_ttm": 12.71,
    "aktien_mio": [
-    1403.1,
-    1385.5,
-    1376.6,
-    1342.6
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 4.03,
    "schulden": 5.08,
    "cash": 1.04,
-   "boersenwert_chf": 42.9,
+   "boersenwert_chf": 43.0,
    "k": {
     "wachstum": 19.7,
     "steigende_jahre": 2,
@@ -2673,7 +2673,7 @@
     "marge": 11.9,
     "rendite": 3.0,
     "schulden_jahre": 2.67,
-    "aktien_pa": -1.46,
+    "aktien_pa": null,
     "rueckgabe": 96.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -2691,10 +2691,10 @@
     "marge": 10,
     "rendite": 5,
     "schulden": 8,
-    "verwendung": 14,
+    "verwendung": 7,
     "nachhaltig": 10
    },
-   "score": 65
+   "score": 58
   },
   "NFLX": {
    "waehrung": "USD",
@@ -2719,15 +2719,15 @@
    "fcf_ttm": 11.38,
    "umsatz_ttm": 49.73,
    "aktien_mio": [
-    4512.9,
-    4495.0,
-    4392.6,
-    4343.9
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 5.4,
    "schulden": 14.46,
    "cash": 9.06,
-   "boersenwert_chf": 215.1,
+   "boersenwert_chf": 215.6,
    "k": {
     "wachstum": 80.1,
     "steigende_jahre": 2,
@@ -2735,7 +2735,7 @@
     "marge": 22.9,
     "rendite": 4.51,
     "schulden_jahre": 0.47,
-    "aktien_pa": -1.26,
+    "aktien_pa": null,
     "rueckgabe": 86.0,
     "abbau": 5.0,
     "verlustjahre": 0,
@@ -2757,10 +2757,10 @@
     "marge": 17,
     "rendite": 11,
     "schulden": 18,
-    "verwendung": 14,
+    "verwendung": 7,
     "nachhaltig": 10
    },
-   "score": 88
+   "score": 81
   },
   "SONY": {
    "waehrung": "JPY",
@@ -2785,15 +2785,15 @@
    "fcf_ttm": 1614.35,
    "umsatz_ttm": 13017.32,
    "aktien_mio": [
-    6206.9,
-    6176.7,
-    6075.1,
-    6013.2
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": -567.38,
    "schulden": 1669.67,
    "cash": 2237.05,
-   "boersenwert_chf": 133.0,
+   "boersenwert_chf": 133.3,
    "k": {
     "wachstum": null,
     "steigende_jahre": 2,
@@ -2801,7 +2801,7 @@
     "marge": 12.4,
     "rendite": null,
     "schulden_jahre": 0,
-    "aktien_pa": -1.05,
+    "aktien_pa": null,
     "rueckgabe": 39.0,
     "abbau": 0.0,
     "verlustjahre": 1,
@@ -2827,10 +2827,10 @@
     "marge": 10,
     "rendite": 0,
     "schulden": 20,
-    "verwendung": 9,
+    "verwendung": 2,
     "nachhaltig": 7
    },
-   "score": 50
+   "score": 43
   },
   "UHR": {
    "waehrung": "CHF",
@@ -2863,13 +2863,13 @@
    "netto_schulden": -1.19,
    "schulden": 0.04,
    "cash": 1.23,
-   "boersenwert_chf": 11.2,
+   "boersenwert_chf": 11.0,
    "k": {
     "wachstum": -45.0,
     "steigende_jahre": 1,
     "jahre_n": 3,
     "marge": 3.8,
-    "rendite": 2.13,
+    "rendite": 2.15,
     "schulden_jahre": 0,
     "aktien_pa": null,
     "rueckgabe": 310.0,
@@ -2929,13 +2929,13 @@
    "netto_schulden": 23.84,
    "schulden": 35.38,
    "cash": 11.53,
-   "boersenwert_chf": 249.5,
+   "boersenwert_chf": 252.6,
    "k": {
     "wachstum": 8.3,
     "steigende_jahre": 2,
     "jahre_n": 3,
     "marge": 24.4,
-    "rendite": 4.78,
+    "rendite": 4.73,
     "schulden_jahre": 1.7,
     "aktien_pa": null,
     "rueckgabe": 127.0,
@@ -2991,10 +2991,10 @@
    "fcf_ttm": 9.23,
    "umsatz_ttm": 56.7,
    "aktien_mio": [
-    820.3,
-    838.9,
-    838.4,
-    820.8
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": -14.15,
    "schulden": 11.48,
@@ -3007,7 +3007,7 @@
     "marge": 16.3,
     "rendite": null,
     "schulden_jahre": 0,
-    "aktien_pa": 0.02,
+    "aktien_pa": null,
     "rueckgabe": 73.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -3033,10 +3033,10 @@
     "marge": 14,
     "rendite": 0,
     "schulden": 20,
-    "verwendung": 9,
+    "verwendung": 6,
     "nachhaltig": 9
    },
-   "score": 68
+   "score": 65
   },
   "RHM": {
    "waehrung": "EUR",
@@ -3069,13 +3069,13 @@
    "netto_schulden": -0.41,
    "schulden": 1.28,
    "cash": 1.69,
-   "boersenwert_chf": 32.4,
+   "boersenwert_chf": 33.4,
    "k": {
     "wachstum": null,
     "steigende_jahre": 3,
     "jahre_n": 3,
     "marge": 4.0,
-    "rendite": 1.41,
+    "rendite": 1.37,
     "schulden_jahre": 0,
     "aktien_pa": null,
     "rueckgabe": 34.0,
@@ -3141,7 +3141,7 @@
     "steigende_jahre": 2,
     "jahre_n": 3,
     "marge": 10.3,
-    "rendite": 2.71,
+    "rendite": 2.69,
     "schulden_jahre": 2.44,
     "aktien_pa": null,
     "rueckgabe": 25.0,
@@ -3207,7 +3207,7 @@
     "steigende_jahre": 1,
     "jahre_n": 3,
     "marge": 8.6,
-    "rendite": 3.34,
+    "rendite": 3.28,
     "schulden_jahre": 3.11,
     "aktien_pa": null,
     "rueckgabe": 19.0,
@@ -3259,15 +3259,15 @@
    "fcf_ttm": 4.15,
    "umsatz_ttm": 6.07,
    "aktien_mio": [
-    613.5,
-    694.8,
-    865.8,
-    911.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 28.91,
    "schulden": 29.35,
    "cash": 0.43,
-   "boersenwert_chf": 47.4,
+   "boersenwert_chf": 47.5,
    "k": {
     "wachstum": 15.9,
     "steigende_jahre": 3,
@@ -3275,7 +3275,7 @@
     "marge": 68.4,
     "rendite": 7.45,
     "schulden_jahre": 6.97,
-    "aktien_pa": 14.09,
+    "aktien_pa": null,
     "rueckgabe": 74.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -3531,15 +3531,15 @@
    "fcf_ttm": 2.56,
    "umsatz_ttm": 17.24,
    "aktien_mio": [
-    317.1,
-    316.7,
-    314.8,
-    312.2
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 13.73,
    "schulden": 13.81,
    "cash": 0.08,
-   "boersenwert_chf": 64.9,
+   "boersenwert_chf": 65.0,
    "k": {
     "wachstum": 11.5,
     "steigende_jahre": 3,
@@ -3547,7 +3547,7 @@
     "marge": 14.9,
     "rendite": 3.36,
     "schulden_jahre": 5.36,
-    "aktien_pa": -0.52,
+    "aktien_pa": null,
     "rueckgabe": 55.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -3573,10 +3573,10 @@
     "marge": 10,
     "rendite": 8,
     "schulden": 0,
-    "verwendung": 9,
+    "verwendung": 4,
     "nachhaltig": 10
    },
-   "score": 55
+   "score": 50
   },
   "NN": {
    "waehrung": "EUR",
@@ -3615,7 +3615,7 @@
     "steigende_jahre": 1,
     "jahre_n": 3,
     "marge": -17.3,
-    "rendite": -11.25,
+    "rendite": -11.22,
     "schulden_jahre": null,
     "aktien_pa": null,
     "rueckgabe": 4185.0,
@@ -3675,13 +3675,13 @@
    "netto_schulden": 3.04,
    "schulden": 11.37,
    "cash": 8.32,
-   "boersenwert_chf": 37.8,
+   "boersenwert_chf": 37.9,
    "k": {
     "wachstum": 1.5,
     "steigende_jahre": 1,
     "jahre_n": 3,
     "marge": 11.5,
-    "rendite": 9.72,
+    "rendite": 9.67,
     "schulden_jahre": 0.76,
     "aktien_pa": null,
     "rueckgabe": 76.0,
@@ -3795,15 +3795,15 @@
    "fcf_ttm": 0.1,
    "umsatz_ttm": 6.41,
    "aktien_mio": [
-    159.9,
-    170.1,
-    175.1,
-    183.9
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 0.97,
    "schulden": 2.96,
    "cash": 1.99,
-   "boersenwert_chf": 36.2,
+   "boersenwert_chf": 36.3,
    "k": {
     "wachstum": null,
     "steigende_jahre": 2,
@@ -3811,7 +3811,7 @@
     "marge": 1.5,
     "rendite": 0.23,
     "schulden_jahre": 9.89,
-    "aktien_pa": 4.77,
+    "aktien_pa": null,
     "rueckgabe": 0.0,
     "abbau": 0.0,
     "verlustjahre": 3,
@@ -3857,15 +3857,15 @@
    "fcf_ttm": 7.06,
    "umsatz_ttm": 45.44,
    "aktien_mio": [
-    1571.0,
-    1625.0,
-    1637.0,
-    1636.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": -6.71,
    "schulden": 3.85,
    "cash": 10.55,
-   "boersenwert_chf": 681.4,
+   "boersenwert_chf": 682.7,
    "k": {
     "wachstum": 29.3,
     "steigende_jahre": 2,
@@ -3873,7 +3873,7 @@
     "marge": 15.5,
     "rendite": 0.88,
     "schulden_jahre": 0,
-    "aktien_pa": 1.36,
+    "aktien_pa": null,
     "rueckgabe": 68.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -3923,15 +3923,15 @@
    "fcf_ttm": 3.77,
    "umsatz_ttm": 59.89,
    "aktien_mio": [
-    4123.0,
-    4212.0,
-    4280.0,
-    4530.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 9.17,
    "schulden": 46.59,
    "cash": 37.42,
-   "boersenwert_chf": 268.4,
+   "boersenwert_chf": 269.0,
    "k": {
     "wachstum": null,
     "steigende_jahre": 1,
@@ -3939,7 +3939,7 @@
     "marge": 6.3,
     "rendite": 1.2,
     "schulden_jahre": 2.43,
-    "aktien_pa": 3.19,
+    "aktien_pa": null,
     "rueckgabe": 1068400000000.0,
     "abbau": 0.0,
     "verlustjahre": 4,
@@ -3989,15 +3989,15 @@
    "fcf_ttm": 4.16,
    "umsatz_ttm": 41.87,
    "aktien_mio": [
-    1322.0,
-    1316.0,
-    1337.0,
-    1324.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 18.3,
    "schulden": 24.08,
    "cash": 5.77,
-   "boersenwert_chf": 53.9,
+   "boersenwert_chf": 54.1,
    "k": {
     "wachstum": -24.7,
     "steigende_jahre": 2,
@@ -4005,7 +4005,7 @@
     "marge": 9.9,
     "rendite": 6.57,
     "schulden_jahre": 4.4,
-    "aktien_pa": 0.05,
+    "aktien_pa": null,
     "rueckgabe": 70.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -4031,10 +4031,10 @@
     "marge": 5,
     "rendite": 13,
     "schulden": 4,
-    "verwendung": 9,
+    "verwendung": 6,
     "nachhaltig": 8
    },
-   "score": 43
+   "score": 40
   },
   "GS": {
    "waehrung": "USD",
@@ -4059,15 +4059,15 @@
    "fcf_ttm": -39.98,
    "umsatz_ttm": 69.7,
    "aktien_mio": [
-    358.1,
-    345.8,
-    333.6,
-    317.6
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 221.89,
    "schulden": 386.15,
    "cash": 164.26,
-   "boersenwert_chf": 212.9,
+   "boersenwert_chf": 213.3,
    "k": {
     "wachstum": null,
     "steigende_jahre": 0,
@@ -4075,7 +4075,7 @@
     "marge": -57.4,
     "rendite": -16.01,
     "schulden_jahre": null,
-    "aktien_pa": -3.92,
+    "aktien_pa": null,
     "rueckgabe": 1018.0,
     "abbau": 0.0,
     "verlustjahre": 3,
@@ -4101,10 +4101,10 @@
     "marge": 0,
     "rendite": 0,
     "schulden": 0,
-    "verwendung": 15,
+    "verwendung": 7,
     "nachhaltig": 0
    },
-   "score": 15
+   "score": 7
   },
   "NVDA": {
    "waehrung": "USD",
@@ -4129,15 +4129,15 @@
    "fcf_ttm": 148.72,
    "umsatz_ttm": 361.81,
    "aktien_mio": [
-    25070.0,
-    24940.0,
-    24804.0,
-    24514.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": -51.52,
    "schulden": 11.04,
    "cash": 62.56,
-   "boersenwert_chf": 3119.3,
+   "boersenwert_chf": 3125.4,
    "k": {
     "wachstum": 193.9,
     "steigende_jahre": 3,
@@ -4145,7 +4145,7 @@
     "marge": 41.1,
     "rendite": 4.06,
     "schulden_jahre": 0,
-    "aktien_pa": -0.74,
+    "aktien_pa": null,
     "rueckgabe": 51.0,
     "abbau": 1.0,
     "verlustjahre": 0,
@@ -4167,10 +4167,10 @@
     "marge": 20,
     "rendite": 11,
     "schulden": 20,
-    "verwendung": 9,
+    "verwendung": 4,
     "nachhaltig": 10
    },
-   "score": 90
+   "score": 85
   },
   "TSM": {
    "waehrung": "TWD",
@@ -4195,15 +4195,15 @@
    "fcf_ttm": 1457.58,
    "umsatz_ttm": 4944.82,
    "aktien_mio": [
-    5185.8,
-    5185.9,
-    5185.9,
-    5186.1
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": -2063.49,
    "schulden": 1064.58,
    "cash": 3128.07,
-   "boersenwert_chf": 8312.4,
+   "boersenwert_chf": 8328.7,
    "k": {
     "wachstum": 24.0,
     "steigende_jahre": 2,
@@ -4211,7 +4211,7 @@
     "marge": 29.5,
     "rendite": null,
     "schulden_jahre": 0,
-    "aktien_pa": 0.0,
+    "aktien_pa": null,
     "rueckgabe": 53.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -4237,10 +4237,10 @@
     "marge": 17,
     "rendite": 0,
     "schulden": 20,
-    "verwendung": 7,
+    "verwendung": 4,
     "nachhaltig": 7
    },
-   "score": 69
+   "score": 66
   },
   "TKO": {
    "waehrung": "USD",
@@ -4265,10 +4265,10 @@
    "fcf_ttm": 1.72,
    "umsatz_ttm": 5.54,
    "aktien_mio": [
-    83.2,
-    82.8,
-    171.9,
-    194.0
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 3.23,
    "schulden": 4.06,
@@ -4281,7 +4281,7 @@
     "marge": 31.1,
     "rendite": 10.87,
     "schulden_jahre": 1.88,
-    "aktien_pa": 32.63,
+    "aktien_pa": null,
     "rueckgabe": 125.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -4343,13 +4343,13 @@
    "netto_schulden": 2.47,
    "schulden": 9.09,
    "cash": 6.62,
-   "boersenwert_chf": 130.1,
+   "boersenwert_chf": 128.7,
    "k": {
     "wachstum": 104.2,
     "steigende_jahre": 3,
     "jahre_n": 3,
     "marge": 13.3,
-    "rendite": 3.22,
+    "rendite": 3.26,
     "schulden_jahre": 0.5,
     "aktien_pa": null,
     "rueckgabe": 57.0,
@@ -4409,13 +4409,13 @@
    "netto_schulden": 23.7,
    "schulden": 47.22,
    "cash": 23.52,
-   "boersenwert_chf": 189.9,
+   "boersenwert_chf": 187.8,
    "k": {
     "wachstum": 6.2,
     "steigende_jahre": 2,
     "jahre_n": 3,
     "marge": 14.5,
-    "rendite": 5.87,
+    "rendite": 5.94,
     "schulden_jahre": 1.96,
     "aktien_pa": null,
     "rueckgabe": 62.0,
@@ -4471,15 +4471,15 @@
    "fcf_ttm": 5.53,
    "umsatz_ttm": 61.79,
    "aktien_mio": [
-    1629.7,
-    1631.5,
-    1633.5,
-    1638.1
+    null,
+    null,
+    null,
+    null
    ],
    "netto_schulden": 16.07,
    "schulden": 23.52,
    "cash": 7.45,
-   "boersenwert_chf": 111.0,
+   "boersenwert_chf": 111.2,
    "k": {
     "wachstum": -21.7,
     "steigende_jahre": 0,
@@ -4487,7 +4487,7 @@
     "marge": 9.0,
     "rendite": 4.25,
     "schulden_jahre": 2.9,
-    "aktien_pa": 0.17,
+    "aktien_pa": null,
     "rueckgabe": 112.0,
     "abbau": 0.0,
     "verlustjahre": 0,
@@ -4509,10 +4509,10 @@
     "marge": 5,
     "rendite": 11,
     "schulden": 8,
-    "verwendung": 10,
+    "verwendung": 7,
     "nachhaltig": 9
    },
-   "score": 43
+   "score": 40
   },
   "UBSG": {
    "waehrung": "USD",
@@ -4545,13 +4545,13 @@
    "netto_schulden": 125.03,
    "schulden": 336.04,
    "cash": 211.01,
-   "boersenwert_chf": 117.8,
+   "boersenwert_chf": 117.9,
    "k": {
     "wachstum": 14.4,
     "steigende_jahre": 2,
     "jahre_n": 3,
     "marge": 19.3,
-    "rendite": 7.31,
+    "rendite": 7.32,
     "schulden_jahre": 12.37,
     "aktien_pa": null,
     "rueckgabe": 12.0,
@@ -4585,5 +4585,5 @@
    "score": 59
   }
  },
- "stand": "2026-12-03"
+ "stand": "2026-12-04"
 }
