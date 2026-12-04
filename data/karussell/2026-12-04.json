@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-04",
+ "ticker": "ULTA",
+ "name": "Ulta Beauty",
+ "thema": "Quartalszahlen",
+ "stand": "03.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "ULTA BEAUTY · QUARTALSZAHLEN",
+   "titel": "Gewinn je Aktie plus 14.8 %: Warum bleibt Ulta ruhig?",
+   "text": "Ulta Beauty schlägt die Erwartungen und hebt das Jahresziel an. Die Aktie schloss am Donnerstag bei 636.45 $. Nachbörslich bewegte sie sich kaum.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "636.45 $"
+    },
+    {
+     "label": "GEWINN JE AKTIE",
+     "wert": "+14.8 %",
+     "ton": "gruen"
+    },
+    {
+     "label": "UNTER DEM HOCH",
+     "wert": "−11.0 %",
+     "ton": "orange"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Die grösste Beauty-Kette der USA",
+   "text": "Ulta verkauft Kosmetik, Parfüm und Haarpflege, von günstigen Marken bis zu Luxus. In vielen Läden gibt es zusätzlich einen Friseursalon. Ein Treueprogramm bindet die Kundschaft.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Bolingbrook, USA"
+    },
+    {
+     "label": "Gegründet",
+     "wert": "1990"
+    },
+    {
+     "label": "Läden",
+     "wert": "1643"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Mehr Kunden, mehr Gewinn",
+   "quelle": "Quelle: Ulta Beauty Q3 GJ 2026, 03.12.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "3.08 Mrd. $ im Quartal",
+     "wert": "+7.8 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gleiche Läden",
+     "sub": "4.0 % mehr Einkäufe",
+     "wert": "+5.8 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn je Aktie",
+     "sub": "5.90 $ statt 5.14 $",
+     "wert": "+14.8 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Jahresziel Gewinn",
+     "sub": "29.05 bis 29.25 $ je Aktie",
+     "wert": "erhöht",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Gleiche Läden: nur Läden, die schon ein Jahr offen sind. Das neue Ziel liegt knapp unter der Analystenschätzung von 29.38 $."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Starke Rendite, schwaches Tempo",
+   "name": "Qualität",
+   "wert": 54,
+   "punkte": [
+    "Die Betriebsmarge stieg im Quartal auf 11.2 %. Ein Jahr zuvor waren es 10.8 %.",
+    "In neun Monaten kaufte Ulta für 1.2 Mrd. $ eigene Aktien zurück. Die Zahl der Aktien sank um 5.1 %.",
+    "Über drei Jahre wuchs der Gewinn je Aktie im Schnitt nur um 2.2 % pro Jahr."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Erholung bis an das Januar-Tief",
+   "name": "Timing",
+   "wert": 62,
+   "punkte": [
+    "Vom Hoch im Februar 2026 bei 714.97 $ fiel die Aktie bis auf 456.13 $ im Sommer.",
+    "Anfang Oktober brach sie über das Hoch vom April bei 578.63 $. Seither steigen die Kurse wieder.",
+    "Jetzt liegt sie 1.8 % über dem Tief vom Januar. Der RSI im Wochenchart steht bei 61."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom Januar 2026",
+   "text": "Hier drehte die Aktie im Januar nach oben. Jetzt liegt die Marke nur 1.8 % unter dem Schlusskurs vom Donnerstag.",
+   "marke_label": "TIEF JANUAR 2026",
+   "marke": "624.95 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Erste Haltestelle ist die Range von August bis November 2025 bei 514.62 $ bis 556.45 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann bleibt die Erholung seit dem Sommer intakt. Der nächste Widerstand ist das Hoch vom Februar bei 714.97 $."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Solides Quartal, wenig Fantasie",
+   "absaetze": [
+    "Ulta gewinnt Kunden dazu und verdient mehr pro Aktie, auch dank Rückkäufen. Mit einem KGV von 22.7 ist die Aktie teurer als im Schnitt der letzten fünf Jahre mit 20.6.",
+    "Im Chart beobachte ich das Tief vom Januar bei 624.95 $. Hält es auf Wochenschluss, wäre das für mich ein Zeichen, dass die Erholung weitergeht."
+   ],
+   "frage": "Beauty als sicherer Hafen oder schon zu teuer? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Ulta Beauty steigert den Gewinn je Aktie um 14.8 % und hebt das Jahresziel an. Trotzdem bewegte sich die Aktie nachbörslich kaum, denn das neue Ziel liegt leicht unter der Schätzung der Analysten. Im Chart entscheidet jetzt das Tief vom Januar bei 624.95 $.",
+ "hashtags": [
+  "#ultabeauty",
+  "#aktien",
+  "#börse",
+  "#quartalszahlen",
+  "#ulta"
+ ]
+}
