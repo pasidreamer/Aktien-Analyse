@@ -352,6 +352,14 @@
     "id": "18163971643507641",
     "zeit": "2026-12-03T18:02:14+01:00"
    }
+  },
+  "2026-12-04": {
+   "quelle": "karussell/2026-12-04",
+   "instagram": {
+    "id": "18101101925449002",
+    "zeit": "2026-12-04T07:30:38+01:00",
+    "hinweis": "trotz Fehlermeldung online: Instagram 17841471326098764/media_publish: 403 {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_u"
+   }
   }
  },
  "reserve_benutzt": []
