@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-05",
+ "ticker": "NET",
+ "name": "Cloudflare",
+ "thema": "Wochenrückblick",
+ "stand": "04.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "CLOUDFLARE · WOCHENRÜCKBLICK",
+   "titel": "Plus 29.4 % in einer Woche: Was treibt Cloudflare?",
+   "text": "Cloudflare schloss am Freitag bei 384.01 $. So hoch stand die Aktie noch nie zum Wochenschluss. Seit Jahresbeginn hat sie sich fast verdoppelt.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "384.01 $"
+    },
+    {
+     "label": "DIESE WOCHE",
+     "wert": "+29.4 %",
+     "ton": "gruen"
+    },
+    {
+     "label": "SEIT 1. JANUAR",
+     "wert": "+94.8 %",
+     "ton": "gruen"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Ein Schutzschild fürs Internet",
+   "text": "Cloudflare betreibt ein weltweites Netz von Rechenzentren. Websites laufen darüber schneller und sind vor Angriffen geschützt. Firmen zahlen dafür meist ein Abo.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "San Francisco, USA"
+    },
+    {
+     "label": "Chef",
+     "wert": "Matthew Prince, Mitgründer"
+    },
+    {
+     "label": "Umsatzziel 2026",
+     "wert": "2.96 Mrd. $"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE WOCHE BEWEGTE",
+   "titel": "Zwei grosse Tage",
+   "quelle": "Quelle: Cloudflare Q3 vom 05.11.2026, NYSE",
+   "zeilen": [
+    {
+     "k": "Montag",
+     "sub": "Sicherheitsaktien steigen, keine eigene Meldung",
+     "wert": "+11.8 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Donnerstag",
+     "sub": "Aufruf zu quantensicherer Verschlüsselung",
+     "wert": "+13.2 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Umsatz Q3",
+     "sub": "782.5 Mio. $ im Quartal",
+     "wert": "+39 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Freier Cashflow Q3",
+     "sub": "82.1 Mio. $, im Vorjahr 13 % vom Umsatz",
+     "wert": "10 %",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Quantencomputer könnten heutige Verschlüsselung eines Tages knacken. Am 2. Dezember riefen Cloudflare, Google und Amazon zur Umstellung auf."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Starkes Wachstum, wenig Gewinn",
+   "name": "Qualität",
+   "wert": 55,
+   "punkte": [
+    "Der Umsatz wuchs im dritten Quartal um 39 %, über neun Monate um 36 %.",
+    "Nach offiziellen Regeln bleibt ein Verlust von 67.9 Mio. $ im Quartal. Ohne Aktienvergütungen und Sonderkosten sind es 17.5 % Marge.",
+    "Für die Bewertung gibt es in meiner Ampel fast keine Punkte."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Ausbruch auf Rekordhoch",
+   "name": "Timing",
+   "wert": 49,
+   "punkte": [
+    "Seit Mai bildet Cloudflare höhere Hochs und höhere Tiefs. Das Tief im Mai lag bei 185.75 $.",
+    "Von September bis Anfang November fiel die Aktie um 37 % auf 233.62 $. Diese Woche schloss sie über dem Hoch vom September.",
+    "Der Kurs liegt 23 % über dem Schnitt der letzten 50 Tage. Darum bleibt das Timing gelb."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das alte Hoch vom September",
+   "text": "In der Woche vom 28. September erreichte Cloudflare 370.35 $. Diese Woche schloss die Aktie darüber.",
+   "marke_label": "ALTES HOCH",
+   "marke": "370.35 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Ein Wochenschluss klar darunter wäre ein Fehlausbruch. Dann zählt das Tief vom November bei 233.62 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann wird das alte Hoch zur Unterstützung. Das wäre für mich ein Zeichen, dass der Trend weiterläuft."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starke Story, hoher Preis",
+   "absaetze": [
+    "Cloudflare wächst schnell, und quantensichere Verschlüsselung passt zum Angebot. Am Montag stiegen aber viele Sicherheitsaktien ohne eigene Meldung.",
+    "Unter dem Strich schreibt Cloudflare noch Verlust, die Bewertung ist hoch. Ich beobachte, ob 370.35 $ hält."
+   ],
+   "frage": "Ist der Quanten-Hype bei Cloudflare schon im Kurs? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Cloudflare steigt in einer Woche um 29.4 % auf 384.01 $, den höchsten Wochenschluss der Firmengeschichte. Am Mittwochabend rief die Firma zusammen mit Google und Amazon dazu auf, schneller auf quantensichere Verschlüsselung umzustellen. Der Umsatz wuchs zuletzt um 39 %, nach offiziellen Regeln schreibt Cloudflare aber noch Verlust. Im Chart entscheidet jetzt das alte Hoch bei 370.35 $.",
+ "hashtags": [
+  "#cloudflare",
+  "#aktien",
+  "#börse",
+  "#wochenrückblick",
+  "#net"
+ ]
+}
