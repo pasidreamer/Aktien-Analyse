@@ -1,112 +1,146 @@
 {
- "stand": "2026-11-28",
- "anzahl": 1357,
- "fehler_anzahl": 10,
+ "stand": "2026-12-05",
+ "anzahl": 1474,
+ "fehler_anzahl": 19,
  "fehler": {
-  "HONA": "zu wenig Kursdaten",
-  "TBCG.L": "kein Wechselkurs GEL->GBp",
-  "KOJAMO.HE": "HTTP Error 404: Not Found",
-  "VYLR": "zu wenig Kursdaten",
-  "NDA.CO": "HTTP Error 404: Not Found",
-  "TCBI": "zu wenig Kursdaten",
+  "BFL.AX": "kein Wechselkurs PGK->AUD",
+  "MFG.AX": "zu wenig Kursdaten",
   "FDXF": "zu wenig Kursdaten",
-  "GOGL.OL": "HTTP Error 404: Not Found",
+  "HONA": "zu wenig Kursdaten",
+  "AES": "zu wenig Kursdaten",
+  "ECV.DE": "HTTP Error 404: Not Found",
+  "NDA.CO": "HTTP Error 404: Not Found",
+  "QUB.AX": "'close'",
+  "TBCG.L": "kein Wechselkurs GEL->GBp",
+  "IFL.AX": "HTTP Error 404: Not Found",
+  "NSR.AX": "HTTP Error 404: Not Found",
+  "XYX.AX": "HTTP Error 404: Not Found",
+  "ASK.AX": "HTTP Error 404: Not Found",
   "BGEO.L": "kein Wechselkurs GEL->GBp",
-  "ECV.DE": "HTTP Error 404: Not Found"
+  "BIP-UN.TO": "zu wenig Kursdaten",
+  "TCBI": "zu wenig Kursdaten",
+  "TECH": "zu wenig Kursdaten",
+  "VAL": "zu wenig Kursdaten",
+  "VYLR": "zu wenig Kursdaten"
  },
  "debug": [
   {
    "crumb": "ok",
-   "summary_ok": 325,
+   "summary_ok": 365,
    "summary_fehler": null,
-   "suche_ok": 11
+   "suche_ok": 13
   },
   {
    "crumb": "ok",
-   "summary_ok": 324,
+   "summary_ok": 364,
    "summary_fehler": null,
-   "suche_ok": 11
+   "suche_ok": 17
   },
   {
    "crumb": "ok",
-   "summary_ok": 324,
+   "summary_ok": 362,
    "summary_fehler": null,
-   "suche_ok": 14
+   "suche_ok": 13
   },
   {
    "crumb": "ok",
-   "summary_ok": 324,
+   "summary_ok": 363,
    "summary_fehler": null,
-   "suche_ok": 16
+   "suche_ok": 9
   },
   {
    "crumb": "ok",
-   "summary_ok": 326,
+   "summary_ok": 361,
    "summary_fehler": null,
-   "suche_ok": 7
+   "suche_ok": 6
   },
   {
    "crumb": "ok",
-   "summary_ok": 325,
+   "summary_ok": 364,
    "summary_fehler": null,
-   "suche_ok": 12
+   "suche_ok": 15
   }
  ],
  "ohne_note": [],
  "zu_klein_oder_doppelt": [
   [
-   "4902.T",
-   "Konica Minolta, Inc.",
+   "3IN.L",
+   "3i Infrastructure plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "5711.T",
-   "Mitsubishi Materials Corporation",
+   "4061.T",
+   "Denka Company Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "7004.T",
-   "Kanadevia Corporation",
+   "5631.T",
+   "The Japan Steel Works, Ltd.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "8253.T",
-   "Credit Saison Co., Ltd.",
+   "6113.T",
+   "Amada Co., Ltd.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "9001.T",
-   "Tobu Railway Co., Ltd.",
+   "6473.T",
+   "JTEKT Corporation",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "9501.T",
-   "Tokyo Electric Power Company Holdings, Incorporated",
+   "6526.T",
+   "Socionext Inc.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "ABDN.L",
-   "Aberdeen Group Plc",
+   "7261.T",
+   "Mazda Motor Corporation",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "ACX.MC",
-   "Acerinox, S.A.",
+   "8804.T",
+   "Tokyo Tatemono Co., Ltd.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "AGT.L",
-   "AVI Global Trust Ord",
+   "9008.T",
+   "Keio Corporation",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "AMRZ.SW",
-   "Amrize AG",
+   "AAL.L",
+   "Anglo American plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AFX.DE",
+   "Carl Zeiss Meditec AG",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AHR",
+   "American Healthcare REIT, Inc.",
    "weniger als 3 Jahre an der Börse"
   ],
   [
-   "ASH",
-   "Ashland Inc.",
+   "AMBU-B.CO",
+   "Ambu A/S",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AMRQ.L",
+   "Amaroq Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ASB.AX",
+   "Austal Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AT1.DE",
+   "Aroundtown SA",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -115,64 +149,109 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "BBY.L",
-   "Balfour Beatty plc",
+   "BAG.L",
+   "A.G. BARR p.l.c.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "BDC",
-   "Belden Inc.",
+   "BBWI",
+   "Bath & Body Works, Inc.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "BOWL.L",
-   "Hollywood Bowl Group plc",
+   "BGL.AX",
+   "Bellevue Gold Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "CBT",
-   "Cabot Corporation",
+   "BKG.L",
+   "The Berkeley Group Holdings plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "CHYM",
-   "Chime Financial, Inc.",
-   "weniger als 3 Jahre an der Börse"
-  ],
-  [
-   "CLDN.L",
-   "Caledonia Investments Ord",
+   "BME.L",
+   "B&M European Value Retail plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "CNA.L",
-   "Centrica plc",
+   "BOQ.AX",
+   "Bank of Queensland Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "COL.MC",
-   "Colonial SFL, Socimi S. A.",
+   "BRG.AX",
+   "Breville Group Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "CTRE",
-   "CareTrust REIT, Inc.",
+   "BRSC.L",
+   "BlackRock Smaller Companies Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BUT.L",
+   "Brunner Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CAR.AX",
+   "CAR Group Limited",
    "Umsatz unter 0.8 Mrd. CHF"
   ],
   [
-   "DGE.L",
-   "Diageo plc",
+   "CMM.AX",
+   "Capricorn Metals Ltd",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "DOCS.L",
-   "Dr. Martens plc",
+   "COA.L",
+   "Coats Group plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "EGP",
-   "EastGroup Properties, Inc.",
-   "Umsatz unter 0.8 Mrd. CHF"
+   "COST.L",
+   "Costain Group PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CTY.L",
+   "City of London Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CWR.L",
+   "Ceres Power Holdings plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "DATA.L",
+   "GlobalData Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "DOM.L",
+   "Domino's Pizza Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "DXS.AX",
+   "DEXUS",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "EDV.L",
+   "Endeavour Mining plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ELM.L",
+   "Elementis plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "EOS.AX",
+   "Electro Optic Systems Holdings Limited",
+   "Börsenwert unter 4 Mrd. CHF"
   ],
   [
    "ESCT.L",
@@ -180,123 +259,98 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "EXPN.L",
-   "Experian plc",
+   "EVT.AX",
+   "EVT Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "FAN.L",
-   "Volution Group plc",
+   "FEV.L",
+   "Fidelity European Trust Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "FCH.L",
-   "Funding Circle Holdings plc",
+   "GEF",
+   "Greif, Inc.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "FDR.MC",
-   "Fluidra, S.A.",
+   "GFTU.L",
+   "Grafton Group plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "FGP.L",
-   "FirstGroup plc",
+   "GLEN.L",
+   "Glencore plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "FLG",
-   "Flagstar Bank, National Association",
+   "GPE.L",
+   "Great Portland Estates Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "FOUR",
-   "Shift4 Payments, Inc.",
+   "GSCT.L",
+   "The Global Smaller Companies Trust Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "FSG.L",
-   "Foresight Group Holdings Limited",
+   "HFG.L",
+   "Hilton Food Group plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "GKOS",
-   "Glaukos Corporation",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "GRG.L",
-   "Greggs plc",
+   "HIK.L",
+   "Hikma Pharmaceuticals PLC",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "GSK.L",
-   "GSK plc",
+   "HVN.AX",
+   "Harvey Norman Holdings Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "HGV",
-   "Hilton Grand Vacations Inc.",
+   "ICGT.L",
+   "ICG Enterprise Trust Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "HILS.L",
-   "Hill & Smith PLC",
+   "III.L",
+   "3i Group Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "HLN.L",
-   "Haleon plc",
+   "IMI.L",
+   "IMI plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "HSL.L",
-   "Henderson Smaller Companies Ord",
+   "IPO.L",
+   "IP Group Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "HTWS.L",
-   "Helios Towers plc",
+   "ITV.L",
+   "ITV plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "IAG.L",
-   "International Consolidated Airlines Group S.A.",
+   "JEDT.L",
+   "JPMorgan European Discovery Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "IBOC",
-   "International Bancshares Corporation",
+   "JMAT.L",
+   "Johnson Matthey Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "IMB.L",
-   "Imperial Brands PLC",
+   "JUP.L",
+   "Jupiter Fund Management Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "INF.L",
-   "Informa plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "IPGP",
-   "IPG Photonics Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "JEGI.L",
-   "JPMorgan European Growth & Income Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KRN.DE",
-   "Krones AG",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "LAND.L",
-   "Land Securities Group Plc",
+   "KNF",
+   "Knife River Corporation",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -305,68 +359,48 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "MAT",
-   "Mattel, Inc.",
+   "LSEG.L",
+   "London Stock Exchange Group plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "MNKS.L",
-   "Monks Ord",
+   "MEGP.L",
+   "ME Group International plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "MRCH.L",
-   "Merchants Trust Ord",
+   "MNDI.L",
+   "Mondi plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "MUT.L",
-   "Murray Income Trust Ord",
+   "NHC.AX",
+   "New Hope Corporation Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "NAS.L",
-   "North Atlantic Smaller Cos Ord",
+   "NWL.AX",
+   "Netwealth Group Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "OCI.L",
-   "Oakley Capital Investments Limited",
+   "PAG.L",
+   "Paragon Banking Group PLC",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "ONT.L",
-   "Oxford Nanopore Technologies plc",
+   "PHI.L",
+   "Pacific Horizon Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "OSB.L",
-   "OSB Group Plc",
-   "Börsenwert unter 4 Mrd. CHF"
+   "PME.AX",
+   "Pro Medicus Limited",
+   "Umsatz unter 0.8 Mrd. CHF"
   ],
   [
-   "OXIG.L",
-   "Oxford Instruments plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PCT.L",
-   "Polar Capital Technology Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PINT.L",
-   "Pantheon Infrastructure Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PLNT",
-   "Planet Fitness, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "POLN.L",
-   "Pollen Street Group Limited",
+   "PNL.L",
+   "Personal Assets Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -375,88 +409,113 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "PRU.L",
-   "Prudential plc",
+   "PRN.AX",
+   "Perenti Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "PSN.L",
-   "Persimmon Plc",
+   "PUM.DE",
+   "PUMA SE",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "Q",
-   "Qnity Electronics, Inc.",
+   "QQ.L",
+   "QinetiQ Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RBREW.CO",
+   "Royal Unibrew A/S",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RDX.AX",
+   "Redox Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RH",
+   "RH",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RMV.L",
+   "Rightmove plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RRL.AX",
+   "Regis Resources Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RSG.AX",
+   "Resolute Mining Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RWC.AX",
+   "Reliance Worldwide Corporation Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SARO",
+   "StandardAero, Inc.",
    "weniger als 3 Jahre an der Börse"
   ],
   [
-   "QTCOM.HE",
-   "Qt Group Oyj",
+   "SDF.AX",
+   "Steadfast Group Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "RCP.L",
-   "RIT Capital Partners Ord",
+   "SHC.L",
+   "Shaftesbury Capital PLC",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "RNK.L",
-   "The Rank Group Plc",
+   "SLM",
+   "SLM Corporation",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "ROVI.MC",
-   "Laboratorios Farmaceuticos Rovi, S.A.",
+   "SMT.L",
+   "Scottish Mortgage Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "RTW.L",
-   "RTW Biotech Opportunities Ltd",
+   "SNDK",
+   "Sandisk Corporation",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "STAN.L",
+   "Standard Chartered PLC",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "SBRA",
-   "Sabra Health Care REIT, Inc.",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "SCT.L",
-   "Softcat plc",
+   "STM.DE",
+   "Stabilus SE",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "SFM",
-   "Sprouts Farmers Market, Inc.",
+   "STWD",
+   "Starwood Property Trust, Inc.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "SITM",
-   "SiTime Corporation",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "SLAB",
-   "Silicon Laboratories Inc.",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "STAG",
-   "STAG Industrial, Inc.",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "THG.L",
-   "THG Plc",
+   "SUL.AX",
+   "Super Retail Group Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "TPRO.MI",
-   "Technoprobe S.p.A.",
-   "Umsatz unter 0.8 Mrd. CHF"
+   "TAH.AX",
+   "Tabcorp Holdings Limited",
+   "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "TUI1.DE",
-   "TUI AG",
+   "TWE.AX",
+   "Treasury Wine Estates Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -465,23 +524,23 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "VLX.L",
-   "Volex plc",
+   "VNT.AX",
+   "Ventia Services Group Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "XPS.L",
-   "XPS Pensions Group plc",
+   "WHR",
+   "Whirlpool Corporation",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "YNGA.L",
-   "Young & Co.'s Brewery, P.L.C.",
+   "WKP.L",
+   "Workspace Group Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "ZEAL.CO",
-   "Zealand Pharma A/S",
+   "XRAY",
+   "DENTSPLY SIRONA Inc.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -505,44 +564,39 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "3697.T",
-   "SHIFT Inc.",
+   "4902.T",
+   "Konica Minolta, Inc.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "4385.T",
-   "Mercari, Inc.",
+   "5706.T",
+   "Mitsui Kinzoku Company, Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "5214.T",
-   "Nippon Electric Glass Co., Ltd.",
+   "7731.T",
+   "Nikon Corporation",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "5406.T",
-   "Kobe Steel, Ltd.",
+   "8233.T",
+   "Takashimaya Company, Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "6471.T",
-   "NSK Ltd.",
+   "A2M.AX",
+   "The a2 Milk Company Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "7951.T",
-   "Yamaha Corporation",
+   "ABDN.L",
+   "Aberdeen Group Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "ADM.L",
-   "Admiral Group plc",
+   "AEP.L",
+   "AEP Plantations Plc",
    "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AHR",
-   "American Healthcare REIT, Inc.",
-   "weniger als 3 Jahre an der Börse"
   ],
   [
    "AIXA.DE",
@@ -550,33 +604,78 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "AMBU-B.CO",
-   "Ambu A/S",
+   "AMRZ.SW",
+   "Amrize AG",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "AO.L",
+   "AO World plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "ASHM.L",
-   "Ashmore Group Plc",
+   "APE.AX",
+   "Eagers Automotive Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "BA.L",
-   "BAE Systems plc",
+   "ARG.AX",
+   "Argo Investments Limited",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "ASC.L",
+   "ASOS Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "BHF",
-   "Brighthouse Financial, Inc.",
+   "ATR.L",
+   "Schroder Asian Total Return Inv. Company",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "BOY.L",
-   "Bodycote plc",
+   "BATS.L",
+   "British American Tobacco p.l.c.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "BRBY.L",
-   "Burberry Group plc",
+   "BCG.L",
+   "Baltic Classifieds Group PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BFSA.DE",
+   "Befesa S.A.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BILI",
+   "Bilibili Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BMY.L",
+   "Bloomsbury Publishing Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BOSS.DE",
+   "Hugo Boss AG",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BPT.AX",
+   "Beach Energy Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BRGE.L",
+   "BlackRock Greater Europe Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BRWM.L",
+   "BlackRock World Mining Trust Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -585,43 +684,43 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "CBG.L",
-   "Close Brothers Group plc",
+   "CHG.L",
+   "Chemring Group PLC",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "CCC.L",
-   "Computacenter plc",
+   "CIP.AX",
+   "Centuria Industrial REIT",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "CGT.L",
-   "Capital Gearing Ord",
+   "COL.MC",
+   "Colonial SFL, Socimi S. A.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "CMCX.L",
-   "CMC Markets Plc",
+   "CTD.AX",
+   "Corporate Travel Management Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "COA.L",
-   "Coats Group plc",
+   "CWY.AX",
+   "Cleanaway Waste Management Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "CWK.L",
-   "Cranswick plc",
+   "DLN.L",
+   "Derwent London Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "EDIN.L",
-   "Edinburgh Investment Ord",
+   "EEFT",
+   "Euronet Worldwide, Inc.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "EMG.L",
-   "Man Group Plc",
+   "EMR.AX",
+   "Emerald Resources NL",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -630,28 +729,18 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "EPR",
-   "EPR Properties",
+   "EVT.DE",
+   "Evotec SE",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "EXPO",
-   "Exponent, Inc.",
+   "FCSS.L",
+   "Fidelity China Special Situations Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "FCIT.L",
-   "F&C Investment Trust Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "FOUR.L",
-   "4imprint Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "FRAS.L",
-   "Frasers Group Plc",
+   "FGT.L",
+   "Finsbury Growth & Income Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -660,223 +749,273 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "GPE.L",
-   "Great Portland Estates Plc",
+   "GPK",
+   "Graphic Packaging Holding Company",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "GRI.L",
-   "Grainger plc",
+   "GRG.L",
+   "Greggs plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "HAS.L",
-   "Hays plc",
+   "GSK.L",
+   "GSK plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "HFD.L",
-   "Halfords Group plc",
+   "HANA.L",
+   "Hansa Investment Company Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "HIAB.HE",
-   "Hiab Oyj",
+   "HGT.L",
+   "HgCapital Trust Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "HIMS",
-   "Hims & Hers Health, Inc.",
+   "HILS.L",
+   "Hill & Smith PLC",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "HLNE",
-   "Hamilton Lane Incorporated",
+   "HLN.L",
+   "Haleon plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HSL.L",
+   "Henderson Smaller Companies Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HTWS.L",
+   "Helios Towers plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HVPE.L",
+   "HarbourVest Global Private Equity Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "IAD.L",
+   "Invesco Asia Dragon Trust Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "IGET.L",
+   "Invesco Global Equity Income Trust ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "J69U.SI",
+   "Frasers Centrepoint Trust",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "JCH.L",
+   "JPMorgan Claverhouse Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "JGGI.L",
+   "JPMorgan Global Growth & Income Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "JMGI.L",
+   "JPMorgan Emerging Markets Growth & Income plc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "KD",
+   "Kyndryl Holdings, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "KNOS.L",
+   "Kainos Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "KRC",
+   "Kilroy Realty Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "LGEN.L",
+   "Legal & General Group Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "LSF.AX",
+   "L1 Long Short Fund Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MNG.L",
+   "M&G plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MRC.L",
+   "Mercantile Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MRO.L",
+   "Melrose Industries PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MSB.AX",
+   "Mesoblast Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MTO.L",
+   "Mitie Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MXT.AX",
+   "Metrics Master Income Trust",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "NAIT.L",
+   "North American Income Trust Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "NHF.AX",
+   "nib holdings limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "OBM.AX",
+   "Ora Banda Mining Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PAGE.L",
+   "Michael Page Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PINT.L",
+   "Pantheon Infrastructure Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PLNT",
+   "Planet Fitness, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PMV.AX",
+   "Premier Investments Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PNN.L",
+   "Pennon Group Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "POST",
+   "Post Holdings, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PRN.L",
+   "Princes Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PVH",
+   "PVH Corp.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RMBS",
+   "Rambus Inc.",
    "Umsatz unter 0.8 Mrd. CHF"
   ],
   [
-   "HOC.L",
-   "Hochschild Mining plc",
+   "RNK.L",
+   "The Rank Group Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "HWDN.L",
-   "Howden Joinery Group Plc",
+   "ROVI.MC",
+   "Laboratorios Farmaceuticos Rovi, S.A.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "IGG.L",
-   "IG Group Holdings plc",
+   "RSW.L",
+   "Renishaw plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "IPO.L",
-   "IP Group Plc",
+   "S58.SI",
+   "SATS Ltd.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "ITV.L",
-   "ITV plc",
+   "SAFE.L",
+   "Safestore Holdings Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "JAM.L",
-   "JPMorgan American Ord",
+   "SAX.DE",
+   "Ströer SE & Co. KGaA",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "JEMI.L",
-   "JPMorgan Emerging Markets Div Inc",
+   "SDF.DE",
+   "K+S Aktiengesellschaft",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "JSG.L",
-   "Johnson Service Group PLC",
+   "SHEL.L",
+   "Shell plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "KBH",
-   "KB Home",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KEMIRA.HE",
-   "Kemira Oyj",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KNF",
-   "Knife River Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KRYS",
-   "Krystal Biotech, Inc.",
+   "SITM",
+   "SiTime Corporation",
    "Umsatz unter 0.8 Mrd. CHF"
   ],
   [
-   "MNO.L",
-   "Meridian Mining Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MP",
-   "MP Materials Corp.",
+   "SLAB",
+   "Silicon Laboratories Inc.",
    "Umsatz unter 0.8 Mrd. CHF"
   ],
   [
-   "MTLN.L",
-   "Metlen Energy & Metals PLC",
+   "SLR.MC",
+   "Solaria Energía y Medio Ambiente, S.A.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SOLS",
+   "Solstice Advanced Materials, Inc.",
    "weniger als 3 Jahre an der Börse"
   ],
   [
-   "NAS.OL",
-   "Norwegian Air Shuttle ASA",
+   "SPK.AX",
+   "Spark New Zealand Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "NWG.L",
-   "NatWest Group plc",
+   "SRE.L",
+   "Sirius Real Estate Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "NXT.L",
-   "NEXT plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "OLED",
-   "Universal Display Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PAG.L",
-   "Paragon Banking Group PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PETS.L",
-   "Pets at Home Group Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PNL.L",
-   "Personal Assets Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PSON.L",
-   "Pearson plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PUIG.MC",
-   "Puig Brands, S.A.",
-   "weniger als 3 Jahre an der Börse"
-  ],
-  [
-   "RAT.L",
-   "Rathbones Group Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "RDC.DE",
-   "Redcare Pharmacy NV",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "REL.L",
-   "RELX PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "RPI.L",
-   "Raspberry Pi Holdings plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SAIN.L",
-   "Scottish American Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SBRY.L",
-   "J Sainsbury plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SCYR.MC",
-   "Sacyr, S.A.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SGE.L",
-   "The Sage Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SHC",
-   "Sotera Health Company",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SMG",
-   "The Scotts Miracle-Gro Company",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SN.L",
-   "Smith & Nephew plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SOI.L",
-   "Schroder Oriental Income Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "STAN.L",
-   "Standard Chartered PLC",
+   "SSE.L",
+   "SSE plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -885,33 +1024,33 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "TCAP.L",
-   "TP ICAP Group PLC",
+   "TATE.L",
+   "Tate & Lyle plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "TEM.L",
-   "Templeton Emerging Mkts Invmt Tr TEMIT",
+   "TEG.DE",
+   "TAG Immobilien AG",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "TFIF.L",
-   "TwentyFour Income Fund Limited",
+   "TEP.L",
+   "Telecom Plus Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "THO",
-   "THOR Industries, Inc.",
+   "TMPL.L",
+   "Temple Bar Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "TOM.OL",
-   "Tomra Systems ASA",
-   "Börsenwert unter 4 Mrd. CHF"
+   "TPRO.MI",
+   "Technoprobe S.p.A.",
+   "Umsatz unter 0.8 Mrd. CHF"
   ],
   [
-   "TW.L",
-   "Taylor Wimpey plc",
+   "TRN.L",
+   "Trainline plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -930,38 +1069,33 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "VICR",
-   "Vicor Corporation",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "VSVS.L",
-   "Vesuvius plc",
+   "VGN.AX",
+   "Virgin Australia Holdings Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "WEIR.L",
-   "Weir PLC",
+   "VOD.L",
+   "Vodafone Group Public Limited Company",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "WHR",
-   "Whirlpool Corporation",
+   "WING",
+   "Wingstop Inc.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "WKP.L",
-   "Workspace Group Plc",
+   "WLE.AX",
+   "WAM Leaders Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "XRAY",
-   "DENTSPLY SIRONA Inc.",
+   "YETI",
+   "YETI Holdings, Inc.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "ZIG.L",
-   "Zigup Plc",
+   "ZIP.AX",
+   "Zip Co Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -975,6 +1109,556 @@
    "weniger als 3 Jahre an der Börse"
   ],
   [
+   "3697.T",
+   "SHIFT Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "4385.T",
+   "Mercari, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "5711.T",
+   "Mitsubishi Materials Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "6770.T",
+   "Alps Alpine Co., Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "8252.T",
+   "Marui Group Co., Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ACX.MC",
+   "Acerinox, S.A.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AGL.AX",
+   "AGL Energy Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AIA.AX",
+   "Auckland International Airport Limited",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "ALW.L",
+   "Alliance Witan Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ASH",
+   "Ashland Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ATT.L",
+   "Allianz Technology Trust Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AZJ.AX",
+   "Aurizon Holdings Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BA.L",
+   "BAE Systems plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BBY.L",
+   "Balfour Beatty plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BHF",
+   "Brighthouse Financial, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BOWL.L",
+   "Hollywood Bowl Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BPT.L",
+   "Bridgepoint Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BTRW.L",
+   "Barratt Redrow plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "C09.SI",
+   "City Developments Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CBT",
+   "Cabot Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CDP",
+   "COPT Defense Properties",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CGT.L",
+   "Capital Gearing Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CHYM",
+   "Chime Financial, Inc.",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "CKN.L",
+   "Clarkson PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CMCX.L",
+   "CMC Markets Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CNA.L",
+   "Centrica plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CSN.L",
+   "Chesnara plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CTEC.L",
+   "Convatec Group PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CURY.L",
+   "Currys plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CVSG.L",
+   "CVS Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CXT",
+   "Crane NXT, Co.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "DBI.AX",
+   "Dalrymple Bay Infrastructure Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "DOCS",
+   "Doximity, Inc.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "DRR.AX",
+   "Deterra Royalties Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "DYL.AX",
+   "Deep Yellow Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ENOG.L",
+   "Energean plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "EPR",
+   "EPR Properties",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "EXPN.L",
+   "Experian plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FBU.AX",
+   "Fletcher Building Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FFIN",
+   "First Financial Bankshares, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FHI",
+   "Federated Hermes, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FLS.CO",
+   "FLSmidth & Co. A/S",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FOUR",
+   "Shift4 Payments, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FR",
+   "First Industrial Realty Trust, Inc.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "FRW.AX",
+   "Freightways Group Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GAW.L",
+   "Games Workshop Group PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GDG.AX",
+   "Generation Development Group Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GGP.AX",
+   "Greatland Resources Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GNTX",
+   "Gentex Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GRI.L",
+   "Grainger plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HGV",
+   "Hilton Grand Vacations Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HIMS",
+   "Hims & Hers Health, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HLNE",
+   "Hamilton Lane Incorporated",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "HOC.L",
+   "Hochschild Mining plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HUB.AX",
+   "HUB24 Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HWC",
+   "Hancock Whitney Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "IDCC",
+   "InterDigital, Inc.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "IGG.L",
+   "IG Group Holdings plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ILU.AX",
+   "Iluka Resources Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "INCH.L",
+   "Inchcape plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "INVP.L",
+   "Investec Group",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "JAM.L",
+   "JPMorgan American Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "JEGI.L",
+   "JPMorgan European Growth & Income Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "KGF.L",
+   "Kingfisher plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "KRG",
+   "Kite Realty Group Trust",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "L1G.AX",
+   "L1 Group Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "LMP.L",
+   "LondonMetric Property Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "LWDB.L",
+   "Law Debenture Corporation Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "M44U.SI",
+   "Mapletree Logistics Trust",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MGAM.L",
+   "Morgan Advanced Materials plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MNKS.L",
+   "Monks Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MP",
+   "MP Materials Corp.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "MRCH.L",
+   "Merchants Trust Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MTRO.L",
+   "Metro Bank Holdings PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MYI.L",
+   "Murray International Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "NAS.L",
+   "North Atlantic Smaller Cos Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "NVST",
+   "Envista Holdings Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "NXT.AX",
+   "NEXTDC Limited",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "PDI.AX",
+   "PDI Gold Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PETS.L",
+   "Pets at Home Group Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PSH.L",
+   "Pershing Square Holdings, Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "REL.L",
+   "RELX PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RHIM.L",
+   "RHI Magnesita N.V.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RIO.L",
+   "Rio Tinto Group",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RPI.L",
+   "Raspberry Pi Holdings plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RTO.L",
+   "Rentokil Initial plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SAGA.L",
+   "Saga plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SDLF.L",
+   "Standard Life plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SEIT.L",
+   "SDCL Efficiency Income Trust plc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SGE.L",
+   "The Sage Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SGRO.L",
+   "SEGRO Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SMWH.L",
+   "WH Smith PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SOLV",
+   "Solventum Corporation",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "SSIT.L",
+   "Seraphim Space Investment Trust Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "STJ.L",
+   "St. James's Place plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SUPR.L",
+   "Supermarket Income REIT plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SYNC.L",
+   "Syncona Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "TRY.L",
+   "TR Property Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "VCX.AX",
+   "Vicinity Centres",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "VOF.L",
+   "VinaCapital Vietnam Opportunity Fund Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "VTY.L",
+   "Vistry Group PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WAF.AX",
+   "West African Resources Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WPP.L",
+   "WPP plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WTB.L",
+   "Whitbread plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "YNGA.L",
+   "Young & Co.'s Brewery, P.L.C.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "0101.HK",
+   "Hang Lung Properties Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "0960.HK",
+   "Longfor Group Holdings Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "1044.HK",
+   "Hengan International Group Company Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "1808.T",
+   "HASEKO Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "2871.T",
+   "Nichirei Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
    "3861.T",
    "Oji Holdings Corporation",
    "Börsenwert unter 4 Mrd. CHF"
@@ -985,6 +1669,631 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
+   "4DX.AX",
+   "4DMedical Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "5214.T",
+   "Nippon Electric Glass Co., Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "5E2.SI",
+   "Seatrium Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "7004.T",
+   "Kanadevia Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "8253.T",
+   "Credit Saison Co., Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "9001.T",
+   "Tobu Railway Co., Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "9501.T",
+   "Tokyo Electric Power Company Holdings, Incorporated",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AAF.L",
+   "Airtel Africa Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AAS.L",
+   "Aberdeen Asia Focus PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ADM.L",
+   "Admiral Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AIE.L",
+   "Ashoka India Equity Investment Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AJB.L",
+   "AJ Bell plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ALK",
+   "Alaska Air Group, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ALX.AX",
+   "Atlas Arteria Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ASHM.L",
+   "Ashmore Group Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ATG.L",
+   "Auction Technology Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ATYM.L",
+   "Atalaya Mining Copper, S.A.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AVIO.MI",
+   "Avio S.p.A.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BAB.L",
+   "Babcock International Group PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BDC",
+   "Belden Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BEN.AX",
+   "Bendigo and Adelaide Bank Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BGA.AX",
+   "Bega Cheese Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BHMG.L",
+   "BH Macro Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BOY.L",
+   "Bodycote plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BTSG",
+   "BrightSpring Health Services, Inc.",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "BWP.AX",
+   "BWP Trust",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CBG.L",
+   "Close Brothers Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CCC.L",
+   "Computacenter plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CHC.AX",
+   "Charter Hall Group",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "CLW.AX",
+   "Charter Hall Long WALE REIT",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "COLM",
+   "Columbia Sportswear Company",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CORD.L",
+   "Corilis Digital Infrastructure Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CQR.AX",
+   "Charter Hall Retail REIT",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CSC.AX",
+   "Capstone Copper Corp.",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "CTRE",
+   "CareTrust REIT, Inc.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "CYL.AX",
+   "Catalyst Metals Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "DGE.L",
+   "Diageo plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "DOCS.L",
+   "Dr. Martens plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "DOW.AX",
+   "Downer EDI Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "DRX.L",
+   "Drax Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ENQ.L",
+   "EnQuest PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "EXPO",
+   "Exponent, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FAN.L",
+   "Volution Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FEML.L",
+   "Fidelity Emerging Markets Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FLT.AX",
+   "Flight Centre Travel Group Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FOUR.L",
+   "4imprint Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FSG.L",
+   "Foresight Group Holdings Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "G24.DE",
+   "Scout24 SE",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "GDWN.L",
+   "Goodwin PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GEN.L",
+   "Genuit Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GKOS",
+   "Glaukos Corporation",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "GN.CO",
+   "GN Store Nord A/S",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GPT.AX",
+   "The GPT Group",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "HAS.L",
+   "Hays plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HDN.AX",
+   "HomeCo Daily Needs REIT",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HFD.L",
+   "Halfords Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HICL.L",
+   "HICL Infrastructure PLC Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HOG",
+   "Harley-Davidson, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HRI.L",
+   "Herald Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HSX.L",
+   "Hiscox Ltd",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HWDN.L",
+   "Howden Joinery Group Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "IAG.L",
+   "International Consolidated Airlines Group S.A.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "IBOC",
+   "International Bancshares Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "IGO.AX",
+   "IGO Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "IMB.L",
+   "Imperial Brands PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "INPP.L",
+   "International Public Partnerships Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ITH.L",
+   "Ithaca Energy plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "JEMI.L",
+   "JPMorgan Emerging Markets Div Inc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "KGX.DE",
+   "KION GROUP AG",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "KLR.L",
+   "Keller Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "KRN.DE",
+   "Krones AG",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "LXS.DE",
+   "LANXESS Aktiengesellschaft",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MKS.L",
+   "Marks and Spencer Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MMS",
+   "Maximus, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MNO.L",
+   "Meridian Mining Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MTS.AX",
+   "Metcash Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MUR",
+   "Murphy Oil Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MZTI",
+   "The Marzetti Company",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "NXT.L",
+   "NEXT plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "OCDO.L",
+   "Ocado Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ORA.AX",
+   "Orora Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PDN.AX",
+   "Paladin Energy Ltd",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PEY.L",
+   "Partners Group Private Equity Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PHP.L",
+   "Primary Health Properties Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PK",
+   "Park Hotels & Resorts Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PPT.AX",
+   "Perpetual Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PTEC.L",
+   "Playtech plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PXA.AX",
+   "PEXA Group Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RAT.L",
+   "Rathbones Group Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RCP.L",
+   "RIT Capital Partners Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RGEN",
+   "Repligen Corporation",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "RTW.L",
+   "RTW Biotech Opportunities Ltd",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SBRA",
+   "Sabra Health Care REIT, Inc.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "SDP.L",
+   "Schroder AsiaPacific Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SEK.AX",
+   "SEEK Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SHAW.L",
+   "Shawbrook Group PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SMG",
+   "The Scotts Miracle-Gro Company",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SNZ.AX",
+   "Summerset Group Holdings Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SPX.L",
+   "Spirax Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SSPG.L",
+   "SSP Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SVS.L",
+   "Savills plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "TCAP.L",
+   "TP ICAP Group PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "THG.L",
+   "THG Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "TLX.AX",
+   "Telix Pharmaceuticals Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "TMV.DE",
+   "TeamViewer SE",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "TUA.AX",
+   "Tuas Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "UKW.L",
+   "Greencoat UK Wind",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "V03.SI",
+   "Venture Corporation Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "VEA.AX",
+   "Viva Energy Group Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "VLX.L",
+   "Volex plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WAF.DE",
+   "Siltronic AG",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WCH.DE",
+   "Wacker Chemie AG",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WEIR.L",
+   "Weir PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WGX.AX",
+   "Westgold Resources Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WIX.L",
+   "Wickes Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WOR.AX",
+   "Worley Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WWH.L",
+   "Worldwide Healthcare Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ZEAL.CO",
+   "Zealand Pharma A/S",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "0006.HK",
+   "Power Assets Holdings Limited",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "0300.HK",
+   "Midea Group Co., Ltd.",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "0868.HK",
+   "Xinyi Glass Holdings Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "0968.HK",
+   "Xinyi Solar Holdings Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "2432.T",
+   "DeNA Co., Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "360.AX",
+   "Life360, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "4751.T",
+   "CyberAgent, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
    "5233.T",
    "Taiheiyo Cement Corporation",
    "Börsenwert unter 4 Mrd. CHF"
@@ -992,6 +2301,561 @@
   [
    "5714.T",
    "Dowa Holdings Co., Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "6471.T",
+   "NSK Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "7951.T",
+   "Yamaha Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AAI.AX",
+   "Alcoa Corporation",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "AFI.AX",
+   "Australian Foundation Investment Company Limited",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "AGNC",
+   "AGNC Investment Corp.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "AJBU.SI",
+   "Keppel DC REIT",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ALK.AX",
+   "Alkane Resources Ltd",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AMP.AX",
+   "AMP Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ANN.AX",
+   "Ansell Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "APN.L",
+   "Applied Nutrition Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ARB.AX",
+   "ARB Corporation Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ARWR",
+   "Arrowhead Pharmaceuticals, Inc.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "AUB.AX",
+   "AUB Group Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AVNT",
+   "Avient Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AZN.L",
+   "AstraZeneca PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BBOX.L",
+   "Tritax Big Box Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BNZL.L",
+   "Bunzl plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BP.L",
+   "BP p.l.c.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BRBY.L",
+   "Burberry Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BUOU.SI",
+   "Frasers Logistics & Commercial Trust",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "BYG.L",
+   "Big Yellow Group Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CCEP.L",
+   "Coca-Cola Europacific Partners PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CIA.AX",
+   "Champion Iron Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CLDN.L",
+   "Caledonia Investments Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CNU.AX",
+   "Chorus Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "CYTK",
+   "Cytokinetics, Incorporated",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "DNL.AX",
+   "Dyno Nobel Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "DPLM.L",
+   "Diploma PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "DSCV.L",
+   "discoverIE Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "EDIN.L",
+   "Edinburgh Investment Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "EGP",
+   "EastGroup Properties, Inc.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "EWG.L",
+   "Eurowag Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "EXO.AS",
+   "Exor N.V.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "FCH.L",
+   "Funding Circle Holdings plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FDR.MC",
+   "Fluidra, S.A.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FGEN.L",
+   "Foresight Environmental Infrastructure Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "FRAS.L",
+   "Frasers Group Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GALD.SW",
+   "Galderma Group AG",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "GBF.DE",
+   "Bilfinger SE",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GEV",
+   "GE Vernova Inc.",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "GNC.L",
+   "Greencore Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GQG.AX",
+   "GQG Partners Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GROW.L",
+   "Molten Ventures Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "GXI.DE",
+   "Gerresheimer AG",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "HFEL.L",
+   "Henderson Far East Income Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "IRT",
+   "Independence Realty Trust, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "IWG.L",
+   "International Workplace Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "JD.L",
+   "JD Sports Fashion Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "JEN.DE",
+   "Jenoptik AG",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "JSG.L",
+   "Johnson Service Group PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "KBH",
+   "KB Home",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "KRYS",
+   "Krystal Biotech, Inc.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "LEG.DE",
+   "LEG Immobilien SE",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "LOPE",
+   "Grand Canyon Education, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "LRE.L",
+   "Lancashire Holdings Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "LTR.AX",
+   "Liontown Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ME8U.SI",
+   "Mapletree Industrial Trust",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MGNS.L",
+   "Morgan Sindall Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MONY.L",
+   "MONY Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "N2IU.SI",
+   "Mapletree Pan Asia Commercial Trust",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "NBPE.L",
+   "Neuberger Private Equity Partners Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "NIC.AX",
+   "Nickel Industries Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "NWG.L",
+   "NatWest Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "NXG.AX",
+   "NexGen Energy Ltd.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "OCI.L",
+   "Oakley Capital Investments Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ONT.L",
+   "Oxford Nanopore Technologies plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "OXB.L",
+   "Oxford Biomedica plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PAF.L",
+   "Pan African Resources PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PCGH.L",
+   "Polar Capital Glb Healthcare Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PFD.L",
+   "Premier Foods plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PII",
+   "Polaris Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PLUS.L",
+   "Plus500 Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PPET.L",
+   "Patria Private Equity Trust",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PRU.L",
+   "Prudential plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PSN.L",
+   "Persimmon Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "QLT.L",
+   "Quilter plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RDC.DE",
+   "Redcare Pharmacy NV",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RKT.L",
+   "Reckitt Benckiser Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RMS.AX",
+   "Ramelius Resources Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ROR.L",
+   "Rotork plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RR.L",
+   "Rolls-Royce Holdings plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RS1.L",
+   "RS Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RYM.AX",
+   "Ryman Healthcare Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SBRY.L",
+   "J Sainsbury plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SCT.L",
+   "Softcat plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SEQI.L",
+   "Sequoia Economic Infrastructure Income Fund Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SLGN",
+   "Silgan Holdings Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SMIN.L",
+   "Smiths Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SN.L",
+   "Smith & Nephew plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SRP.L",
+   "Serco Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "SVT.L",
+   "Severn Trent PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "THO",
+   "THOR Industries, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "TNE.AX",
+   "Technology One Limited",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "TPK.L",
+   "Travis Perkins plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "TUI1.DE",
+   "TUI AG",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "UEM.L",
+   "Utilico Emerging Markets Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ULS",
+   "UL Solutions Inc.",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "VICR",
+   "Vicor Corporation",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "WIZZ.L",
+   "Wizz Air Holdings Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WOSG.L",
+   "Watches of Switzerland Group PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "XPP.L",
+   "XP Power Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ZIG.L",
+   "Zigup Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "0881.HK",
+   "Zhongsheng Group Holdings Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "1721.T",
+   "COMSYS Holdings Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "1963.T",
+   "JGC Holdings Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "2331.HK",
+   "Li Ning Company Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "3401.T",
+   "Teijin Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "4043.T",
+   "Tokuyama Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "4208.T",
+   "UBE Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "5301.T",
+   "Tokai Carbon Co., Ltd.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "543A.T",
+   "Hino Motors Ltd.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -1035,573 +2899,23 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "AAS.L",
-   "Aberdeen Asia Focus PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AFX.DE",
-   "Carl Zeiss Meditec AG",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ALK",
-   "Alaska Air Group, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ASL.L",
-   "Aberforth Smaller Companies Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AT1.DE",
-   "Aroundtown SA",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ATR.L",
-   "Schroder Asian Total Return Inv. Company",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BAB.L",
-   "Babcock International Group PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BBOX.L",
-   "Tritax Big Box Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BFSA.DE",
-   "Befesa S.A.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BHMG.L",
-   "BH Macro Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BLND.L",
-   "British Land Company PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BP.L",
-   "BP p.l.c.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BREE.L",
-   "Breedon Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BRSC.L",
-   "BlackRock Smaller Companies Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BTRW.L",
-   "Barratt Redrow plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BWLPG.OL",
-   "BW LPG Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BYG.L",
-   "Big Yellow Group Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "CCEP.L",
-   "Coca-Cola Europacific Partners PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "COLM",
-   "Columbia Sportswear Company",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "CORD.L",
-   "Corilis Digital Infrastructure Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "CSN.L",
-   "Chesnara plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "CWR.L",
-   "Ceres Power Holdings plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "DCC.L",
-   "DCC Energy plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "DNLM.L",
-   "Dunelm Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "DOM.L",
-   "Domino's Pizza Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "EDV.L",
-   "Endeavour Mining plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ENOG.L",
-   "Energean plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "EWG.L",
-   "Eurowag Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "EXO.AS",
-   "Exor N.V.",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "FEV.L",
-   "Fidelity European Trust Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "FGT.L",
-   "Finsbury Growth & Income Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "FSV.L",
-   "Fidelity Special Values Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GAW.L",
-   "Games Workshop Group PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GDWN.L",
-   "Goodwin PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GEN.L",
-   "Genuit Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GNTX",
-   "Gentex Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GPK",
-   "Graphic Packaging Holding Company",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HAUTO.OL",
-   "Höegh Autoliners ASA",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HFEL.L",
-   "Henderson Far East Income Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HICL.L",
-   "HICL Infrastructure PLC Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HOG",
-   "Harley-Davidson, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HRI.L",
-   "Herald Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HSX.L",
-   "Hiscox Ltd",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ICG.L",
-   "ICG plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "IMI.L",
-   "IMI plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "JD.L",
-   "JD Sports Fashion Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "JEN.DE",
-   "Jenoptik AG",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "JUN3.DE",
-   "Jungheinrich Aktiengesellschaft",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KBR",
-   "KBR, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KGF.L",
-   "Kingfisher plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KNOS.L",
-   "Kainos Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "LGEN.L",
-   "Legal & General Group Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "LMP.L",
-   "LondonMetric Property Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "LRE.L",
-   "Lancashire Holdings Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MANTA.HE",
-   "Mandatum Oyj",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MKS.L",
-   "Marks and Spencer Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MMS",
-   "Maximus, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MONY.L",
-   "MONY Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MYI.L",
-   "Murray International Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "OPCH",
-   "Option Care Health, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PAGE.L",
-   "Michael Page Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PEY.L",
-   "Partners Group Private Equity Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PHP.L",
-   "Primary Health Properties Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PK",
-   "Park Hotels & Resorts Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PLUS.L",
-   "Plus500 Ltd.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PNN.L",
-   "Pennon Group Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "POST",
-   "Post Holdings, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PUM.DE",
-   "PUMA SE",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "RDDT",
-   "Reddit, Inc.",
-   "weniger als 3 Jahre an der Börse"
-  ],
-  [
-   "RGEN",
-   "Repligen Corporation",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "RICA.L",
-   "Ruffer Investment Company Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "RMBS",
-   "Rambus Inc.",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "RS1.L",
-   "RS Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SDF.DE",
-   "K+S Aktiengesellschaft",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SHC.L",
-   "Shaftesbury Capital PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SLGN",
-   "Silgan Holdings Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SMIN.L",
-   "Smiths Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SOLS",
-   "Solstice Advanced Materials, Inc.",
-   "weniger als 3 Jahre an der Börse"
-  ],
-  [
-   "SPI.L",
-   "Spire Healthcare Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SRE.L",
-   "Sirius Real Estate Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SSE.L",
-   "SSE plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "STWD",
-   "Starwood Property Trust, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SUPR.L",
-   "Supermarket Income REIT plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SYNC.L",
-   "Syncona Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TEG.DE",
-   "TAG Immobilien AG",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TGS.OL",
-   "TGS ASA",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "THRL.L",
-   "Target Healthcare REIT Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TMPL.L",
-   "Temple Bar Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TRST.L",
-   "Trustpilot Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TSCO.L",
-   "Tesco PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TYRES.HE",
-   "Nokian Renkaat Oyj",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "UKW.L",
-   "Greencoat UK Wind",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "WING",
-   "Wingstop Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "WOSG.L",
-   "Watches of Switzerland Group PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "0101.HK",
-   "Hang Lung Properties Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "0960.HK",
-   "Longfor Group Holdings Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "1044.HK",
-   "Hengan International Group Company Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "1808.T",
-   "HASEKO Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "2871.T",
-   "Nichirei Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "3436.T",
-   "Sumco Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "4042.T",
-   "Tosoh Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "4751.T",
-   "CyberAgent, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "5301.T",
-   "Tokai Carbon Co., Ltd.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "543A.T",
-   "ARCHION Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "6113.T",
-   "Amada Co., Ltd.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "6473.T",
-   "JTEKT Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "6526.T",
-   "Socionext Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "7261.T",
-   "Mazda Motor Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "8804.T",
-   "Tokyo Tatemono Co., Ltd.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "9008.T",
-   "Keio Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AAF.L",
-   "Airtel Africa Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
    "ADC",
    "Agree Realty Corporation",
    "Umsatz unter 0.8 Mrd. CHF"
   ],
   [
-   "AIE.L",
-   "Ashoka India Equity Investment Ord",
+   "AGT.L",
+   "AVI Global Trust Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "AJB.L",
-   "AJ Bell plc",
+   "ALFA.L",
+   "Alfa Financial Software Holdings PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "AMP.MI",
+   "Amplifon S.p.A.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -1610,23 +2924,23 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "ARWR",
-   "Arrowhead Pharmaceuticals, Inc.",
+   "ASL.L",
+   "Aberforth Smaller Companies Ord",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ASX.AX",
+   "ASX Limited",
    "Umsatz unter 0.8 Mrd. CHF"
   ],
   [
-   "ATT.L",
-   "Allianz Technology Trust Ord",
+   "AUTO.L",
+   "Autotrader Group plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "AVIO.MI",
-   "Avio S.p.A.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AZN.L",
-   "AstraZeneca PLC",
+   "AVON.L",
+   "Avon Technologies Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -1640,23 +2954,18 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "BKG.L",
-   "The Berkeley Group Holdings plc",
+   "BGFD.L",
+   "Baillie Gifford Japan Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "BME.L",
-   "B&M European Value Retail plc",
+   "BLND.L",
+   "British Land Company PLC",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "BMY.L",
-   "Bloomsbury Publishing Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BNZL.L",
-   "Bunzl plc",
+   "BNKR.L",
+   "Bankers Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -1665,19 +2974,14 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "BRGE.L",
-   "BlackRock Greater Europe Ord",
+   "BREE.L",
+   "Breedon Group plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "BRWM.L",
-   "BlackRock World Mining Trust Ord",
+   "BWY.L",
+   "Bellway p.l.c.",
    "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BTSG",
-   "BrightSpring Health Services, Inc.",
-   "weniger als 3 Jahre an der Börse"
   ],
   [
    "BYIT.L",
@@ -1690,38 +2994,38 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "CDP",
-   "COPT Defense Properties",
+   "CDA.AX",
+   "Codan Limited",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "CWK.L",
+   "Cranswick plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "CTY.L",
-   "City of London Ord",
+   "DCC.L",
+   "DCC Energy plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "CXT",
-   "Crane NXT, Co.",
+   "DNLM.L",
+   "Dunelm Group plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "DRX.L",
-   "Drax Group plc",
+   "EBO.AX",
+   "EBOS Group Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "EEFT",
-   "Euronet Worldwide, Inc.",
+   "EDV.AX",
+   "Endeavour Group Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "ELM.L",
-   "Elementis plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ENQ.L",
-   "EnQuest PLC",
+   "EMG.L",
+   "Man Group Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -1735,23 +3039,18 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "FCSS.L",
-   "Fidelity China Special Situations Ord",
+   "FCIT.L",
+   "F&C Investment Trust Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "FFIN",
-   "First Financial Bankshares, Inc.",
+   "FGP.L",
+   "FirstGroup plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "FHI",
-   "Federated Hermes, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "FLS.CO",
-   "FLSmidth & Co. A/S",
+   "FLG",
+   "Flagstar Bank, National Association",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -1760,428 +3059,18 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "G24.DE",
-   "Scout24 SE",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "GEV",
-   "GE Vernova Inc.",
-   "weniger als 3 Jahre an der Börse"
-  ],
-  [
-   "GLEN.L",
-   "Glencore plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GROW.L",
-   "Molten Ventures Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GXI.DE",
-   "Gerresheimer AG",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HFG.DE",
-   "HelloFresh SE",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HUH1V.HE",
-   "Huhtamäki Oyj",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ICGT.L",
-   "ICG Enterprise Trust Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "IHP.L",
-   "IntegraFin Holdings plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "INCH.L",
-   "Inchcape plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "INVP.L",
-   "Investec Group",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "JDW.L",
-   "J D Wetherspoon plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "JFJ.L",
-   "JPMorgan Japanese Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "JMAT.L",
-   "Johnson Matthey Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "JUP.L",
-   "Jupiter Fund Management Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KGX.DE",
-   "KION GROUP AG",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KLR.L",
-   "Keller Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "LOPE",
-   "Grand Canyon Education, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "LSCC",
-   "Lattice Semiconductor Corporation",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "MGAM.L",
-   "Morgan Advanced Materials plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MNTN.L",
-   "The Schiehallion Fund Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MOON.L",
-   "Moonpig Group PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MPCC.OL",
-   "MPC Container Ships ASA",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MRL.MC",
-   "MERLIN Properties SOCIMI, S.A.",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "MTO.L",
-   "Mitie Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MZTI",
-   "The Marzetti Company",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "NBPE.L",
-   "Neuberger Private Equity Partners Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "OUT1V.HE",
-   "Outokumpu Oyj",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PFD.L",
-   "Premier Foods plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PII",
-   "Polaris Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PVH",
-   "PVH Corp.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "QLT.L",
-   "Quilter plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "RIO.L",
-   "Rio Tinto Group",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ROR.L",
-   "Rotork plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "RR.L",
-   "Rolls-Royce Holdings plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SAFE.L",
-   "Safestore Holdings Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SARO",
-   "StandardAero, Inc.",
-   "weniger als 3 Jahre an der Börse"
-  ],
-  [
-   "SDLF.L",
-   "Standard Life plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SEIT.L",
-   "SDCL Efficiency Income Trust plc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SHEL.L",
-   "Shell plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SMT.L",
-   "Scottish Mortgage Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SNDK",
-   "Sandisk Corporation",
-   "weniger als 3 Jahre an der Börse"
-  ],
-  [
-   "SOLV",
-   "Solventum Corporation",
-   "weniger als 3 Jahre an der Börse"
-  ],
-  [
-   "SSIT.L",
-   "Seraphim Space Investment Trust Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "STM.DE",
-   "Stabilus SE",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SVS.L",
-   "Savills plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TEP.L",
-   "Telecom Plus Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TIETO.HE",
-   "Tieto Oyj",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TPK.L",
-   "Travis Perkins plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TRIG.L",
-   "The Renewables Infrastructure Group Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "UEM.L",
-   "Utilico Emerging Markets Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ULS",
-   "UL Solutions Inc.",
-   "weniger als 3 Jahre an der Börse"
-  ],
-  [
-   "VEIL.L",
-   "Vietnam Enterprise Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "VOD.L",
-   "Vodafone Group Public Limited Company",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "WCH.DE",
-   "Wacker Chemie AG",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "0006.HK",
-   "Power Assets Holdings Limited",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "0300.HK",
-   "Midea Group Co., Ltd.",
-   "weniger als 3 Jahre an der Börse"
-  ],
-  [
-   "0868.HK",
-   "Xinyi Glass Holdings Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "0968.HK",
-   "Xinyi Solar Holdings Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "2432.T",
-   "DeNA Co., Ltd.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "4043.T",
-   "Tokuyama Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "4208.T",
-   "UBE Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "5631.T",
-   "The Japan Steel Works, Ltd.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "7731.T",
-   "Nikon Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "8233.T",
-   "Takashimaya Company, Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "9009.T",
-   "Keisei Electric Railway Co., Ltd.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AEP.L",
-   "AEP Plantations Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ALFA.L",
-   "Alfa Financial Software Holdings PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ALW.L",
-   "Alliance Witan Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AMP.MI",
-   "Amplifon S.p.A.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AO.L",
-   "AO World plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ATG.L",
-   "Auction Technology Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ATYM.L",
-   "Atalaya Mining Copper, S.A.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AVNT",
-   "Avient Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BBWI",
-   "Bath & Body Works, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BCG.L",
-   "Baltic Classifieds Group PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BWY.L",
-   "Bellway p.l.c.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "CKN.L",
-   "Clarkson PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "CVSG.L",
-   "CVS Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "CYTK",
-   "Cytokinetics, Incorporated",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "DATA.L",
-   "GlobalData Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "DLN.L",
-   "Derwent London Plc",
+   "FSV.L",
+   "Fidelity Special Values Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "DSCV.L",
-   "discoverIE Group plc",
+   "GAMA.L",
+   "Gamma Communications plc",
    "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GALD.SW",
-   "Galderma Group AG",
-   "weniger als 3 Jahre an der Börse"
   ],
   [
-   "GBF.DE",
-   "Bilfinger SE",
+   "GCP.L",
+   "GCP Infrastructure Investments Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -2190,8 +3079,8 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "GN.CO",
-   "GN Store Nord A/S",
+   "GNE.AX",
+   "Genesis Energy Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -2200,8 +3089,8 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "HFG.L",
-   "Hilton Food Group plc",
+   "HFG.DE",
+   "HelloFresh SE",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -2220,58 +3109,118 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "III.L",
-   "3i Group Ord",
+   "ICG.L",
+   "ICG plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "INPP.L",
-   "International Public Partnerships Limited",
+   "IHP.L",
+   "IntegraFin Holdings plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "ITH.L",
-   "Ithaca Energy plc",
+   "IMD.AX",
+   "Imdex Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "JEDT.L",
-   "JPMorgan European Discovery Ord",
+   "INF.L",
+   "Informa plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "JMGI.L",
-   "JPMorgan Emerging Markets Growth & Income plc.",
+   "IPGP",
+   "IPG Photonics Corporation",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "KRC",
-   "Kilroy Realty Corporation",
+   "JDW.L",
+   "J D Wetherspoon plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "LSEG.L",
-   "London Stock Exchange Group plc",
+   "JFJ.L",
+   "JPMorgan Japanese Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "LWDB.L",
-   "Law Debenture Corporation Ord",
+   "JUN3.DE",
+   "Jungheinrich Aktiengesellschaft",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "MNDI.L",
-   "Mondi plc",
+   "KIE.L",
+   "Kier Group plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "MTRO.L",
-   "Metro Bank Holdings PLC",
+   "LAND.L",
+   "Land Securities Group Plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "MUR",
-   "Murphy Oil Corporation",
+   "LLC.AX",
+   "Lendlease Group",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "LOV.AX",
+   "Lovisa Holdings Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "LSCC",
+   "Lattice Semiconductor Corporation",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "LYC.AX",
+   "Lynas Rare Earths Limited",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "MAB.L",
+   "Mitchells & Butlers plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MAT",
+   "Mattel, Inc.",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MFF.AX",
+   "MFF Capital Investments Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MND.AX",
+   "Monadelphous Group Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MNTN.L",
+   "The Schiehallion Fund Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MOON.L",
+   "Moonpig Group PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "MRL.MC",
+   "MERLIN Properties SOCIMI, S.A.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "MTLN.L",
+   "Metlen Energy & Metals PLC",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "MUT.L",
+   "Murray Income Trust Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -2285,8 +3234,33 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "NOVT",
-   "Novanta Inc.",
+   "NG.L",
+   "National Grid plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "NWH.AX",
+   "NRW Holdings Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "OLED",
+   "Universal Display Corporation",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "OSB.L",
+   "OSB Group Plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "OXIG.L",
+   "Oxford Instruments plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PCT.L",
+   "Polar Capital Technology Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -2295,19 +3269,29 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "PPET.L",
-   "Patria Private Equity Trust",
+   "PNI.AX",
+   "Pinnacle Investment Management Group Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "PRN.L",
-   "Princes Group plc",
+   "POLN.L",
+   "Pollen Street Group Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "PSH.L",
-   "Pershing Square Holdings, Ltd.",
+   "PSON.L",
+   "Pearson plc",
    "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "PUIG.MC",
+   "Puig Brands, S.A.",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "Q",
+   "Qnity Electronics, Inc.",
+   "weniger als 3 Jahre an der Börse"
   ],
   [
    "QLYS",
@@ -2315,13 +3299,23 @@
    "Umsatz unter 0.8 Mrd. CHF"
   ],
   [
-   "RBREW.CO",
-   "Royal Unibrew A/S",
+   "RDDT",
+   "Reddit, Inc.",
+   "weniger als 3 Jahre an der Börse"
+  ],
+  [
+   "REG.AX",
+   "Regis Healthcare Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "RH",
-   "RH",
+   "RGN.AX",
+   "Region Group",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "RICA.L",
+   "Ruffer Investment Company Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -2335,58 +3329,68 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "RSW.L",
-   "Renishaw plc",
+   "SAIN.L",
+   "Scottish American Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "SAGA.L",
-   "Saga plc",
+   "SCYR.MC",
+   "Sacyr, S.A.",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "SAX.DE",
-   "Ströer SE & Co. KGaA",
+   "SGM.AX",
+   "Sims Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "SDP.L",
-   "Schroder AsiaPacific Ord",
+   "SMR.AX",
+   "Stanmore Resources Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "SEQI.L",
-   "Sequoia Economic Infrastructure Income Fund Limited",
+   "SOI.L",
+   "Schroder Oriental Income Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "SGRO.L",
-   "SEGRO Plc",
+   "STAG",
+   "STAG Industrial, Inc.",
+   "Umsatz unter 0.8 Mrd. CHF"
+  ],
+  [
+   "TEM.L",
+   "Templeton Emerging Mkts Invmt Tr TEMIT",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "SLM",
-   "SLM Corporation",
+   "TFIF.L",
+   "TwentyFour Income Fund Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "SPX.L",
-   "Spirax Group plc",
+   "THRL.L",
+   "Target Healthcare REIT Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "SSPG.L",
-   "SSP Group plc",
+   "TRIG.L",
+   "The Renewables Infrastructure Group Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "SVT.L",
-   "Severn Trent PLC",
+   "TRST.L",
+   "Trustpilot Group plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "TMV.DE",
-   "TeamViewer SE",
+   "TSCO.L",
+   "Tesco PLC",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "TW.L",
+   "Taylor Wimpey plc",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -2395,503 +3399,43 @@
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "VOF.L",
-   "VinaCapital Vietnam Opportunity Fund Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "VTY.L",
-   "Vistry Group PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "WAF.DE",
-   "Siltronic AG",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "WIX.L",
-   "Wickes Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "WPP.L",
-   "WPP plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "WTB.L",
-   "Whitbread plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "WWH.L",
-   "Worldwide Healthcare Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "0881.HK",
-   "Zhongsheng Group Holdings Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "1721.T",
-   "COMSYS Holdings Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "1963.T",
-   "JGC Holdings Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "2331.HK",
-   "Li Ning Company Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "3401.T",
-   "Teijin Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "3IN.L",
-   "3i Infrastructure plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "4061.T",
-   "Denka Company Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "5706.T",
-   "Mitsui Kinzoku Company, Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "6770.T",
-   "Alps Alpine Co., Ltd.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "8252.T",
-   "Marui Group Co., Ltd.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AAL.L",
-   "Anglo American plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AGNC",
-   "AGNC Investment Corp.",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "AMRQ.L",
-   "Amaroq Ltd.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "APN.L",
-   "Applied Nutrition Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ASC.L",
-   "ASOS Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AUTO.L",
-   "Autotrader Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "AVON.L",
-   "Avon Technologies Plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BAG.L",
-   "A.G. BARR p.l.c.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BATS.L",
-   "British American Tobacco p.l.c.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BGFD.L",
-   "Baillie Gifford Japan Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BNKR.L",
-   "Bankers Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BOSS.DE",
-   "Hugo Boss AG",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BPT.L",
-   "Bridgepoint Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "BUT.L",
-   "Brunner Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "CHG.L",
-   "Chemring Group PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "COST.L",
-   "Costain Group PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "CTEC.L",
-   "Convatec Group PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "CURY.L",
-   "Currys plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "DOCS",
-   "Doximity, Inc.",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "DPLM.L",
-   "Diploma PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ENS",
-   "EnerSys",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "EVT.DE",
-   "Evotec SE",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "FEML.L",
-   "Fidelity Emerging Markets Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "FGEN.L",
-   "Foresight Environmental Infrastructure Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "FR",
-   "First Industrial Realty Trust, Inc.",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "GAMA.L",
-   "Gamma Communications plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GCP.L",
-   "GCP Infrastructure Investments Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GEF",
-   "Greif, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GFTU.L",
-   "Grafton Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GNC.L",
-   "Greencore Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "GSCT.L",
-   "The Global Smaller Companies Trust Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HANA.L",
-   "Hansa Investment Company Limited",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HGT.L",
-   "HgCapital Trust Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HIK.L",
-   "Hikma Pharmaceuticals PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HLMA.L",
-   "Halma plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "HVPE.L",
-   "HarbourVest Global Private Equity Ltd.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "IAD.L",
-   "Invesco Asia Dragon Trust Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "IDCC",
-   "InterDigital, Inc.",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "IRT",
-   "Independence Realty Trust, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "ITRK.L",
-   "Intertek Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "IWG.L",
-   "International Workplace Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "JCH.L",
-   "JPMorgan Claverhouse Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "JGGI.L",
-   "JPMorgan Global Growth & Income Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KALMAR.HE",
-   "Kalmar Oyj",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KD",
-   "Kyndryl Holdings, Inc.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KIE.L",
-   "Kier Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "KRG",
-   "Kite Realty Group Trust",
-   "Umsatz unter 0.8 Mrd. CHF"
-  ],
-  [
-   "LEG.DE",
-   "LEG Immobilien SE",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "LXS.DE",
-   "LANXESS Aktiengesellschaft",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MAB.L",
-   "Mitchells & Butlers plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MEGP.L",
-   "ME Group International plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MGNS.L",
-   "Morgan Sindall Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MNG.L",
-   "M&G plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MRC.L",
-   "Mercantile Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "MRO.L",
-   "Melrose Industries PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "NAIT.L",
-   "North American Income Trust Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "NG.L",
-   "National Grid plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "NOD.OL",
-   "Nordic Semiconductor ASA",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "NVST",
-   "Envista Holdings Corporation",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "OCDO.L",
-   "Ocado Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "OXB.L",
-   "Oxford Biomedica plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PAF.L",
-   "Pan African Resources PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PCGH.L",
-   "Polar Capital Glb Healthcare Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PHI.L",
-   "Pacific Horizon Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "PTEC.L",
-   "Playtech plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "QQ.L",
-   "QinetiQ Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "RHIM.L",
-   "RHI Magnesita N.V.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "RKT.L",
-   "Reckitt Benckiser Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "RMV.L",
-   "Rightmove plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "RRTL.DE",
-   "RTL Group S.A.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "RTO.L",
-   "Rentokil Initial plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SHAW.L",
-   "Shawbrook Group PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SLR.MC",
-   "Solaria Energía y Medio Ambiente, S.A.",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SMWH.L",
-   "WH Smith PLC",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "SRP.L",
-   "Serco Group plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "STJ.L",
-   "St. James's Place plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TATE.L",
-   "Tate & Lyle plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TRN.L",
-   "Trainline plc",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
-   "TRY.L",
-   "TR Property Ord",
-   "Börsenwert unter 4 Mrd. CHF"
-  ],
-  [
    "UTG.L",
    "Unite Group PLC",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "WIZZ.L",
-   "Wizz Air Holdings Plc",
+   "VAU.AX",
+   "Vault Minerals Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "XPP.L",
-   "XP Power Limited",
+   "VEIL.L",
+   "Vietnam Enterprise Ord",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
-   "YETI",
-   "YETI Holdings, Inc.",
+   "VSVS.L",
+   "Vesuvius plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WAM.AX",
+   "WAM Capital Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "WHC.AX",
+   "Whitehaven Coal Limited",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "XPS.L",
+   "XPS Pensions Group plc",
+   "Börsenwert unter 4 Mrd. CHF"
+  ],
+  [
+   "ZIM.AX",
+   "Zimplats Holdings Limited",
    "Börsenwert unter 4 Mrd. CHF"
   ],
   [
@@ -2905,9 +3449,19 @@
    "doppelt, siehe 9988.HK"
   ],
   [
+   "RIO.AX",
+   "Rio Tinto Group",
+   "doppelt, siehe RIO"
+  ],
+  [
    "6758.T",
    "Sony Group Corporation",
    "doppelt, siehe SONY"
+  ],
+  [
+   "ABB.ST",
+   "ABB Ltd",
+   "doppelt, siehe ABBN.SW"
   ],
   [
    "UNA.AS",
@@ -2915,14 +3469,9 @@
    "doppelt, siehe ULVR.L"
   ],
   [
-   "ABBN.SW",
-   "ABB Ltd",
-   "doppelt, siehe ABB.ST"
-  ],
-  [
-   "RACE.MI",
-   "Ferrari N.V.",
-   "doppelt, siehe RACE"
+   "NEM.AX",
+   "Newmont Corporation",
+   "doppelt, siehe NEM"
   ],
   [
    "REN.AS",
@@ -2935,14 +3484,14 @@
    "doppelt, siehe 9984.T"
   ],
   [
-   "NTES",
-   "NetEase, Inc.",
-   "doppelt, siehe 9999.HK"
+   "RACE.MI",
+   "Ferrari N.V.",
+   "doppelt, siehe RACE"
   ],
   [
-   "NDA-FI.HE",
-   "Nordea Bank Abp",
-   "doppelt, siehe NDA-SE.ST"
+   "9999.HK",
+   "NetEase, Inc.",
+   "doppelt, siehe NTES"
   ],
   [
    "MTS.MC",
@@ -2950,14 +3499,19 @@
    "doppelt, siehe MT.AS"
   ],
   [
+   "STMMI.MI",
+   "STMicroelectronics N.V.",
+   "doppelt, siehe STMPA.PA"
+  ],
+  [
    "JD",
    "JD.com, Inc.",
    "doppelt, siehe 9618.HK"
   ],
   [
-   "STMPA.PA",
-   "STMicroelectronics N.V.",
-   "doppelt, siehe STMMI.MI"
+   "RMD.AX",
+   "ResMed Inc.",
+   "doppelt, siehe RMD"
   ],
   [
    "EQT",
@@ -2965,19 +3519,34 @@
    "doppelt, siehe EQT.ST"
   ],
   [
-   "9961.HK",
-   "Trip.com Group Limited",
-   "doppelt, siehe TCOM"
-  ],
-  [
    "FOX",
    "Fox Corporation",
    "doppelt, siehe FOXA"
   ],
   [
+   "9961.HK",
+   "Trip.com Group Limited",
+   "doppelt, siehe TCOM"
+  ],
+  [
    "BIDU",
    "Baidu, Inc.",
    "doppelt, siehe 9888.HK"
+  ],
+  [
+   "AMC.AX",
+   "Amcor plc",
+   "doppelt, siehe AMCR"
+  ],
+  [
+   "JHX.AX",
+   "James Hardie Industries plc",
+   "doppelt, siehe JHX"
+  ],
+  [
+   "NWS.AX",
+   "News Corporation",
+   "doppelt, siehe NWS"
   ],
   [
    "2057.HK",
@@ -2995,98 +3564,121 @@
    "doppelt, siehe LI"
   ],
   [
+   "APA.AX",
+   "APA Group",
+   "doppelt, siehe APA"
+  ],
+  [
    "STLAM.MI",
    "Stellantis N.V.",
    "doppelt, siehe STLAP.PA"
   ]
  ],
  "ohne_fv": [
+  "0267.HK",
   "1997.HK",
-  "4324.T",
-  "APO",
-  "ARES",
-  "BA",
-  "HR",
-  "LI",
-  "NET",
-  "SMCI",
-  "TKA.DE",
-  "VNO",
-  "VOW3.DE",
-  "WAT",
-  "0823.HK",
-  "6963.T",
-  "9502.T",
-  "AVAV",
-  "CARR",
-  "CLF",
-  "FISV",
-  "FLR",
-  "HOOD",
-  "STLAP.PA",
-  "SUI",
-  "APD",
-  "CPNG",
-  "DHER.DE",
-  "DRO.AX",
-  "GILD",
-  "KEP",
-  "LONN.SW",
-  "NEXI.MI",
-  "VTR",
-  "WLK",
-  "CLNX.MC",
-  "CRWD",
-  "GPN",
-  "IBKR",
-  "NIO",
-  "PAH3.DE",
-  "TSLA",
-  "XPEV",
-  "4755.T",
-  "7267.T",
-  "AAL",
-  "COIN",
-  "F",
-  "IRM",
-  "IVZ",
-  "KHC",
-  "LITE",
-  "MRNA",
-  "PANW",
-  "RYAN",
-  "TLN",
-  "TRMB",
-  "VMRK",
-  "0981.HK",
   "3690.HK",
   "4506.T",
-  "6594.T",
-  "7201.T",
-  "9888.HK",
-  "ARE",
-  "BRKR",
-  "CAR",
+  "APD",
+  "ARES",
   "CAVA",
-  "INTC",
-  "IP",
-  "MOS",
-  "ORSTED.CO",
+  "F",
+  "FISV",
+  "FLR",
+  "GILD",
+  "IBKR",
+  "MRNA",
+  "NET",
   "REXR",
   "SKYD",
-  "TTWO"
+  "TSLA",
+  "ULVR.L",
+  "VTR",
+  "WAT",
+  "0823.HK",
+  "4324.T",
+  "7267.T",
+  "AVAV",
+  "BA",
+  "CLNX.MC",
+  "CRWD",
+  "CSL.AX",
+  "DRO.AX",
+  "HR",
+  "MOS",
+  "TLN",
+  "VMRK",
+  "2618.HK",
+  "6594.T",
+  "7201.T",
+  "8TRA.DE",
+  "9888.HK",
+  "ABF.L",
+  "AON",
+  "CARR",
+  "GPN",
+  "MSCI",
+  "NEXI.MI",
+  "P",
+  "PAH3.DE",
+  "SIX2.DE",
+  "SMCI",
+  "TKA.DE",
+  "TTWO",
+  "V",
+  "WLK",
+  "XPEV",
+  "BRKR",
+  "ENB.TO",
+  "IRM",
+  "IVZ",
+  "KEP",
+  "LITE",
+  "LONN.SW",
+  "MA",
+  "PANW",
+  "PGHN.SW",
+  "PLTR",
+  "RYAN",
+  "VNO",
+  "6963.T",
+  "9502.T",
+  "ACI",
+  "COIN",
+  "CPNG",
+  "IFT.AX",
+  "INTC",
+  "IP",
+  "KHC",
+  "ORSTED.CO",
+  "STLAP.PA",
+  "VOW3.DE",
+  "0981.HK",
+  "4755.T",
+  "AAL",
+  "APO",
+  "ARE",
+  "BE",
+  "CA.PA",
+  "CAR",
+  "CLF",
+  "DHER.DE",
+  "LI",
+  "NIO",
+  "SUI",
+  "T.TO"
  ],
  "sektoren": {
-  "Industrials": 273,
-  "Real Estate": 65,
-  "Consumer Defensive": 77,
-  "Communication Services": 55,
-  "Energy": 56,
-  "Technology": 180,
-  "Healthcare": 127,
-  "Financial Services": 210,
-  "Consumer Cyclical": 176,
-  "Basic Materials": 68,
-  "Utilities": 70
+  "Industrials": 288,
+  "Real Estate": 75,
+  "Consumer Defensive": 84,
+  "Communication Services": 60,
+  "Energy": 62,
+  "Technology": 188,
+  "Healthcare": 133,
+  "Financial Services": 233,
+  "Consumer Cyclical": 187,
+  "Utilities": 76,
+  "Basic Materials": 88
  }
 }

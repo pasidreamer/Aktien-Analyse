@@ -1,7 +1,7 @@
 {
-"stand": "2026-11-28",
+"stand": "2026-12-05",
 "stufe": 2,
-"anzahl": 1946,
+"anzahl": 2185,
 "aktien": [
 {
 "symbol": "0001.HK",
@@ -1064,6 +1064,16 @@
 ]
 },
 {
+"symbol": "360.AX",
+"name": "Life360",
+"sektor_quelle": "Information Technology",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "3659.T",
 "name": "Nexon Co., Ltd.",
 "sektor_quelle": null,
@@ -1464,6 +1474,16 @@
 ]
 },
 {
+"symbol": "4DX.AX",
+"name": "4DMedical",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "5019.T",
 "name": "Idemitsu Kosan Co., Ltd",
 "sektor_quelle": null,
@@ -1691,6 +1711,16 @@
 "land": "Japan",
 "indizes": [
 "Nikkei 225"
+]
+},
+{
+"symbol": "5E2.SI",
+"name": "Seatrium Limited",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
 ]
 },
 {
@@ -3125,6 +3155,16 @@
 ]
 },
 {
+"symbol": "9CI.SI",
+"name": "CapitaLand Investment",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
 "symbol": "A",
 "name": "Agilent Technologies",
 "sektor_quelle": "Health Care",
@@ -3135,6 +3175,16 @@
 ]
 },
 {
+"symbol": "A17U.SI",
+"name": "CapitaLand Ascendas REIT",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
 "symbol": "A2A.MI",
 "name": "A2A",
 "sektor_quelle": "Utilities",
@@ -3142,6 +3192,16 @@
 "land": "Italien",
 "indizes": [
 "FTSE MIB"
+]
+},
+{
+"symbol": "A2M.AX",
+"name": "a2 Milk Company",
+"sektor_quelle": "Consumer Staples",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -3162,6 +3222,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 100"
+]
+},
+{
+"symbol": "AAI.AX",
+"name": "Alcoa",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -3292,6 +3362,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "ABX.TO",
+"name": "Barrick Mining Corporation",
+"sektor_quelle": "Basic Materials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -3505,6 +3585,16 @@
 ]
 },
 {
+"symbol": "AEM.TO",
+"name": "Agnico Eagle Mines Limited",
+"sektor_quelle": "Basic Materials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "AENA.MC",
 "name": "AENA",
 "sektor_quelle": "Aviation",
@@ -3555,6 +3645,16 @@
 ]
 },
 {
+"symbol": "AFI.AX",
+"name": "Australian Foundation Investment Company",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "AFL",
 "name": "Aflac",
 "sektor_quelle": "Financials",
@@ -3582,6 +3682,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "AGL.AX",
+"name": "AGL Energy",
+"sektor_quelle": "Utilities",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -3632,6 +3742,16 @@
 "land": "Frankreich",
 "indizes": [
 "CAC 40"
+]
+},
+{
+"symbol": "AIA.AX",
+"name": "Auckland International Airport Limited",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -3706,6 +3826,16 @@
 ]
 },
 {
+"symbol": "AJBU.SI",
+"name": "Keppel DC Reit",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
 "symbol": "AJG",
 "name": "Arthur J. Gallagher & Co.",
 "sektor_quelle": "Financials",
@@ -3723,16 +3853,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "AKRBP.OL",
-"name": "Aker BP",
-"sektor_quelle": "oil: crude producers",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
 ]
 },
 {
@@ -3763,6 +3883,16 @@
 "land": "Schweiz",
 "indizes": [
 "SMI"
+]
+},
+{
+"symbol": "ALD.AX",
+"name": "Ampol",
+"sektor_quelle": "Energy",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -3816,6 +3946,16 @@
 ]
 },
 {
+"symbol": "ALK.AX",
+"name": "Alkane Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "ALL",
 "name": "Allstate",
 "sektor_quelle": "Financials",
@@ -3823,6 +3963,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "ALL.AX",
+"name": "Aristocrat Leisure",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -3843,6 +3993,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "ALQ.AX",
+"name": "ALS",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -3896,6 +4056,16 @@
 ]
 },
 {
+"symbol": "ALX.AX",
+"name": "Atlas Arteria",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "AM",
 "name": "Antero Midstream",
 "sektor_quelle": "Energy",
@@ -3923,6 +4093,16 @@
 "land": "Dänemark",
 "indizes": [
 "OMX Copenhagen 25"
+]
+},
+{
+"symbol": "AMC.AX",
+"name": "Amcor",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -4003,6 +4183,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "AMP.AX",
+"name": "AMP",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -4116,6 +4306,16 @@
 ]
 },
 {
+"symbol": "ANN.AX",
+"name": "Ansell",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "ANTO.L",
 "name": "Antofagasta plc",
 "sektor_quelle": "Industrial Metals and Mining",
@@ -4123,6 +4323,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 100"
+]
+},
+{
+"symbol": "ANZ.AX",
+"name": "Australia & New Zealand Banking Group",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -4166,6 +4376,16 @@
 ]
 },
 {
+"symbol": "APA.AX",
+"name": "APA Group",
+"sektor_quelle": "Utilities",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "APD",
 "name": "Air Products",
 "sektor_quelle": "Materials",
@@ -4173,6 +4393,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "APE.AX",
+"name": "Eagers Automotive",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -4256,6 +4486,16 @@
 ]
 },
 {
+"symbol": "ARB.AX",
+"name": "ARB Corporation",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "ARE",
 "name": "Alexandria Real Estate Equities",
 "sektor_quelle": "Real Estate",
@@ -4273,6 +4513,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "ARG.AX",
+"name": "Argo Investments",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -4316,6 +4566,16 @@
 ]
 },
 {
+"symbol": "ASB.AX",
+"name": "Austal",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "ASC.L",
 "name": "ASOS",
 "sektor_quelle": "Retailers",
@@ -4343,6 +4603,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "ASK.AX",
+"name": "Abacus Storage King",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -4406,6 +4676,16 @@
 ]
 },
 {
+"symbol": "ASX.AX",
+"name": "ASX",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "AT1.DE",
 "name": "Aroundtown",
 "sektor_quelle": "Real estate",
@@ -4423,6 +4703,16 @@
 "land": "Schweden",
 "indizes": [
 "OMX Stockholm 30"
+]
+},
+{
+"symbol": "ATD.TO",
+"name": "Alimentation Couche-Tard Inc.",
+"sektor_quelle": "Consumer Cyclical",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -4493,6 +4783,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "AUB.AX",
+"name": "AUB Group",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -4646,6 +4946,16 @@
 ]
 },
 {
+"symbol": "AZJ.AX",
+"name": "Aurizon",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "AZM.MI",
 "name": "Azimut",
 "sektor_quelle": "Financial Services",
@@ -4763,6 +5073,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "BAM.TO",
+"name": "Brookfield Asset Management Ltd.",
+"sektor_quelle": "Financial Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -4906,6 +5226,16 @@
 ]
 },
 {
+"symbol": "BCE.TO",
+"name": "BCE Inc.",
+"sektor_quelle": "Communication Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "BCG.L",
 "name": "Baltic Classifieds",
 "sektor_quelle": "Consumer Digital Services",
@@ -4986,6 +5316,16 @@
 ]
 },
 {
+"symbol": "BEN.AX",
+"name": "Bendigo & Adelaide Bank",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "BESI.AS",
 "name": "BE Semiconductors",
 "sektor_quelle": "Technology",
@@ -5003,6 +5343,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "BFL.AX",
+"name": "BSP Financial Group",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -5026,6 +5376,16 @@
 ]
 },
 {
+"symbol": "BGA.AX",
+"name": "Bega Cheese",
+"sektor_quelle": "Consumer Staples",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "BGEO.L",
 "name": "Lion Finance Group",
 "sektor_quelle": "Banks",
@@ -5043,6 +5403,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "BGL.AX",
+"name": "Bellevue Gold",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -5073,6 +5443,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "BHP.AX",
+"name": "BHP",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -5123,6 +5503,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "BIP-UN.TO",
+"name": "Brookfield Infrastructure Partners L.P.",
+"sektor_quelle": "Utilities",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -5216,6 +5606,16 @@
 ]
 },
 {
+"symbol": "BMO.TO",
+"name": "Bank of Montreal",
+"sektor_quelle": "Financial Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "BMPS.MI",
 "name": "Banca Monte dei Paschi di Siena",
 "sektor_quelle": "Banks",
@@ -5276,6 +5676,26 @@
 ]
 },
 {
+"symbol": "BN.TO",
+"name": "Brookfield Corporation",
+"sektor_quelle": "Financial Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "BN4.SI",
+"name": "Keppel Corporation",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
 "symbol": "BNKR.L",
 "name": "Bankers Investment Trust",
 "sektor_quelle": "Investment Trusts",
@@ -5306,6 +5726,16 @@
 ]
 },
 {
+"symbol": "BNS.TO",
+"name": "Bank of Nova Scotia",
+"sektor_quelle": "Financial Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "BNY",
 "name": "BNY Mellon",
 "sektor_quelle": "Financials",
@@ -5333,6 +5763,16 @@
 "land": "Schweden",
 "indizes": [
 "OMX Stockholm 30"
+]
+},
+{
+"symbol": "BOQ.AX",
+"name": "Bank of Queensland",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -5396,6 +5836,16 @@
 ]
 },
 {
+"symbol": "BPT.AX",
+"name": "Beach Energy",
+"sektor_quelle": "Energy",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "BPT.L",
 "name": "Bridgepoint Group",
 "sektor_quelle": "Financial Services",
@@ -5433,6 +5883,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "BRG.AX",
+"name": "Breville Group",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -5516,6 +5976,26 @@
 ]
 },
 {
+"symbol": "BS6.SI",
+"name": "Yangzijiang Shipbuilding Holdings [zh]",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
+"symbol": "BSL.AX",
+"name": "BlueScope",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "BSX",
 "name": "Boston Scientific",
 "sektor_quelle": "Health Care",
@@ -5566,6 +6046,16 @@
 ]
 },
 {
+"symbol": "BUOU.SI",
+"name": "Frasers Logistics & Commercial Trust",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
 "symbol": "BURL",
 "name": "Burlington Stores",
 "sektor_quelle": "Consumer Discretionary",
@@ -5606,13 +6096,13 @@
 ]
 },
 {
-"symbol": "BWLPG.OL",
-"name": "BW LPG",
-"sektor_quelle": "marine transportation",
-"region": "Europa",
-"land": "Norwegen",
+"symbol": "BWP.AX",
+"name": "BWP Trust",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
 "indizes": [
-"OBX"
+"S&P/ASX 200"
 ]
 },
 {
@@ -5643,6 +6133,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "BXB.AX",
+"name": "Brambles",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -5706,6 +6206,36 @@
 ]
 },
 {
+"symbol": "C09.SI",
+"name": "City Developments Limited",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
+"symbol": "C38U.SI",
+"name": "CapitaLand Integrated Commercial Trust",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
+"symbol": "C6L.SI",
+"name": "Singapore Airlines",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
 "symbol": "CA.PA",
 "name": "Carrefour",
 "sektor_quelle": "Consumer Defensive",
@@ -5736,6 +6266,16 @@
 ]
 },
 {
+"symbol": "CAE.TO",
+"name": "CAE Inc.",
+"sektor_quelle": "Industrials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "CAH",
 "name": "Cardinal Health",
 "sektor_quelle": "Health Care",
@@ -5763,6 +6303,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "CAR.AX",
+"name": "CAR Group",
+"sektor_quelle": "Communication Services",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -5833,6 +6383,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "CBA.AX",
+"name": "Commonwealth Bank",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -5956,6 +6516,36 @@
 ]
 },
 {
+"symbol": "CCL-B.TO",
+"name": "CCL Industries Inc.",
+"sektor_quelle": "Consumer Cyclical",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "CCO.TO",
+"name": "Cameco Corporation",
+"sektor_quelle": "Energy",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "CDA.AX",
+"name": "Codan",
+"sektor_quelle": "Information Technology",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "CDE",
 "name": "Coeur Mining",
 "sektor_quelle": "Materials",
@@ -6016,6 +6606,16 @@
 ]
 },
 {
+"symbol": "CEN.AX",
+"name": "Contact Energy",
+"sektor_quelle": "Utilities",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "CF",
 "name": "CF Industries",
 "sektor_quelle": "Materials",
@@ -6066,6 +6666,16 @@
 ]
 },
 {
+"symbol": "CGF.AX",
+"name": "Challenger",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "CGNX",
 "name": "Cognex",
 "sektor_quelle": "Information Technology",
@@ -6083,6 +6693,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "CHC.AX",
+"name": "Charter Hall",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -6206,6 +6826,16 @@
 ]
 },
 {
+"symbol": "CIA.AX",
+"name": "Champion Iron",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "CIEN",
 "name": "Ciena",
 "sektor_quelle": "Information Technology",
@@ -6223,6 +6853,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "CIP.AX",
+"name": "Centuria Industrial REIT",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -6286,6 +6926,26 @@
 ]
 },
 {
+"symbol": "CLS.TO",
+"name": "Celestica Inc.",
+"sektor_quelle": "Information Technology",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "CLW.AX",
+"name": "Charter Hall Long WALE REIT",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "CLX",
 "name": "Clorox",
 "sektor_quelle": "Consumer Staples",
@@ -6293,6 +6953,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "CM.TO",
+"name": "Canadian Imperial Bank of Commerce",
+"sektor_quelle": "Financial Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -6353,6 +7023,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "CMM.AX",
+"name": "Capricorn Metals",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -6426,6 +7106,36 @@
 ]
 },
 {
+"symbol": "CNQ.TO",
+"name": "Canadian Natural Resources Limited",
+"sektor_quelle": "Energy",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "CNR.TO",
+"name": "Canadian National Railway Company",
+"sektor_quelle": "Industrials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "CNU.AX",
+"name": "Chorus",
+"sektor_quelle": "Communication Services",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "CNX",
 "name": "CNX Resources",
 "sektor_quelle": "Energy",
@@ -6456,6 +7166,16 @@
 ]
 },
 {
+"symbol": "COH.AX",
+"name": "Cochlear",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "COHR",
 "name": "Coherent Corp.",
 "sektor_quelle": "Information Technology",
@@ -6483,6 +7203,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "COL.AX",
+"name": "Coles Group",
+"sektor_quelle": "Consumer Staples",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -6606,6 +7336,16 @@
 ]
 },
 {
+"symbol": "CP.TO",
+"name": "Canadian Pacific Kansas City Limited",
+"sektor_quelle": "Industrials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "CPAY",
 "name": "Corpay",
 "sektor_quelle": "Financials",
@@ -6663,6 +7403,26 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "CPU.AX",
+"name": "Computershare",
+"sektor_quelle": "Information Technology",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "CQR.AX",
+"name": "Charter Hall Retail REIT",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -6776,6 +7536,16 @@
 ]
 },
 {
+"symbol": "CSC.AX",
+"name": "Capstone Copper",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "CSCO",
 "name": "Cisco",
 "sektor_quelle": "Information Technology",
@@ -6806,6 +7576,16 @@
 ]
 },
 {
+"symbol": "CSL.AX",
+"name": "CSL",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "CSN.L",
 "name": "Chesnara",
 "sektor_quelle": "Life Insurance",
@@ -6813,6 +7593,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "CSU.TO",
+"name": "Constellation Software Inc.",
+"sektor_quelle": "Information Technology",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -6833,6 +7623,26 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "CTC-A.TO",
+"name": "Canadian Tire Corporation Limited",
+"sektor_quelle": "Consumer Cyclical",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "CTD.AX",
+"name": "Corporate Travel Management",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -6916,6 +7726,16 @@
 ]
 },
 {
+"symbol": "CVE.TO",
+"name": "Cenovus Energy Inc.",
+"sektor_quelle": "Energy",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "CVLT",
 "name": "CommVault Systems",
 "sektor_quelle": "Information Technology",
@@ -6996,6 +7816,16 @@
 ]
 },
 {
+"symbol": "CWY.AX",
+"name": "Cleanaway",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "CXT",
 "name": "Crane NXT",
 "sektor_quelle": "Information Technology",
@@ -7003,6 +7833,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "CYL.AX",
+"name": "Catalyst Metals",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -7023,6 +7863,26 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "D01.SI",
+"name": "DFI Retail Group Holdings Limited",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
+"symbol": "D05.SI",
+"name": "DBS Group Holdings",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
 ]
 },
 {
@@ -7083,6 +7943,16 @@
 "land": "Deutschland",
 "indizes": [
 "DAX"
+]
+},
+{
+"symbol": "DBI.AX",
+"name": "Dalrymple Bay Infrastructure",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -7336,13 +8206,13 @@
 ]
 },
 {
-"symbol": "DNB.OL",
-"name": "DNB Bank",
-"sektor_quelle": "banks",
-"region": "Europa",
-"land": "Norwegen",
+"symbol": "DNL.AX",
+"name": "Dyno Nobel",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
 "indizes": [
-"OBX"
+"S&P/ASX 200"
 ]
 },
 {
@@ -7406,6 +8276,16 @@
 ]
 },
 {
+"symbol": "DOL.TO",
+"name": "Dollarama Inc.",
+"sektor_quelle": "Consumer Staples",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "DOM.L",
 "name": "Domino's Pizza",
 "sektor_quelle": "Travel & Leisure",
@@ -7436,6 +8316,16 @@
 ]
 },
 {
+"symbol": "DOW.AX",
+"name": "Downer Group",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "DPLM.L",
 "name": "Diploma",
 "sektor_quelle": "Industrial Support Services",
@@ -7463,6 +8353,26 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "DRO.AX",
+"name": "Droneshield",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "DRR.AX",
+"name": "Deterra Royalties",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -7616,6 +8526,16 @@
 ]
 },
 {
+"symbol": "DXS.AX",
+"name": "Dexus",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "DY",
 "name": "Dycom Industries",
 "sektor_quelle": "Industrials",
@@ -7623,6 +8543,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "DYL.AX",
+"name": "Deep Yellow",
+"sektor_quelle": "Energy",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -7643,6 +8573,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "EBO.AX",
+"name": "EBOS Group",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -7693,6 +8633,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "EDV.AX",
+"name": "Endeavour Group",
+"sektor_quelle": "Consumer Staples",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -7816,16 +8766,6 @@
 ]
 },
 {
-"symbol": "ELISA.HE",
-"name": "Elisa",
-"sektor_quelle": "Communication Services",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
-]
-},
-{
 "symbol": "ELM.L",
 "name": "Elementis",
 "sektor_quelle": "Chemicals",
@@ -7853,6 +8793,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "EMA.TO",
+"name": "Emera Incorporated",
+"sektor_quelle": "Utilities",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -7886,6 +8836,16 @@
 ]
 },
 {
+"symbol": "EMR.AX",
+"name": "Emerald Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "EN.PA",
 "name": "Bouygues",
 "sektor_quelle": "Industrials",
@@ -7893,6 +8853,16 @@
 "land": "Frankreich",
 "indizes": [
 "CAC 40"
+]
+},
+{
+"symbol": "ENB.TO",
+"name": "Enbridge Inc.",
+"sektor_quelle": "Energy",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -8036,6 +9006,16 @@
 ]
 },
 {
+"symbol": "EOS.AX",
+"name": "Electro Optic Systems Holdings",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "EPI-A.ST",
 "name": "Epiroc A",
 "sektor_quelle": "Industrials",
@@ -8073,16 +9053,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "EQNR.OL",
-"name": "Equinor",
-"sektor_quelle": "integrated oil and gas",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
 ]
 },
 {
@@ -8236,6 +9206,16 @@
 ]
 },
 {
+"symbol": "EVN.AX",
+"name": "Evolution Mining",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "EVO.ST",
 "name": "Evolution",
 "sektor_quelle": "Consumer Discretionary",
@@ -8263,6 +9243,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "EVT.AX",
+"name": "EVT",
+"sektor_quelle": "Communication Services",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -8446,6 +9436,16 @@
 ]
 },
 {
+"symbol": "F34.SI",
+"name": "Wilmar International",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
 "symbol": "FAF",
 "name": "First American Financial Corporation",
 "sektor_quelle": "Financials",
@@ -8503,6 +9503,16 @@
 "land": "Italien",
 "indizes": [
 "FTSE MIB"
+]
+},
+{
+"symbol": "FBU.AX",
+"name": "Fletcher Building",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -8663,6 +9673,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "FFH.TO",
+"name": "Fairfax Financial Holdings Limited",
+"sektor_quelle": "Financial Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -8856,6 +9876,26 @@
 ]
 },
 {
+"symbol": "FLT.AX",
+"name": "Flight Centre Travel Group",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "FM.TO",
+"name": "First Quantum Minerals Ltd.",
+"sektor_quelle": "Basic Materials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "FME.DE",
 "name": "Fresenius Medical Care",
 "sektor_quelle": "Healthcare",
@@ -8863,6 +9903,16 @@
 "land": "Deutschland",
 "indizes": [
 "DAX"
+]
+},
+{
+"symbol": "FMG.AX",
+"name": "Fortescue",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -8916,6 +9966,16 @@
 ]
 },
 {
+"symbol": "FNV.TO",
+"name": "Franco-Nevada Corporation",
+"sektor_quelle": "Basic Materials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "FORM",
 "name": "FormFactor",
 "sektor_quelle": "Information Technology",
@@ -8923,16 +9983,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "FORTUM.HE",
-"name": "Fortum",
-"sektor_quelle": "Utilities",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
 ]
 },
 {
@@ -8983,6 +10033,16 @@
 "land": "Deutschland",
 "indizes": [
 "MDAX"
+]
+},
+{
+"symbol": "FPH.AX",
+"name": "Fisher & Paykel Healthcare",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -9037,16 +10097,6 @@
 ]
 },
 {
-"symbol": "FRO.OL",
-"name": "Frontline",
-"sektor_quelle": "marine transportation",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
-]
-},
-{
 "symbol": "FRT",
 "name": "Federal Realty Investment Trust",
 "sektor_quelle": "Real Estate",
@@ -9054,6 +10104,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "FRW.AX",
+"name": "Freightways Group",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -9087,6 +10147,16 @@
 ]
 },
 {
+"symbol": "FSV.TO",
+"name": "FirstService Corporation",
+"sektor_quelle": "Real Estate",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "FTI",
 "name": "TechnipFMC",
 "sektor_quelle": "Energy",
@@ -9104,6 +10174,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "FTS.TO",
+"name": "Fortis Inc.",
+"sektor_quelle": "Utilities",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -9134,6 +10214,16 @@
 "land": "Italien",
 "indizes": [
 "FTSE MIB"
+]
+},
+{
+"symbol": "G13.SI",
+"name": "Genting Singapore PLC",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
 ]
 },
 {
@@ -9259,6 +10349,16 @@
 ]
 },
 {
+"symbol": "GDG.AX",
+"name": "Generation Development Group",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "GDWN.L",
 "name": "Goodwin",
 "sektor_quelle": "General Industrials",
@@ -9369,6 +10469,16 @@
 ]
 },
 {
+"symbol": "GGP.AX",
+"name": "Greatland Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "GHC",
 "name": "Graham Holdings",
 "sektor_quelle": "Consumer Discretionary",
@@ -9376,6 +10486,26 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "GIB-A.TO",
+"name": "CGI Inc.",
+"sektor_quelle": "Information Technology",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "GIL.TO",
+"name": "Gildan Activewear Inc.",
+"sektor_quelle": "Consumer Cyclical",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -9406,16 +10536,6 @@
 "land": "Schweiz",
 "indizes": [
 "SMI"
-]
-},
-{
-"symbol": "GJF.OL",
-"name": "Gjensidige Forsikring",
-"sektor_quelle": "full line insurance",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
 ]
 },
 {
@@ -9499,6 +10619,16 @@
 ]
 },
 {
+"symbol": "GMD.AX",
+"name": "Genesis Minerals",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "GME",
 "name": "GameStop",
 "sektor_quelle": "Consumer Discretionary",
@@ -9519,6 +10649,16 @@
 ]
 },
 {
+"symbol": "GMG.AX",
+"name": "Goodman Group",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "GN.CO",
 "name": "GN Store Nord",
 "sektor_quelle": "Health Care",
@@ -9536,6 +10676,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "GNE.AX",
+"name": "Genesis Energy",
+"sektor_quelle": "Utilities",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -9566,16 +10716,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "GOGL.OL",
-"name": "Golden Ocean Group",
-"sektor_quelle": "marine transportation",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
 ]
 },
 {
@@ -9636,6 +10776,26 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "GPT.AX",
+"name": "GPT Group",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "GQG.AX",
+"name": "GQG Partners",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -9779,6 +10939,26 @@
 ]
 },
 {
+"symbol": "H.TO",
+"name": "Hydro One Limited",
+"sektor_quelle": "Utilities",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "H78.SI",
+"name": "Hongkong Land Holdings",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
 "symbol": "HAE",
 "name": "Haemonetics",
 "sektor_quelle": "Health Care",
@@ -9786,16 +10966,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "HAFNI.OL",
-"name": "Hafnia Limited",
-"sektor_quelle": "marine transportation",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
 ]
 },
 {
@@ -9859,16 +11029,6 @@
 ]
 },
 {
-"symbol": "HAUTO.OL",
-"name": "Höegh Autoliners ASA",
-"sektor_quelle": "marine transportation",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
-]
-},
-{
 "symbol": "HBAN",
 "name": "Huntington Bancshares",
 "sektor_quelle": "Financials",
@@ -9916,6 +11076,16 @@
 "land": "Indien",
 "indizes": [
 "ADR Asien"
+]
+},
+{
+"symbol": "HDN.AX",
+"name": "HomeCo Daily Needs REIT",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -10026,16 +11196,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "HIAB.HE",
-"name": "Hiab",
-"sektor_quelle": "Industrials",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
 ]
 },
 {
@@ -10449,6 +11609,16 @@
 ]
 },
 {
+"symbol": "HUB.AX",
+"name": "HUB24",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "HUBB",
 "name": "Hubbell Incorporated",
 "sektor_quelle": "Industrials",
@@ -10469,16 +11639,6 @@
 ]
 },
 {
-"symbol": "HUH1V.HE",
-"name": "Huhtamäki",
-"sektor_quelle": "Industrials",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
-]
-},
-{
 "symbol": "HUM",
 "name": "Humana",
 "sektor_quelle": "Health Care",
@@ -10486,6 +11646,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "HVN.AX",
+"name": "Harvey Norman",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -10556,6 +11726,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "IAG.AX",
+"name": "Insurance Australia Group",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -10719,6 +11899,16 @@
 ]
 },
 {
+"symbol": "IFC.TO",
+"name": "Intact Financial Corporation",
+"sektor_quelle": "Financial Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "IFF",
 "name": "International Flavors & Fragrances",
 "sektor_quelle": "Materials",
@@ -10726,6 +11916,26 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "IFL.AX",
+"name": "Insignia Financial",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "IFT.AX",
+"name": "Infratil",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -10749,6 +11959,16 @@
 ]
 },
 {
+"symbol": "IGET.L",
+"name": "Invesco Global Equity Income Trust",
+"sektor_quelle": "Investment Trusts",
+"region": "Europa",
+"land": "Grossbritannien",
+"indizes": [
+"FTSE 250"
+]
+},
+{
 "symbol": "IGG.L",
 "name": "IG Group",
 "sektor_quelle": "Investment Banking and Brokerage Services",
@@ -10756,6 +11976,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 100"
+]
+},
+{
+"symbol": "IGO.AX",
+"name": "IGO",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -10799,6 +12029,16 @@
 ]
 },
 {
+"symbol": "ILU.AX",
+"name": "Iluka Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "IMB.L",
 "name": "Imperial Brands",
 "sektor_quelle": "Tobacco",
@@ -10819,6 +12059,16 @@
 ]
 },
 {
+"symbol": "IMD.AX",
+"name": "IMDEX",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "IMI.L",
 "name": "IMI",
 "sektor_quelle": "Electronic and Electrical Equipment",
@@ -10826,6 +12076,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 100"
+]
+},
+{
+"symbol": "IMO.TO",
+"name": "Imperial Oil Limited",
+"sektor_quelle": "Energy",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -11169,6 +12429,26 @@
 ]
 },
 {
+"symbol": "J36.SI",
+"name": "Jardine Matheson Holdings Limited",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
+"symbol": "J69U.SI",
+"name": "Frasers Centrepoint Trust",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
 "symbol": "JAM.L",
 "name": "JPMorgan American Investment Trust",
 "sektor_quelle": "Investment Trusts",
@@ -11186,6 +12466,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "JBH.AX",
+"name": "JB Hi-Fi",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -11339,6 +12629,16 @@
 ]
 },
 {
+"symbol": "JHX.AX",
+"name": "James Hardie",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "JKHY",
 "name": "Jack Henry & Associates",
 "sektor_quelle": "Financials",
@@ -11439,13 +12739,13 @@
 ]
 },
 {
-"symbol": "KALMAR.HE",
-"name": "Kalmar [fi] B",
-"sektor_quelle": "Industrials",
-"region": "Europa",
-"land": "Finnland",
+"symbol": "K.TO",
+"name": "Kinross Gold Corporation",
+"sektor_quelle": "Basic Materials",
+"region": "Kanada",
+"land": "Kanada",
 "indizes": [
-"OMX Helsinki 25"
+"S&P/TSX 60"
 ]
 },
 {
@@ -11489,16 +12789,6 @@
 ]
 },
 {
-"symbol": "KCR.HE",
-"name": "Konecranes",
-"sektor_quelle": "Industrials",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
-]
-},
-{
 "symbol": "KD",
 "name": "Kyndryl",
 "sektor_quelle": "Information Technology",
@@ -11519,16 +12809,6 @@
 ]
 },
 {
-"symbol": "KEMIRA.HE",
-"name": "Kemira",
-"sektor_quelle": "Materials",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
-]
-},
-{
 "symbol": "KEP",
 "name": "KEP",
 "sektor_quelle": null,
@@ -11546,16 +12826,6 @@
 "land": "Frankreich",
 "indizes": [
 "CAC 40"
-]
-},
-{
-"symbol": "KESKOB.HE",
-"name": "Kesko B",
-"sektor_quelle": "Consumer Staples",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
 ]
 },
 {
@@ -11689,16 +12959,6 @@
 ]
 },
 {
-"symbol": "KNEBV.HE",
-"name": "KONE",
-"sektor_quelle": "Industrials",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
-]
-},
-{
 "symbol": "KNF",
 "name": "Knife River Corporation",
 "sektor_quelle": "Materials",
@@ -11746,26 +13006,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "KOG.OL",
-"name": "Kongsberg Gruppen",
-"sektor_quelle": "diversified industrials",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
-]
-},
-{
-"symbol": "KOJAMO.HE",
-"name": "Kojamo [fi]",
-"sektor_quelle": "Real Estate",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
 ]
 },
 {
@@ -11846,6 +13086,26 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "L.TO",
+"name": "Loblaw Companies Limited",
+"sektor_quelle": "Consumer Staples",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "L1G.AX",
+"name": "L1 Group",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -12049,6 +13309,16 @@
 ]
 },
 {
+"symbol": "LLC.AX",
+"name": "Lendlease",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "LLOY.L",
 "name": "Lloyds Banking Group",
 "sektor_quelle": "Banks",
@@ -12109,6 +13379,16 @@
 ]
 },
 {
+"symbol": "LNW.AX",
+"name": "Light & Wonder",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "LOG.MC",
 "name": "Logista",
 "sektor_quelle": "Logistics",
@@ -12146,6 +13426,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "LOV.AX",
+"name": "Lovisa",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -12219,6 +13509,16 @@
 ]
 },
 {
+"symbol": "LSF.AX",
+"name": "L1 Long Short Fund",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "LSTR",
 "name": "Landstar System",
 "sektor_quelle": "Industrials",
@@ -12236,6 +13536,16 @@
 "land": "Italien",
 "indizes": [
 "FTSE MIB"
+]
+},
+{
+"symbol": "LTR.AX",
+"name": "Liontown Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -12299,6 +13609,16 @@
 ]
 },
 {
+"symbol": "LYC.AX",
+"name": "Lynas Rare Earths",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "LYV",
 "name": "Live Nation Entertainment",
 "sektor_quelle": "Communication Services",
@@ -12316,6 +13636,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "M44U.SI",
+"name": "Mapletree Logistics Trust",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
 ]
 },
 {
@@ -12367,16 +13697,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "MANTA.HE",
-"name": "Mandatum [fi]",
-"sektor_quelle": "Financials",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
 ]
 },
 {
@@ -12490,6 +13810,16 @@
 ]
 },
 {
+"symbol": "MCY.AX",
+"name": "Mercury NZ",
+"sektor_quelle": "Utilities",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "MDLZ",
 "name": "Mondelez International",
 "sektor_quelle": "Consumer Staples",
@@ -12507,6 +13837,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "ME8U.SI",
+"name": "Mapletree Industrial Trust",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
 ]
 },
 {
@@ -12550,13 +13890,53 @@
 ]
 },
 {
-"symbol": "METSO.HE",
-"name": "Metso",
-"sektor_quelle": "Industrials",
-"region": "Europa",
-"land": "Finnland",
+"symbol": "MEZ.AX",
+"name": "Meridian Energy",
+"sektor_quelle": "Utilities",
+"region": "Australien",
+"land": "Australien",
 "indizes": [
-"OMX Helsinki 25"
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "MFC.TO",
+"name": "Manulife Financial Corporation",
+"sektor_quelle": "Financial Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "MFF.AX",
+"name": "MFF Capital Investments",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "MFG.AX",
+"name": "Magellan Financial Group",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "MG.TO",
+"name": "Magna International Inc.",
+"sektor_quelle": "Consumer Cyclical",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -12590,6 +13970,16 @@
 ]
 },
 {
+"symbol": "MGR.AX",
+"name": "Mirvac",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "MIDD",
 "name": "Middleby",
 "sektor_quelle": "Industrials",
@@ -12597,6 +13987,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "MIN.AX",
+"name": "Mineral Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -12687,6 +14087,16 @@
 "land": "Indien",
 "indizes": [
 "ADR Asien"
+]
+},
+{
+"symbol": "MND.AX",
+"name": "Monadelphous Group",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -12830,16 +14240,6 @@
 ]
 },
 {
-"symbol": "MOWI.OL",
-"name": "Mowi",
-"sektor_quelle": "farming, fishing, ranching and plantations",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
-]
-},
-{
 "symbol": "MP",
 "name": "MP Materials",
 "sektor_quelle": "Materials",
@@ -12860,13 +14260,13 @@
 ]
 },
 {
-"symbol": "MPCC.OL",
-"name": "MPC Container Ships",
-"sektor_quelle": "marine transportation",
-"region": "Europa",
-"land": "Norwegen",
+"symbol": "MPL.AX",
+"name": "Medibank",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
 "indizes": [
-"OBX"
+"S&P/ASX 200"
 ]
 },
 {
@@ -12877,6 +14277,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "MQG.AX",
+"name": "Macquarie Group",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -12960,6 +14370,16 @@
 ]
 },
 {
+"symbol": "MRU.TO",
+"name": "Metro Inc.",
+"sektor_quelle": "Consumer Staples",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "MRVL",
 "name": "Marvell Technology",
 "sektor_quelle": "Information Technology",
@@ -12987,6 +14407,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "MSB.AX",
+"name": "Mesoblast",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -13121,6 +14551,16 @@
 ]
 },
 {
+"symbol": "MTS.AX",
+"name": "Metcash",
+"sektor_quelle": "Consumer Staples",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "MTS.MC",
 "name": "ArcelorMittal",
 "sektor_quelle": "Steel",
@@ -13211,6 +14651,16 @@
 ]
 },
 {
+"symbol": "MXT.AX",
+"name": "Metrics Master Income Trust",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "MYI.L",
 "name": "Murray International Trust",
 "sektor_quelle": "Investment Trusts",
@@ -13231,6 +14681,16 @@
 ]
 },
 {
+"symbol": "N2IU.SI",
+"name": "Mapletree Pan Asia Commercial Trust",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
 "symbol": "N91.L",
 "name": "Ninety One",
 "sektor_quelle": "Financial Services",
@@ -13238,6 +14698,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "NAB.AX",
+"name": "National Australia Bank",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -13258,16 +14728,6 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
-]
-},
-{
-"symbol": "NAS.OL",
-"name": "Norwegian Air Shuttle",
-"sektor_quelle": "airlines",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
 ]
 },
 {
@@ -13308,16 +14768,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "NDA-FI.HE",
-"name": "Nordea",
-"sektor_quelle": "Financials",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
 ]
 },
 {
@@ -13401,6 +14851,16 @@
 ]
 },
 {
+"symbol": "NEM.AX",
+"name": "Newmont",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "NEM.DE",
 "name": "Nemetschek",
 "sektor_quelle": "Software",
@@ -13418,16 +14878,6 @@
 "land": "Schweiz",
 "indizes": [
 "SMI"
-]
-},
-{
-"symbol": "NESTE.HE",
-"name": "Neste",
-"sektor_quelle": "Energy",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
 ]
 },
 {
@@ -13481,13 +14931,23 @@
 ]
 },
 {
-"symbol": "NHY.OL",
-"name": "Norsk Hydro",
-"sektor_quelle": "aluminum",
-"region": "Europa",
-"land": "Norwegen",
+"symbol": "NHC.AX",
+"name": "New Hope",
+"sektor_quelle": "Energy",
+"region": "Australien",
+"land": "Australien",
 "indizes": [
-"OBX"
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "NHF.AX",
+"name": "Nib",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -13508,6 +14968,16 @@
 "land": "Schweden",
 "indizes": [
 "OMX Stockholm 30"
+]
+},
+{
+"symbol": "NIC.AX",
+"name": "Nickel Industries",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -13591,26 +15061,6 @@
 ]
 },
 {
-"symbol": "NOD.OL",
-"name": "Nordic Semiconductor",
-"sektor_quelle": "semiconductors",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
-]
-},
-{
-"symbol": "NOKIA.HE",
-"name": "Nokia",
-"sektor_quelle": "Information Technology",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
-]
-},
-{
 "symbol": "NOV",
 "name": "NOV Inc.",
 "sektor_quelle": "Energy",
@@ -13691,6 +15141,26 @@
 ]
 },
 {
+"symbol": "NSR.AX",
+"name": "National Storage",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "NST.AX",
+"name": "Northern Star Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "NTAP",
 "name": "NetApp",
 "sektor_quelle": "Information Technology",
@@ -13728,6 +15198,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "NTR.TO",
+"name": "Nutrien Ltd.",
+"sektor_quelle": "Basic Materials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -13801,6 +15281,26 @@
 ]
 },
 {
+"symbol": "NWH.AX",
+"name": "NRW Holdings",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "NWL.AX",
+"name": "Netwealth Group",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "NWS",
 "name": "News Corp (Class B)",
 "sektor_quelle": "Communication Services",
@@ -13811,6 +15311,16 @@
 ]
 },
 {
+"symbol": "NWS.AX",
+"name": "News Corp Class B",
+"sektor_quelle": "Communication Services",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "NWSA",
 "name": "News Corp (Class A)",
 "sektor_quelle": "Communication Services",
@@ -13818,6 +15328,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "NXG.AX",
+"name": "Nexgen Energy",
+"sektor_quelle": "Energy",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -13851,6 +15371,16 @@
 ]
 },
 {
+"symbol": "NXT.AX",
+"name": "NextDC",
+"sektor_quelle": "Information Technology",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "NXT.L",
 "name": "Next plc",
 "sektor_quelle": "Retailers",
@@ -13878,6 +15408,26 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "O39.SI",
+"name": "OCBC Bank",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
+"symbol": "OBM.AX",
+"name": "Ora Banda Mining",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -14071,6 +15621,16 @@
 ]
 },
 {
+"symbol": "ORA.AX",
+"name": "Orora",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "ORA.PA",
 "name": "Orange",
 "sektor_quelle": "Communication Services",
@@ -14091,6 +15651,16 @@
 ]
 },
 {
+"symbol": "ORG.AX",
+"name": "Origin Energy",
+"sektor_quelle": "Utilities",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "ORI",
 "name": "Old Republic International",
 "sektor_quelle": "Financials",
@@ -14101,13 +15671,13 @@
 ]
 },
 {
-"symbol": "ORK.OL",
-"name": "Orkla",
-"sektor_quelle": "food products",
-"region": "Europa",
-"land": "Norwegen",
+"symbol": "ORI.AX",
+"name": "Orica",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
 "indizes": [
-"OBX"
+"S&P/ASX 200"
 ]
 },
 {
@@ -14118,16 +15688,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "ORNBV.HE",
-"name": "Orion",
-"sektor_quelle": "Health Care",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
 ]
 },
 {
@@ -14161,6 +15721,16 @@
 ]
 },
 {
+"symbol": "OTEX.TO",
+"name": "Open Text Corporation",
+"sektor_quelle": "Information Technology",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "OTIS",
 "name": "Otis Worldwide",
 "sektor_quelle": "Industrials",
@@ -14168,16 +15738,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "OUT1V.HE",
-"name": "Outokumpu",
-"sektor_quelle": "Materials",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
 ]
 },
 {
@@ -14398,6 +15958,26 @@
 "land": "China",
 "indizes": [
 "ADR Asien"
+]
+},
+{
+"symbol": "PDI.AX",
+"name": "Predictive Discovery",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "PDN.AX",
+"name": "Paladin Energy",
+"sektor_quelle": "Energy",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -14681,6 +16261,16 @@
 ]
 },
 {
+"symbol": "PLS.AX",
+"name": "PLS Group",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "PLTR",
 "name": "Palantir Technologies",
 "sektor_quelle": "Information Technology",
@@ -14711,6 +16301,26 @@
 ]
 },
 {
+"symbol": "PME.AX",
+"name": "Pro Medicus",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "PMV.AX",
+"name": "Premier Investments",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "PNC",
 "name": "PNC Financial Services",
 "sektor_quelle": "Financials",
@@ -14738,6 +16348,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "PNI.AX",
+"name": "Pinnacle Investment Management",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -14821,6 +16441,16 @@
 ]
 },
 {
+"symbol": "POW.TO",
+"name": "Power Corporation of Canada",
+"sektor_quelle": "Financial Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "PPC",
 "name": "Pilgrim's Pride",
 "sektor_quelle": "Consumer Staples",
@@ -14871,6 +16501,26 @@
 ]
 },
 {
+"symbol": "PPL.TO",
+"name": "Pembina Pipeline Corporation",
+"sektor_quelle": "Energy",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "PPT.AX",
+"name": "Perpetual",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "PR",
 "name": "Permian Resources",
 "sektor_quelle": "Energy",
@@ -14891,6 +16541,16 @@
 ]
 },
 {
+"symbol": "PRN.AX",
+"name": "Perenti",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "PRN.L",
 "name": "Princes Group",
 "sektor_quelle": "Food and drink",
@@ -14908,6 +16568,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "PRU.AX",
+"name": "Perseus Mining",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -15081,6 +16751,16 @@
 ]
 },
 {
+"symbol": "PXA.AX",
+"name": "Pexa Group",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "PYPL",
 "name": "PayPal",
 "sektor_quelle": "Financials",
@@ -15098,6 +16778,26 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "QAN.AX",
+"name": "Qantas",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "QBE.AX",
+"name": "QBE Insurance",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -15151,13 +16851,23 @@
 ]
 },
 {
-"symbol": "QTCOM.HE",
-"name": "Qt Group",
-"sektor_quelle": "Information Technology",
-"region": "Europa",
-"land": "Finnland",
+"symbol": "QSR.TO",
+"name": "Restaurant Brands International Inc.",
+"sektor_quelle": "Consumer Cyclical",
+"region": "Kanada",
+"land": "Kanada",
 "indizes": [
-"OMX Helsinki 25"
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "QUB.AX",
+"name": "Qube Holdings",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -15241,6 +16951,16 @@
 ]
 },
 {
+"symbol": "RCI-B.TO",
+"name": "Rogers Communications Inc.",
+"sektor_quelle": "Communication Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "RCL",
 "name": "Royal Caribbean Group",
 "sektor_quelle": "Consumer Discretionary",
@@ -15281,6 +17001,16 @@
 ]
 },
 {
+"symbol": "RDX.AX",
+"name": "Redox",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "RDY",
 "name": "RDY",
 "sektor_quelle": null,
@@ -15288,6 +17018,16 @@
 "land": "Indien",
 "indizes": [
 "ADR Asien"
+]
+},
+{
+"symbol": "REA.AX",
+"name": "REA Group",
+"sektor_quelle": "Communication Services",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -15311,6 +17051,16 @@
 ]
 },
 {
+"symbol": "REG.AX",
+"name": "Regis Healthcare",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "REGN",
 "name": "Regeneron Pharmaceuticals",
 "sektor_quelle": "Health Care",
@@ -15318,6 +17068,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "REH.AX",
+"name": "Reece Group",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -15401,6 +17161,16 @@
 ]
 },
 {
+"symbol": "RGN.AX",
+"name": "Region Group",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "RH",
 "name": "RH",
 "sektor_quelle": "Consumer Discretionary",
@@ -15408,6 +17178,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "RHC.AX",
+"name": "Ramsay Health Care",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -15448,6 +17228,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "RIO.AX",
+"name": "Rio Tinto",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -15518,6 +17308,26 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "RMD.AX",
+"name": "ResMed",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "RMS.AX",
+"name": "Ramelius Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -15711,6 +17521,16 @@
 ]
 },
 {
+"symbol": "RRL.AX",
+"name": "Regis Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "RRTL.DE",
 "name": "RTL Group",
 "sektor_quelle": "Media",
@@ -15758,6 +17578,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "RSG.AX",
+"name": "Resolute Mining",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -15811,6 +17641,16 @@
 ]
 },
 {
+"symbol": "RWC.AX",
+"name": "Reliance Worldwide Corporation",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "RWE.DE",
 "name": "RWE",
 "sektor_quelle": "Utilities",
@@ -15818,6 +17658,16 @@
 "land": "Deutschland",
 "indizes": [
 "DAX"
+]
+},
+{
+"symbol": "RY.TO",
+"name": "Royal Bank of Canada",
+"sektor_quelle": "Financial Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -15831,6 +17681,16 @@
 ]
 },
 {
+"symbol": "RYM.AX",
+"name": "Ryman Healthcare",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "RYN",
 "name": "Rayonier",
 "sektor_quelle": "Real Estate",
@@ -15838,6 +17698,46 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "S32.AX",
+"name": "South32",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "S58.SI",
+"name": "SATS",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
+"symbol": "S63.SI",
+"name": "Singapore Technologies Engineering",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
+"symbol": "S68.SI",
+"name": "Singapore Exchange",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
 ]
 },
 {
@@ -15921,26 +17821,6 @@
 ]
 },
 {
-"symbol": "SALM.OL",
-"name": "SalMar",
-"sektor_quelle": "farming, fishing, ranching and plantations",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
-]
-},
-{
-"symbol": "SAMPO.HE",
-"name": "Sampo A",
-"sektor_quelle": "Financials",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
-]
-},
-{
 "symbol": "SAN.MC",
 "name": "Santander",
 "sektor_quelle": "Financial Services",
@@ -15988,6 +17868,16 @@
 "land": "Deutschland",
 "indizes": [
 "DAX"
+]
+},
+{
+"symbol": "SAP.TO",
+"name": "Saputo Inc.",
+"sektor_quelle": "Consumer Staples",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -16061,6 +17951,16 @@
 ]
 },
 {
+"symbol": "SCG.AX",
+"name": "Scentre Group",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "SCHW",
 "name": "Charles Schwab Corporation",
 "sektor_quelle": "Financials",
@@ -16098,6 +17998,16 @@
 "land": "Spanien",
 "indizes": [
 "IBEX 35"
+]
+},
+{
+"symbol": "SDF.AX",
+"name": "Steadfast Group",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -16181,6 +18091,16 @@
 ]
 },
 {
+"symbol": "SEK.AX",
+"name": "Seek",
+"sektor_quelle": "Communication Services",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "SEQI.L",
 "name": "Sequoia Economic Infrastructure Income Fund",
 "sektor_quelle": "Financial Services",
@@ -16211,6 +18131,16 @@
 ]
 },
 {
+"symbol": "SFR.AX",
+"name": "Sandfire Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "SGE.L",
 "name": "Sage Group",
 "sektor_quelle": "Software and Computer Services",
@@ -16218,6 +18148,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 100"
+]
+},
+{
+"symbol": "SGH.AX",
+"name": "SGH",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -16231,6 +18171,16 @@
 ]
 },
 {
+"symbol": "SGM.AX",
+"name": "Sims Metal",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "SGO.PA",
 "name": "Saint-Gobain",
 "sektor_quelle": "Industrials",
@@ -16238,6 +18188,16 @@
 "land": "Frankreich",
 "indizes": [
 "CAC 40"
+]
+},
+{
+"symbol": "SGP.AX",
+"name": "Stockland",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -16321,6 +18281,16 @@
 ]
 },
 {
+"symbol": "SHL.AX",
+"name": "Sonic Healthcare",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "SHL.DE",
 "name": "Siemens Healthineers",
 "sektor_quelle": "Medical Equipment",
@@ -16328,6 +18298,16 @@
 "land": "Deutschland",
 "indizes": [
 "DAX"
+]
+},
+{
+"symbol": "SHOP.TO",
+"name": "Shopify Inc.",
+"sektor_quelle": "Information Technology",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -16348,6 +18328,16 @@
 "land": "Deutschland",
 "indizes": [
 "DAX"
+]
+},
+{
+"symbol": "SIG.AX",
+"name": "Sigma Healthcare",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -16451,6 +18441,16 @@
 ]
 },
 {
+"symbol": "SLF.TO",
+"name": "Sun Life Financial Inc.",
+"sektor_quelle": "Financial Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "SLGN",
 "name": "Silgan Holdings",
 "sektor_quelle": "Materials",
@@ -16518,6 +18518,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 100"
+]
+},
+{
+"symbol": "SMR.AX",
+"name": "Stanmore Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -16611,6 +18621,16 @@
 ]
 },
 {
+"symbol": "SNZ.AX",
+"name": "Summerset Group Holdings",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "SO",
 "name": "Southern Company",
 "sektor_quelle": "Utilities",
@@ -16628,6 +18648,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "SOL.AX",
+"name": "Soul Patts",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -16681,13 +18711,13 @@
 ]
 },
 {
-"symbol": "SPI.L",
-"name": "Spire Healthcare",
-"sektor_quelle": "Health Care Equipment & Services",
-"region": "Europa",
-"land": "Grossbritannien",
+"symbol": "SPK.AX",
+"name": "Spark New Zealand",
+"sektor_quelle": "Communication Services",
+"region": "Australien",
+"land": "Australien",
 "indizes": [
-"FTSE 250"
+"S&P/ASX 200"
 ]
 },
 {
@@ -16861,16 +18891,6 @@
 ]
 },
 {
-"symbol": "STB.OL",
-"name": "Storebrand",
-"sektor_quelle": "life insurance",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
-]
-},
-{
 "symbol": "STE",
 "name": "Steris",
 "sektor_quelle": "Health Care",
@@ -16878,16 +18898,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "STERV.HE",
-"name": "Stora Enso R",
-"sektor_quelle": "Materials",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
 ]
 },
 {
@@ -16961,6 +18971,16 @@
 ]
 },
 {
+"symbol": "STO.AX",
+"name": "Santos",
+"sektor_quelle": "Energy",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "STRL",
 "name": "Sterling Infrastructure",
 "sektor_quelle": "Industrials",
@@ -17021,13 +19041,13 @@
 ]
 },
 {
-"symbol": "SUBC.OL",
-"name": "Subsea 7",
-"sektor_quelle": "oil equipment and services",
-"region": "Europa",
-"land": "Norwegen",
+"symbol": "SU.TO",
+"name": "Suncor Energy Inc.",
+"sektor_quelle": "Energy",
+"region": "Kanada",
+"land": "Kanada",
 "indizes": [
-"OBX"
+"S&P/TSX 60"
 ]
 },
 {
@@ -17038,6 +19058,26 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "SUL.AX",
+"name": "Super Retail Group",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "SUN.AX",
+"name": "Suncorp",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -17191,6 +19231,26 @@
 ]
 },
 {
+"symbol": "T.TO",
+"name": "Telus Corporation",
+"sektor_quelle": "Communication Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "TAH.AX",
+"name": "Tabcorp",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "TATE.L",
 "name": "Tate & Lyle",
 "sektor_quelle": "Food Producers",
@@ -17231,6 +19291,16 @@
 ]
 },
 {
+"symbol": "TCL.AX",
+"name": "Transurban",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "TCOM",
 "name": "TCOM",
 "sektor_quelle": null,
@@ -17238,6 +19308,16 @@
 "land": "China",
 "indizes": [
 "ADR Asien"
+]
+},
+{
+"symbol": "TD.TO",
+"name": "Toronto-Dominion Bank",
+"sektor_quelle": "Financial Services",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -17271,6 +19351,16 @@
 ]
 },
 {
+"symbol": "TECK-B.TO",
+"name": "Teck Resources Limited",
+"sektor_quelle": "Basic Materials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "TEF.MC",
 "name": "Telefónica",
 "sektor_quelle": "Telecommunications",
@@ -17298,16 +19388,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "TEL.OL",
-"name": "Telenor",
-"sektor_quelle": "telecommunications services",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
 ]
 },
 {
@@ -17401,16 +19481,6 @@
 ]
 },
 {
-"symbol": "TGS.OL",
-"name": "TGS ASA",
-"sektor_quelle": "oil equipment and services",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
-]
-},
-{
 "symbol": "TGT",
 "name": "Target Corporation",
 "sektor_quelle": "Consumer Staples",
@@ -17471,16 +19541,6 @@
 ]
 },
 {
-"symbol": "TIETO.HE",
-"name": "TietoEVRY",
-"sektor_quelle": "Information Technology",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
-]
-},
-{
 "symbol": "TIT.MI",
 "name": "Telecom Italia",
 "sektor_quelle": "Telecommunications",
@@ -17531,6 +19591,16 @@
 ]
 },
 {
+"symbol": "TLC.AX",
+"name": "The Lottery Corporation",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "TLK",
 "name": "TLK",
 "sektor_quelle": null,
@@ -17548,6 +19618,26 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "TLS.AX",
+"name": "Telstra",
+"sektor_quelle": "Communication Services",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "TLX.AX",
+"name": "Telix Pharmaceuticals",
+"sektor_quelle": "Healthcare",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -17611,6 +19701,16 @@
 ]
 },
 {
+"symbol": "TNE.AX",
+"name": "TechnologyOne",
+"sektor_quelle": "Information Technology",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "TNL",
 "name": "Travel + Leisure Co.",
 "sektor_quelle": "Consumer Discretionary",
@@ -17631,16 +19731,6 @@
 ]
 },
 {
-"symbol": "TOM.OL",
-"name": "Tomra Systems",
-"sektor_quelle": "machinery: industrial",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
-]
-},
-{
 "symbol": "TOST",
 "name": "Toast, Inc.",
 "sektor_quelle": "Financials",
@@ -17648,6 +19738,26 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "TOU.TO",
+"name": "Tourmaline Oil Corp.",
+"sektor_quelle": "Energy",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "TPG.AX",
+"name": "TPG Telecom",
+"sektor_quelle": "Communication Services",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -17711,6 +19821,16 @@
 ]
 },
 {
+"symbol": "TRI.TO",
+"name": "Thomson Reuters Corporation",
+"sektor_quelle": "Industrials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "TRIG.L",
 "name": "The Renewables Infrastructure Group",
 "sektor_quelle": "Investment Trusts",
@@ -17758,6 +19878,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "TRP.TO",
+"name": "TC Energy Corporation",
+"sektor_quelle": "Energy",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -17921,6 +20051,16 @@
 ]
 },
 {
+"symbol": "TUA.AX",
+"name": "Tuas",
+"sektor_quelle": "Communication Services",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "TUI1.DE",
 "name": "TUI",
 "sektor_quelle": "Tourism",
@@ -17938,6 +20078,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "TWE.AX",
+"name": "Treasury Wine Estates",
+"sektor_quelle": "Consumer Staples",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -18001,13 +20151,33 @@
 ]
 },
 {
-"symbol": "TYRES.HE",
-"name": "Nokian Tyres",
-"sektor_quelle": "Consumer Discretionary",
-"region": "Europa",
-"land": "Finnland",
+"symbol": "U11.SI",
+"name": "United Overseas Bank",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
 "indizes": [
-"OMX Helsinki 25"
+"Straits Times"
+]
+},
+{
+"symbol": "U14.SI",
+"name": "UOL Group",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
+"symbol": "U96.SI",
+"name": "Sembcorp Industries",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
 ]
 },
 {
@@ -18241,16 +20411,6 @@
 ]
 },
 {
-"symbol": "UPM.HE",
-"name": "UPM-Kymmene",
-"sektor_quelle": "Materials",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
-]
-},
-{
 "symbol": "UPS",
 "name": "United Parcel Service",
 "sektor_quelle": "Industrials",
@@ -18361,6 +20521,16 @@
 ]
 },
 {
+"symbol": "V03.SI",
+"name": "Venture Corporation",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
+]
+},
+{
 "symbol": "VAL",
 "name": "Valaris",
 "sektor_quelle": "Energy",
@@ -18371,23 +20541,13 @@
 ]
 },
 {
-"symbol": "VALMT.HE",
-"name": "Valmet",
-"sektor_quelle": "Industrials",
-"region": "Europa",
-"land": "Finnland",
+"symbol": "VAU.AX",
+"name": "Vault Minerals",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
 "indizes": [
-"OMX Helsinki 25"
-]
-},
-{
-"symbol": "VAR.OL",
-"name": "Vår Energi ASA",
-"sektor_quelle": "offshore drilling and other services",
-"region": "Europa",
-"land": "Norwegen",
-"indizes": [
-"OBX"
+"S&P/ASX 200"
 ]
 },
 {
@@ -18408,6 +20568,26 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "VCX.AX",
+"name": "Vicinity Centres",
+"sektor_quelle": "Real Estate",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
+"symbol": "VEA.AX",
+"name": "Viva Energy",
+"sektor_quelle": "Energy",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -18438,6 +20618,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "VGN.AX",
+"name": "Virgin Australia Holdings",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -18598,6 +20788,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "VNT.AX",
+"name": "Ventia Services Group",
+"sektor_quelle": "Industrials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -18791,6 +20991,16 @@
 ]
 },
 {
+"symbol": "WAF.AX",
+"name": "West African Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "WAF.DE",
 "name": "Siltronic",
 "sektor_quelle": "Semiconductor industry",
@@ -18811,6 +21021,16 @@
 ]
 },
 {
+"symbol": "WAM.AX",
+"name": "WAM Capital",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "WAT",
 "name": "Waters Corporation",
 "sektor_quelle": "Health Care",
@@ -18821,13 +21041,13 @@
 ]
 },
 {
-"symbol": "WAWI.OL",
-"name": "Wallenius Wilhelmsen",
-"sektor_quelle": "marine transportation",
-"region": "Europa",
-"land": "Norwegen",
+"symbol": "WBC.AX",
+"name": "Westpac",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
 "indizes": [
-"OBX"
+"S&P/ASX 200"
 ]
 },
 {
@@ -18851,6 +21071,16 @@
 ]
 },
 {
+"symbol": "WCN.TO",
+"name": "Waste Connections Inc.",
+"sektor_quelle": "Industrials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "WDAY",
 "name": "Workday, Inc.",
 "sektor_quelle": "Information Technology",
@@ -18868,6 +21098,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "WDS.AX",
+"name": "Woodside Energy Group",
+"sektor_quelle": "Energy",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -18901,6 +21141,16 @@
 ]
 },
 {
+"symbol": "WES.AX",
+"name": "Wesfarmers",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "WEX",
 "name": "WEX Inc.",
 "sektor_quelle": "Financials",
@@ -18931,6 +21181,16 @@
 ]
 },
 {
+"symbol": "WGX.AX",
+"name": "Westgold Resources",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "WH",
 "name": "Wyndham Hotels & Resorts",
 "sektor_quelle": "Consumer Discretionary",
@@ -18938,6 +21198,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "WHC.AX",
+"name": "Whitehaven Coal",
+"sektor_quelle": "Energy",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -19011,6 +21281,16 @@
 ]
 },
 {
+"symbol": "WLE.AX",
+"name": "WAM Leaders",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "WLK",
 "name": "Westlake Corporation",
 "sektor_quelle": "Materials",
@@ -19071,6 +21351,26 @@
 ]
 },
 {
+"symbol": "WN.TO",
+"name": "George Weston Limited",
+"sektor_quelle": "Consumer Staples",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
+"symbol": "WOR.AX",
+"name": "Worley",
+"sektor_quelle": "Energy",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "WOSG.L",
 "name": "Watches of Switzerland",
 "sektor_quelle": "Personal Goods",
@@ -19081,6 +21381,16 @@
 ]
 },
 {
+"symbol": "WOW.AX",
+"name": "Woolworths Group",
+"sektor_quelle": "Consumer Staples",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "WPC",
 "name": "W. P. Carey",
 "sektor_quelle": "Real Estate",
@@ -19088,6 +21398,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "WPM.TO",
+"name": "Wheaton Precious Metals Corp.",
+"sektor_quelle": "Basic Materials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
 ]
 },
 {
@@ -19111,16 +21431,6 @@
 ]
 },
 {
-"symbol": "WRT1V.HE",
-"name": "Wärtsilä",
-"sektor_quelle": "Industrials",
-"region": "Europa",
-"land": "Finnland",
-"indizes": [
-"OMX Helsinki 25"
-]
-},
-{
 "symbol": "WSM",
 "name": "Williams-Sonoma, Inc.",
 "sektor_quelle": "Consumer Discretionary",
@@ -19141,6 +21451,16 @@
 ]
 },
 {
+"symbol": "WSP.TO",
+"name": "WSP Global Inc.",
+"sektor_quelle": "Industrials",
+"region": "Kanada",
+"land": "Kanada",
+"indizes": [
+"S&P/TSX 60"
+]
+},
+{
 "symbol": "WST",
 "name": "West Pharmaceutical Services",
 "sektor_quelle": "Health Care",
@@ -19158,6 +21478,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 100"
+]
+},
+{
+"symbol": "WTC.AX",
+"name": "Wisetech Global",
+"sektor_quelle": "Information Technology",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -19311,6 +21641,16 @@
 ]
 },
 {
+"symbol": "XRO.AX",
+"name": "Xero",
+"sektor_quelle": "Information Technology",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "XYL",
 "name": "Xylem Inc.",
 "sektor_quelle": "Industrials",
@@ -19318,6 +21658,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "XYX.AX",
+"name": "Block, Inc.",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -19331,13 +21681,23 @@
 ]
 },
 {
-"symbol": "YAR.OL",
-"name": "Yara International",
-"sektor_quelle": "fertilizers",
-"region": "Europa",
-"land": "Norwegen",
+"symbol": "Y92.SI",
+"name": "Thai Beverages",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
 "indizes": [
-"OBX"
+"Straits Times"
+]
+},
+{
+"symbol": "YAL.AX",
+"name": "Yancoal Australia",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
@@ -19378,6 +21738,16 @@
 "land": "China",
 "indizes": [
 "ADR Asien"
+]
+},
+{
+"symbol": "Z74.SI",
+"name": "Singtel",
+"sektor_quelle": null,
+"region": "Asien",
+"land": "Singapur",
+"indizes": [
+"Straits Times"
 ]
 },
 {
@@ -19431,6 +21801,16 @@
 ]
 },
 {
+"symbol": "ZIM.AX",
+"name": "Zimplats Holdings",
+"sektor_quelle": "Materials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
+]
+},
+{
 "symbol": "ZION",
 "name": "Zions Bancorporation",
 "sektor_quelle": "Financials",
@@ -19438,6 +21818,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "ZIP.AX",
+"name": "Zip",
+"sektor_quelle": "Financials",
+"region": "Australien",
+"land": "Australien",
+"indizes": [
+"S&P/ASX 200"
 ]
 },
 {
