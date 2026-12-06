@@ -1,0 +1,92 @@
+{
+ "datum": "2026-12-06",
+ "ticker": "MA",
+ "name": "Mastercard",
+ "thema": "Ampel-Check",
+ "stand": "04.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "MASTERCARD · AMPEL-CHECK",
+   "titel": "Gewinn plus 21 %: Wie stark ist Mastercard?",
+   "text": "Fast jeder hat eine Mastercard im Portemonnaie. Die Aktie steht 2 % unter ihrem Rekordhoch. Heute ein ruhiger Blick auf das Geschäft und den Chart.",
+   "kpis": [
+    {"label": "KURS", "wert": "668.06 $"},
+    {"label": "UNTER DEM REKORD", "wert": "−2.0 %"},
+    {"label": "QUALITÄT", "wert": "85 / 100", "ton": "gruen"}
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Eine Gebühr pro Zahlung",
+   "text": "Mastercard betreibt das Netz, über das Kartenzahlungen laufen. Die Karten geben Banken aus, das Risiko von Zahlungsausfällen tragen sie auch. Mastercard verdient an jeder Zahlung eine kleine Gebühr und verkauft dazu Dienste wie Betrugsschutz.",
+   "fakten": [
+    {"label": "Sitz", "wert": "Purchase, USA"},
+    {"label": "Karten weltweit", "wert": "3.8 Mrd."},
+    {"label": "Zahlungsvolumen Q3", "wert": "2.95 Bio. $"}
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Starkes drittes Quartal",
+   "quelle": "Quelle: Mastercard, Q3-Bericht 29.10.2026",
+   "zeilen": [
+    {"k": "Umsatz", "sub": "9.81 statt 8.60 Mrd. $", "wert": "+14 %", "ton": "gruen"},
+    {"k": "Zusatzdienste", "sub": "Betrugsschutz, Daten, Beratung", "wert": "+19 %", "ton": "gruen"},
+    {"k": "Gewinn pro Aktie", "sub": "bereinigt, 5.31 $ statt 4.38 $", "wert": "+21 %", "ton": "gruen"},
+    {"k": "Auslandzahlungen", "sub": "Volumen in Landeswährung", "wert": "+11 %", "ton": "orange"}
+   ],
+   "erklaerung": "Auslandzahlungen bringen hohe Gebühren. 2025 wuchsen sie noch um 15 %."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Hohe Marge, wenig Kapital",
+   "name": "Qualität",
+   "wert": 85,
+   "punkte": [
+    "Von 100 $ Umsatz blieben im dritten Quartal 60.50 $ Betriebsgewinn (bereinigt).",
+    "Auf das eingesetzte Kapital verdient Mastercard rund 94 % im Jahr (ROIC). Das Netz braucht wenig Geld, um zu wachsen.",
+    "Die Dividende steigt um 15 % auf 1 $ pro Quartal. Dazu kommen Rückkäufe für 16 Mrd. $."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Aufwärtstrend nahe am Rekord",
+   "name": "Timing",
+   "wert": 68,
+   "punkte": [
+    "Bis Mai 2026 wurden die Hochs und Tiefs tiefer. Das letzte Tief lag bei 464.52 $ Ende Mai.",
+    "Anfang Oktober stieg der Kurs über das Hoch vom August 2025 bei 601.77 $. Damit drehte die Struktur nach oben.",
+    "Auf das Rekordhoch von 681.99 $ Anfang November folgte ein Rücksetzer bis 624.11 $. Jetzt steht der Kurs bei 668.06 $."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom November",
+   "text": "Hier drehte der Kurs Mitte November wieder nach oben. Heute liegt er 7 % darüber.",
+   "marke_label": "TIEF WOCHE 16.11.",
+   "marke": "624.11 $",
+   "szenarien": [
+    {"art": "bruch", "titel": "Bricht sie", "text": "Schliesst eine Woche darunter, wäre der Aufwärtstrend angeschlagen. Haltestellen sind das alte Hoch bei 601.77 $, danach die Range von Herbst 2025 zwischen 539.49 $ und 580.45 $."},
+    {"art": "halten", "titel": "Hält sie", "text": "Der Aufwärtstrend bleibt intakt. Ein Wochenschluss über dem Rekord von 681.99 $ wäre für mich ein Zeichen, dass er weiterläuft."}
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starke Firma, kein Schnäppchen",
+   "absaetze": [
+    "Mastercard wächst zweistellig und behält von jedem Umsatzdollar rund 60 Cent als Betriebsgewinn. Was ich beobachte: Die lukrativen Auslandzahlungen wachsen Quartal für Quartal etwas langsamer.",
+    "Mitte Oktober kostete die Aktie rund 34 Jahresgewinne (KGV), seither stieg sie um 8 %. Günstig ist das nicht. Im Chart schaue ich, ob das Tief bei 624.11 $ hält."
+   ],
+   "frage": "Zahlst du lieber mit Karte, Handy oder bar? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Mastercard steigert den Gewinn pro Aktie im dritten Quartal um 21 % und steht nur 2 % unter dem Rekordhoch. Am 1. Dezember kamen eine um 15 % höhere Dividende und neue Rückkäufe für 16 Mrd. $ dazu. Im Chart entscheidet jetzt das Tief vom November bei 624.11 $.",
+ "hashtags": ["#mastercard", "#aktien", "#börse", "#ampelcheck", "#ma"]
+}
