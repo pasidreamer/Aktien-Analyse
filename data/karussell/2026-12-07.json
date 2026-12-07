@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-07",
+ "ticker": "AMD",
+ "name": "AMD",
+ "thema": "Kursbewegung",
+ "stand": "04.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "AMD · KURSBEWEGUNG",
+   "titel": "Minus 8 % an einem Tag: Was hat OpenAI damit zu tun?",
+   "text": "Am Freitag fiel AMD um 8.01 % auf 451.14 $. Auslöser war ein Bericht des Wall Street Journal: OpenAI wächst langsamer als geplant. OpenAI hat mit AMD einen grossen Liefervertrag für KI-Chips.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "451.14 $"
+    },
+    {
+     "label": "AM FREITAG",
+     "wert": "−8.0 %",
+     "ton": "rot"
+    },
+    {
+     "label": "UNTER DEM REKORD",
+     "wert": "−31.5 %",
+     "ton": "orange"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Chips für KI und Computer",
+   "text": "AMD entwickelt Chips für Rechenzentren, PCs und Spielkonsolen. Gebaut werden sie bei Auftragsfertigern wie TSMC. Im Oktober 2025 vereinbarte OpenAI, über mehrere Jahre KI-Chips mit 6 Gigawatt Leistung von AMD zu beziehen.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Santa Clara, USA"
+    },
+    {
+     "label": "Umsatz Q3 2026",
+     "wert": "13.4 Mrd. $"
+    },
+    {
+     "label": "Anteil Rechenzentren",
+     "wert": "rund 64 %"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Starkes Quartal, unsicherer Kunde",
+   "quelle": "Quelle: AMD Q3-Bericht, WSJ 03.12.2026",
+   "zeilen": [
+    {
+     "k": "OpenAI",
+     "sub": "Umsatz unter dem eigenen Ziel",
+     "wert": "−20 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Umsatz AMD",
+     "sub": "Juli bis September, 13.4 Mrd. $",
+     "wert": "+45 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Rechenzentren",
+     "sub": "Chips für KI und Server, 8.5 Mrd. $",
+     "wert": "+97 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Free Cashflow",
+     "sub": "554 Mio. $ statt 1.53 Mrd. $",
+     "wert": "−64 %",
+     "ton": "rot"
+    }
+   ],
+   "erklaerung": "OpenAI kam laut WSJ Ende November auf 50 Mrd. $ Jahresumsatz. Free Cashflow ist das Geld, das nach Investitionen übrig bleibt."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Viel Wachstum, wenig Geldzufluss",
+   "name": "Qualität",
+   "wert": 74,
+   "punkte": [
+    "Von jedem Umsatzdollar bleiben 56 Cent nach den Herstellkosten (bereinigte Bruttomarge). Nach allen Kosten sind es 29 Cent.",
+    "Der Free Cashflow lag im dritten Quartal bei 4 % des Umsatzes. Vor einem Jahr waren es 17 %.",
+    "Bei der Bewertung bekommt AMD in der App nur 7 von 15 Punkten. Die Aktie bleibt teuer."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Tiefere Hochs, zähe Wochenschlüsse",
+   "name": "Timing",
+   "wert": 62,
+   "punkte": [
+    "Seit dem Rekord von 658.52 $ Ende September werden die Hochs tiefer. Das letzte lag bei 594 $ in der Woche vom 9. November.",
+    "Auch die Tiefs sinken: von 402.10 $ Anfang November auf 370.40 $ Ende November.",
+    "Zweimal schloss die Woche aber knapp über dem Tief vom Juli bei 424 $."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom Juli",
+   "text": "Im November fiel AMD unter der Woche darunter, schloss aber zweimal knapp darüber. Zuletzt lag der Kurs 6.4 % höher.",
+   "marke_label": "TIEF VOM JULI",
+   "marke": "424.03 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Schliesst eine Woche darunter, setzt sich der Abwärtstrend durch. Haltestellen sind die Tiefs vom November bei 402.10 $ und danach bei 370.40 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann kann sich in der Spanne ein Boden bilden. Ein Wochenschluss über 534 $ wäre für mich ein Zeichen der Stärke."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starke Zahlen, nervöse Kunden",
+   "absaetze": [
+    "AMD wächst stark, das Geschäft mit Rechenzentren hat sich fast verdoppelt. Ein Teil der Hoffnung hängt aber an Grosskunden wie OpenAI.",
+    "Dazu kam zuletzt wenig Geld herein. Ich beobachte, ob das Tief vom Juli bei 424.03 $ auf Wochenbasis hält."
+   ],
+   "frage": "Ist der OpenAI-Bericht für dich ein Warnsignal? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "AMD fiel am Freitag um 8.01 % auf 451.14 $, nach einem Bericht über schwächere Umsätze bei OpenAI. Laut Wall Street Journal liegt OpenAI fast 20 % unter dem eigenen Ziel. OpenAI will über mehrere Jahre KI-Chips mit 6 Gigawatt Leistung von AMD beziehen. Im Chart entscheidet jetzt das Tief vom Juli bei 424.03 $.",
+ "hashtags": [
+  "#advancedmicrodevices",
+  "#aktien",
+  "#börse",
+  "#kursbewegung",
+  "#amd"
+ ]
+}
