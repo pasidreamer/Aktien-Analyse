@@ -388,6 +388,13 @@
     "fehler": "Reel-Upload: 400 {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
     "zeit": "2026-12-06T18:01:54+01:00"
    }
+  },
+  "2026-12-07": {
+   "quelle": "karussell/2026-12-07",
+   "instagram": {
+    "id": "18127794926314224",
+    "zeit": "2026-12-07T07:30:39+01:00"
+   }
   }
  },
  "reserve_benutzt": []
