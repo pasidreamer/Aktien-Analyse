@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-08",
+ "ticker": "TOL",
+ "name": "Toll Brothers",
+ "thema": "Quartalszahlen",
+ "stand": "07.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "TOLL BROTHERS · QUARTALSZAHLEN",
+   "titel": "Gewinn je Aktie minus 10 %: Bremsen die Zinsen?",
+   "text": "Toll Brothers verdient im vierten Quartal weniger und rechnet 2027 mit deutlich weniger verkauften Häusern. Die Aktie schloss am Montag bei 144.64 $. Nachbörslich fiel sie um mehr als 7 %.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "144.64 $"
+    },
+    {
+     "label": "GEWINN JE AKTIE",
+     "wert": "−10.3 %",
+     "ton": "rot"
+    },
+    {
+     "label": "NEUE VERTRÄGE",
+     "wert": "−16.4 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Luxushäuser für Amerika",
+   "text": "Toll Brothers baut teure Einfamilienhäuser in vielen Regionen der USA. Die Firma kauft das Land, plant die Siedlungen und verkauft die Häuser selbst. Ein Haus kostete im Quartal im Schnitt rund 1 Mio. $.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Fort Washington, USA"
+    },
+    {
+     "label": "Gegründet",
+     "wert": "1967"
+    },
+    {
+     "label": "Verkaufsstandorte",
+     "wert": "488"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Umsatz hält, Nachfrage sinkt",
+   "quelle": "Quelle: Toll Brothers Q4 GJ 2026, 07.12.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz Häuser",
+     "sub": "3.55 Mrd. $ im Quartal",
+     "wert": "+3.9 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn je Aktie",
+     "sub": "4.11 $ statt 4.58 $",
+     "wert": "−10.3 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Neue Verträge",
+     "sub": "2.11 Mrd. $ statt 2.53 Mrd. $",
+     "wert": "−16.4 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Ziel 2027",
+     "sub": "8500 bis 9500 statt 10 484 Häuser",
+     "wert": "−14 %",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Neue Verträge: verkaufte Häuser, die erst später übergeben werden. Erwartet waren 4.85 $ je Aktie."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Solide Bilanz, wenig Wachstum",
+   "name": "Qualität",
+   "wert": 54,
+   "punkte": [
+    "Kaum Schulden: Nach Abzug der Barmittel sind es nur 10.9 % des Kapitals.",
+    "Im Geschäftsjahr kaufte Toll für 708.8 Mio. $ eigene Aktien zurück.",
+    "Der Umsatz wuchs über drei Jahre nur um 2.2 % pro Jahr. Die Bruttomarge fiel von 27.1 % auf 25.3 %."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Seit Juni seitwärts",
+   "name": "Timing",
+   "wert": 71,
+   "punkte": [
+    "Seit Juni pendelt die Aktie zwischen 133.06 $ und 157.14 $. Diese Seitwärtsphase dauert schon 23 Wochen.",
+    "Ende August fiel sie kurz unter die Range und kam schnell zurück. Das deutet auf Käufer am unteren Rand hin.",
+    "Der Wert stammt vom Freitag. Der Rückgang nach den Zahlen ist darin noch nicht enthalten."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom Juni 2026",
+   "text": "Hier liegt der Boden der Seitwärtsphase seit Juni. Vom Schlusskurs am Montag sind es 8.0 % bis dorthin.",
+   "marke_label": "TIEF JUNI 2026",
+   "marke": "133.06 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Darunter ist viel Luft. Die erste Haltestelle ist die Range von Dezember 2023 bis Februar 2024 bei 92.86 $ bis 103.57 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann bleibt die Range intakt. Der nächste Widerstand ist die Range von September bis November 2024 bei 146.50 $ bis 159.58 $."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Zinsen bremsen die Käufer",
+   "absaetze": [
+    "Neue Verträge gehen deutlich zurück. Laut Firmenchef Karl Mistry bremsten schnell gestiegene Hypothekenzinsen die Käufer.",
+    "Das KGV liegt bei 12.1, über dem eigenen Schnitt von 8.2. Hält das Tief vom Juni bei 133.06 $ auf Wochenschluss, wäre das für mich ein Zeichen, dass Käufer die Schwäche nutzen."
+   ],
+   "frage": "Kaufen Amerikaner bei höheren Zinsen noch Luxushäuser? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Toll Brothers verdient im vierten Quartal 10.3 % weniger pro Aktie, nachbörslich fiel die Aktie um mehr als 7 %. Neue Hausverträge gingen um 16.4 % zurück, laut Firmenchef wegen schnell gestiegener Hypothekenzinsen. Im Chart entscheidet jetzt das Tief vom Juni bei 133.06 $.",
+ "hashtags": [
+  "#tollbrothers",
+  "#aktien",
+  "#börse",
+  "#quartalszahlen",
+  "#tol"
+ ]
+}
