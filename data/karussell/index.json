@@ -1,6 +1,16 @@
 {
  "karussells": [
   {
+   "datum": "2026-12-08",
+   "ticker": "TOL",
+   "name": "Toll Brothers",
+   "thema": "Quartalszahlen",
+   "titel": "Gewinn je Aktie minus 10 %: Bremsen die Zinsen?",
+   "bilder": 7,
+   "caption": "Toll Brothers verdient im vierten Quartal 10.3 % weniger pro Aktie, nachbörslich fiel die Aktie um mehr als 7 %. Neue Hausverträge gingen um 16.4 % zurück, laut Firmenchef wegen schnell gestiegener Hypothekenzinsen. Im Chart entscheidet jetzt das Tief vom Juni bei 133.06 $.\n\nPersönliche Meinung, keine Anlageberatung. Mach deine eigene Recherche.\n\n#tollbrothers #aktien #börse #quartalszahlen #tol",
+   "eigene_position": false
+  },
+  {
    "datum": "2026-12-07",
    "ticker": "AMD",
    "name": "AMD",
