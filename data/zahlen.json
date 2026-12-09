@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-24",
+ "stand": "2026-12-09",
  "hinweis": "Kurze Auswertung der Quartalszahlen. Reaktion rechnet die App aus den Kursen.",
  "eintraege": {
   "GOOGL": [
@@ -2956,6 +2956,79 @@
      {
       "t": "Dimsum Daily: Xiaomi adjusted net profit falls 56.8% in third quarter (24.11.2026)",
       "u": "https://www.dimsumdaily.hk/xiaomi-adjusted-net-profit-falls-56-8-in-third-quarter-as-revenue-drops-5-2/"
+     }
+    ]
+   }
+  ],
+  "ADBE": [
+   {
+    "datum": "2026-12-09",
+    "zeit": "nach",
+    "quartal": "Q4 Geschäftsjahr 2026",
+    "reaktion_quelle": -8.0,
+    "titel": "Quartal gut, Ausblick 2027 schwach",
+    "kurz": "Umsatz und Gewinn pro Aktie lagen leicht über der Erwartung. Für 2027 rechnet Adobe aber nur noch mit rund 3 % Wachstum bei den wiederkehrenden Abo-Einnahmen. Die Aktie fiel nachbörslich über 8 %.",
+    "zahlen": [
+     {
+      "k": "Umsatz",
+      "ist": "6.87 Mrd. $ (+11 %)",
+      "erw": "6.83 Mrd. $",
+      "urteil": "übertroffen"
+     },
+     {
+      "k": "EPS bereinigt (Gewinn pro Aktie ohne Sondereffekte)",
+      "ist": "6.38 $",
+      "erw": "6.33 $",
+      "urteil": "übertroffen"
+     },
+     {
+      "k": "ARR (jährliche wiederkehrende Abo-Einnahmen)",
+      "ist": "28.10 Mrd. $ (+9.5 %)",
+      "erw": "Ziel +10.2 %",
+      "urteil": "verfehlt"
+     },
+     {
+      "k": "Ausblick Umsatz 2027",
+      "ist": "27.90 bis 28.10 Mrd. $",
+      "erw": "29.02 Mrd. $",
+      "urteil": "verfehlt"
+     },
+     {
+      "k": "Ausblick ARR-Wachstum 2027",
+      "ist": "rund +3 %",
+      "erw": "rund +8 % (Jefferies)",
+      "urteil": "verfehlt"
+     }
+    ],
+    "gut": [
+     "Viertes Quartal über der eigenen Prognose und über der Erwartung der Analysten.",
+     "Rekord beim operativen Cashflow (Geld aus dem laufenden Geschäft): 10.45 Mrd. $ im Jahr 2026, für 2027 sind rund 11 Mrd. $ geplant.",
+     "Der Umsatz mit KI-Produkten hat sich mehr als verdreifacht auf über 450 Mio. $. Der Bereich für Firmenkunden (CXO) wuchs 20 %.",
+     "Adobe kauft weiter eigene Aktien zurück: 8.2 Mio. Stück für 2.02 Mrd. $ allein im Quartal."
+    ],
+    "sorgen": [
+     "Das Kreativ-Geschäft (Photoshop, Illustrator, Premiere) soll 2027 kaum noch wachsen. Das ist der alte Kern von Adobe.",
+     "Nur rund 3 % mehr ARR für 2027 sind weit weg von den erwarteten 8 %. Neue Abos kamen schon im Q3 rund 36 % weniger dazu als ein Jahr zuvor.",
+     "Die Umsatzprognose 2027 enthält eine Zusatzwoche (53 Wochen, rund 520 Mio. $). Ohne sie wäre das Wachstum noch kleiner.",
+     "Neuer Chef seit 1. Dezember (Anil Chakravarthy) und nur ein Finanzchef ad interim: die Führung ist im Umbruch."
+    ],
+    "fazit": "Eher echte Veränderung als Panik: Das Quartal war solide, aber der Ausblick bestätigt die Sorge, dass KI-Werkzeuge das Kreativ-Geschäft bremsen. Der tiefe Kurs (rund 38 % unter Januar) spiegelt das schon teilweise.",
+    "quellen": [
+     {
+      "t": "StockTitan: Adobe Q4 2026, ARR und Ziele 2027",
+      "u": "https://www.stocktitan.net/articles/adobe-q4-2026-earnings-arr-growth-fy27-targets"
+     },
+     {
+      "t": "GlobalEye24: Adobe-Ausblick 2027 unter den Erwartungen",
+      "u": "https://globaleye24.com/news/adobe-guides-below-estimates-for-fiscal-2027-4686"
+     },
+     {
+      "t": "Startup Fortune: Vorschau mit Erwartungen (MarketBeat, Jefferies)",
+      "u": "https://startupfortune.com/adobe-reports-wednesday-with-the-stock-down-38-and-a-new-ceo-setting-2027-targets/"
+     },
+     {
+      "t": "Quiver Quant: Adobe Q4 Umsatz und GAAP-Gewinn",
+      "u": "https://www.quiverquant.com/news/Adobe+Posts+$6.87+Billion+Fourth-Quarter+Revenue+and+$4.80+GAAP+EPS"
      }
     ]
    }

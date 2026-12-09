@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02",
+ "stand": "2026-12-09",
  "aktien": [
   {
    "ticker": "APP",
@@ -10900,7 +10900,7 @@
     "trigger": 267,
     "abbruch": 224
    },
-   "zahlen": "2026-12-09",
+   "zahlen": "",
    "dividende": null,
    "div_info": {
     "zahlt": false,
