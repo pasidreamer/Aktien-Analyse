@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-09",
+ "ticker": "LULU",
+ "name": "Lululemon",
+ "thema": "Quartalszahlen",
+ "stand": "08.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "LULULEMON · QUARTALSZAHLEN",
+   "titel": "Umsatz minus 9 %: Wo bleiben die Kunden?",
+   "text": "Lululemon setzt im dritten Quartal weniger um und erwartet fürs Weihnachtsquartal ein Minus von 14 bis 17 %. Die Aktie schloss am Dienstag bei 96.12 $. Nachbörslich fiel sie zeitweise unter 91 $.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "96.12 $"
+    },
+    {
+     "label": "UMSATZ Q3",
+     "wert": "−9 %",
+     "ton": "rot"
+    },
+    {
+     "label": "AMERIKA",
+     "wert": "−16 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Yogahosen aus Kanada",
+   "text": "Lululemon verkauft Sport- und Freizeitkleidung, bekannt wurde die Marke mit Yogahosen. Verkauft wird in eigenen Läden und online. Schuhe sollen bis Mitte 2027 aus dem Sortiment verschwinden.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Vancouver, Kanada"
+    },
+    {
+     "label": "Gegründet",
+     "wert": "1998"
+    },
+    {
+     "label": "Eigene Läden",
+     "wert": "837"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Amerika schwach, China wächst",
+   "quelle": "Quelle: Lululemon Q3 GJ 2026, 08.12.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "2.34 Mrd. $ im Quartal",
+     "wert": "−9 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Vergleichbar Amerika",
+     "sub": "bestehende Läden und online",
+     "wert": "−19 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Umsatz China",
+     "sub": "Festland, in Dollar",
+     "wert": "+12 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn je Aktie",
+     "sub": "1.74 $ statt 2.59 $",
+     "wert": "−33 %",
+     "ton": "rot"
+    }
+   ],
+   "erklaerung": "Im Gewinn stecken 0.56 $ je Aktie aus zurückerstatteten US-Zöllen. Ohne diesen Effekt wären es rund 1.18 $ gewesen."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Starke Bilanz, sinkende Marge",
+   "name": "Qualität",
+   "wert": 70,
+   "punkte": [
+    "Anfang November lagen 1.16 Mrd. $ Bargeld in der Kasse, mehr als die Schulden.",
+    "Im Quartal kaufte Lululemon 2.6 Mio. eigene Aktien für 280 Mio. $ zurück.",
+    "Die operative Marge fiel von 17.0 % auf 11.4 %. Das ist der Anteil vom Umsatz, der nach allen Kosten des Geschäfts bleibt."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Abwärtstrend mit Seitwärtsphase",
+   "name": "Timing",
+   "wert": 24,
+   "punkte": [
+    "Seit August pendelt die Aktie zwischen 94.46 $ und 110.79 $. Ende November fiel sie unter das Tief vom Juni bei 104.44 $.",
+    "Ende September rutschte sie kurz bis 90.38 $ und kam schnell zurück. Das deutet auf Käufer am unteren Rand hin.",
+    "Der Wert stammt vom Montag, also vor den Zahlen."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Die Untergrenze seit August",
+   "text": "Hier liegt der Boden der Seitwärtsphase, nur 1.7 % unter dem Schlusskurs. Nachbörslich lag die Aktie zeitweise schon darunter.",
+   "marke_label": "UNTERGRENZE SEIT AUGUST",
+   "marke": "94.46 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Erste Haltestelle ist das Tief vom 28. September bei 90.38 $. Darunter folgt ein neues Jahrestief."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Die Seitwärtsphase bleibt intakt. Erster Widerstand ist das alte Tief vom Juni bei 104.44 $."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Günstig, aber Amerika schwächelt",
+   "absaetze": [
+    "In Amerika sinken die vergleichbaren Umsätze um 19 %. Laut Chefin Heidi O'Neill war das Sortiment zu breit und zu wenig neu.",
+    "Mit der Jahresprognose liegt das KGV bei rund 10. Hält die Untergrenze bei 94.46 $ auf Wochenschluss, wäre das für mich ein erstes gutes Zeichen."
+   ],
+   "frage": "Kaufst du noch bei Lululemon? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Lululemon setzt im dritten Quartal 9 % weniger um, in Amerika sind es sogar 16 % weniger. Fürs Weihnachtsquartal erwartet die Firma ein Minus von 14 bis 17 % und will bis Mitte 2027 keine Schuhe mehr verkaufen. Im Chart entscheidet jetzt die Untergrenze seit August bei 94.46 $.",
+ "hashtags": [
+  "#lululemon",
+  "#aktien",
+  "#börse",
+  "#quartalszahlen",
+  "#lulu"
+ ]
+}
