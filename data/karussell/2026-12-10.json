@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-10",
+ "ticker": "ADBE",
+ "name": "Adobe",
+ "thema": "Quartalszahlen",
+ "stand": "09.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "ADOBE · QUARTALSZAHLEN",
+   "titel": "Abo-Wachstum nur noch 3 %: Was ist los bei Adobe?",
+   "text": "Das vierte Quartal war besser als erwartet. Für 2027 rechnet Adobe aber nur noch mit rund 3 % mehr Abo-Einnahmen. Die Aktie schloss am Mittwoch bei 208.10 $ und fiel nachbörslich um mehr als 7 %.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "208.10 $"
+    },
+    {
+     "label": "SEIT JAHRESBEGINN",
+     "wert": "−40.5 %",
+     "ton": "rot"
+    },
+    {
+     "label": "ABO-ZIEL 2027",
+     "wert": "+3 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Software für Bilder und PDF",
+   "text": "Adobe verkauft Software im Abo. Bekannt sind Photoshop für Bilder und Acrobat für PDF-Dateien. Dazu kommen Programme, mit denen Firmen ihr Marketing steuern.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "San Jose, USA"
+    },
+    {
+     "label": "Gegründet",
+     "wert": "1982"
+    },
+    {
+     "label": "Umsatz 2026",
+     "wert": "26.64 Mrd. $"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Starkes Quartal, schwacher Ausblick",
+   "quelle": "Quelle: Adobe Q4 GJ 2026, 09.12.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "6.87 Mrd. $ im Quartal",
+     "wert": "+11 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn je Aktie",
+     "sub": "bereinigt, 6.38 $ statt 5.50 $",
+     "wert": "+16 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Abo-Einnahmen (ARR)",
+     "sub": "jährlich wiederkehrend, 28.10 Mrd. $",
+     "wert": "+9.5 %",
+     "ton": "orange"
+    },
+    {
+     "k": "Ziel ARR 2027",
+     "sub": "Prognose von Adobe",
+     "wert": "+3 %",
+     "ton": "rot"
+    }
+   ],
+   "erklaerung": "Für den Umsatz 2027 erwartet Adobe höchstens 28.10 Mrd. $, Analysten rechneten mit rund 29 Mrd. $."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Geldmaschine mit Wachstumsdelle",
+   "name": "Qualität",
+   "wert": 88,
+   "punkte": [
+    "2026 brachte das laufende Geschäft 10.45 Mrd. $ Bargeld ein, so viel wie noch nie. Für 2027 plant Adobe rund 11 Mrd. $.",
+    "Im Geschäftsjahr kaufte Adobe 34.2 Mio. eigene Aktien zurück. So steigt der Gewinnanteil jeder verbleibenden Aktie.",
+    "Mit dem bereinigten Gewinnziel 2027 liegt das KGV bei rund 7.4. So viele Jahresgewinne kostet die Aktie."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Klare Abwärtsstruktur",
+   "name": "Timing",
+   "wert": 27,
+   "punkte": [
+    "Seit dem Hoch von 587.75 $ im September 2024 macht Adobe tiefere Hochs, zuletzt 294.53 $ im August.",
+    "Ende November fiel die Aktie unter das Tief vom März bei 224.13 $.",
+    "Seit August wird an fallenden Tagen mehr gehandelt als an steigenden. Das deutet auf Verkäufer."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Jahrestief vom Juni",
+   "text": "Die Marke liegt 8.6 % unter dem Schlusskurs vom Mittwoch. Nachbörslich kam die Aktie ihr schon nahe.",
+   "marke_label": "TIEF VOM JUNI 2026",
+   "marke": "190.12 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Dann fehlt im Wochenchart seit Ende 2021 jede frühere Haltestelle. Die Aktie stünde so tief wie seit über vier Jahren nicht mehr."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Über 190 $ könnte sich ein Boden bilden. Erster Widerstand ist das alte Tief vom März bei 224.13 $."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Billig, aber ohne Wachstum?",
+   "absaetze": [
+    "Adobe verdient weiter sehr gut. Sorgen macht mir der Bereich rund um Photoshop, der 2027 laut Adobe kaum wachsen soll.",
+    "Mit einem KGV von rund 7.4 steckt viel Pessimismus im Kurs. Hält das Junitief bei 190.12 $ auf Wochenschluss, wäre das für mich ein erstes Zeichen."
+   ],
+   "frage": "Nutzt du noch Adobe oder schon andere KI-Tools? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Adobe erwartet für 2027 nur noch rund 3 % mehr Abo-Einnahmen, nachbörslich fiel die Aktie um mehr als 7 %. Dabei war das vierte Quartal mit 11 % mehr Umsatz besser als erwartet. Seit Jahresbeginn hat die Aktie 40.5 % verloren. Im Chart entscheidet jetzt das Tief vom Juni bei 190.12 $.",
+ "hashtags": [
+  "#adobe",
+  "#aktien",
+  "#börse",
+  "#quartalszahlen",
+  "#adbe"
+ ]
+}
