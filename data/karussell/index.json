@@ -1,6 +1,16 @@
 {
  "karussells": [
   {
+   "datum": "2026-12-11",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "thema": "Kursbewegung",
+   "titel": "Minus 5.5 % an einem Tag: Was steht im Nvidia-Bericht?",
+   "bilder": 7,
+   "caption": "Nvidia fiel am Donnerstag um 5.46 % auf 125.57 $, fast 50 % unter dem Rekord vom September. Im verspäteten Quartalsbericht warnt die Firma vor möglichen Bussen wegen Exportregeln. Das Geschäft wächst trotzdem weiter, der Umsatz hat sich in einem Jahr verdoppelt. Im Chart entscheidet jetzt das Novembertief bei 124.50 $.\n\nPersönliche Meinung, keine Anlageberatung. Mach deine eigene Recherche.\n\n#nvidia #aktien #börse #kursbewegung #nvda",
+   "eigene_position": false
+  },
+  {
    "datum": "2026-12-10",
    "ticker": "ADBE",
    "name": "Adobe",
