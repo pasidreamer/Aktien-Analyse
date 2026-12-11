@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-11",
+ "ticker": "NVDA",
+ "name": "Nvidia",
+ "thema": "Kursbewegung",
+ "stand": "10.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "NVIDIA · KURSBEWEGUNG",
+   "titel": "Minus 5.5 % an einem Tag: Was steht im Nvidia-Bericht?",
+   "text": "Am Donnerstag fiel Nvidia um 5.46 % auf 125.57 $. Im verspäteten Quartalsbericht warnt die Firma vor möglichen Bussen wegen Exportregeln. Der Sprung nach Huangs Rückkehr als Chef ist damit fast weg.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "125.57 $"
+    },
+    {
+     "label": "AM DONNERSTAG",
+     "wert": "−5.5 %",
+     "ton": "rot"
+    },
+    {
+     "label": "SEIT DEM REKORD",
+     "wert": "−48.4 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Die Chips hinter der KI",
+   "text": "Nvidia entwickelt Grafikchips und ganze Rechner für Rechenzentren. Darauf trainieren Tech-Firmen ihre KI-Modelle. Mitte November trat Gründer Jensen Huang als Chef zurück, elf Tage später kam er zurück.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Santa Clara, USA"
+    },
+    {
+     "label": "Umsatz Q3",
+     "wert": "115.8 Mrd. $"
+    },
+    {
+     "label": "Anteil Rechenzentren",
+     "wert": "rund 93 %"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS PASSIERT IST",
+   "titel": "Starke Zahlen, offene Risiken",
+   "quelle": "Quelle: Nvidia 10-Q, 09.12.2026",
+   "zeilen": [
+    {
+     "k": "Kurs am Donnerstag",
+     "sub": "Schluss bei 125.57 $",
+     "wert": "−5.46 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Mögliche Bussen",
+     "sub": "Lieferungen nach Taiwan, Höhe unklar",
+     "wert": "offen",
+     "ton": "orange"
+    },
+    {
+     "k": "Umsatz",
+     "sub": "August bis Oktober, 115.8 Mrd. $",
+     "wert": "+103 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Seit dem Rekord",
+     "sub": "Hoch bei 243.37 $ im September",
+     "wert": "−48.4 %",
+     "ton": "rot"
+    }
+   ],
+   "erklaerung": "Im verspätet eingereichten Bericht stehen auch Untersuchungen von SEC und Justizministerium."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Das Geschäft läuft weiter",
+   "name": "Qualität",
+   "wert": 98,
+   "punkte": [
+    "Von August bis Oktober setzte Nvidia 115.8 Mrd. $ um, mehr als doppelt so viel wie vor einem Jahr.",
+    "Nach allen Investitionen blieben 43.8 Mrd. $ übrig. Das nennt man Free Cashflow.",
+    "Fürs laufende Quartal erwartet Nvidia rund 130 Mrd. $ Umsatz, bei etwas tieferer Marge."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Klare Abwärtsstruktur",
+   "name": "Timing",
+   "wert": 38,
+   "punkte": [
+    "Nach dem Rekord von 243.37 $ Ende September fiel die Aktie im November auf 124.50 $.",
+    "Die Erholung nach Huangs Rückkehr endete Ende November bei 171.50 $. Das ist ein tieferes Hoch.",
+    "Der Kurs liegt jetzt unter dem Schnitt der letzten 200 Wochen (rund 136 $)."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom November",
+   "text": "Das Tief entstand nach Huangs Rücktritt. Der Kurs liegt nur 0.9 % darüber.",
+   "marke_label": "TIEF NOVEMBER 2026",
+   "marke": "124.50 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Dann geht die Abwärtsstruktur weiter. Haltestellen sind die Tiefs von 2025 bei 113.01 $ und 104.77 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Ein zweites Tief auf gleicher Höhe könnte einen Boden bilden. Erster Widerstand liegt bei 134.25 $."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starke Firma, viele Fragezeichen",
+   "absaetze": [
+    "Das Geschäft wächst weiter stark. Mich stören die offenen Fragen: Wie hoch werden mögliche Bussen, und was finden die Behörden?",
+    "Hält das Novembertief bei 124.50 $ auf Wochenschluss, wäre das für mich ein erstes Zeichen."
+   ],
+   "frage": "Wie wichtig ist dir der Chef bei einer Aktie? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Nvidia fiel am Donnerstag um 5.46 % auf 125.57 $, fast 50 % unter dem Rekord vom September. Im verspäteten Quartalsbericht warnt die Firma vor möglichen Bussen wegen Exportregeln. Das Geschäft wächst trotzdem weiter, der Umsatz hat sich in einem Jahr verdoppelt. Im Chart entscheidet jetzt das Novembertief bei 124.50 $.",
+ "hashtags": [
+  "#nvidia",
+  "#aktien",
+  "#börse",
+  "#kursbewegung",
+  "#nvda"
+ ]
+}
