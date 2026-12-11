@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09",
+ "stand": "2026-12-11",
  "hinweis": "Kurze Auswertung der Quartalszahlen. Reaktion rechnet die App aus den Kursen.",
  "eintraege": {
   "GOOGL": [
@@ -3029,6 +3029,90 @@
      {
       "t": "Quiver Quant: Adobe Q4 Umsatz und GAAP-Gewinn",
       "u": "https://www.quiverquant.com/news/Adobe+Posts+$6.87+Billion+Fourth-Quarter+Revenue+and+$4.80+GAAP+EPS"
+     }
+    ]
+   }
+  ],
+  "COST": [
+   {
+    "datum": "2026-12-10",
+    "zeit": "nach",
+    "quartal": "Q1 Geschäftsjahr 2027",
+    "reaktion_quelle": -0.4,
+    "titel": "Umsatz stark, Gewinn mit Sondereffekten aufgeblasen",
+    "kurz": "Der Umsatz stieg 12.6 % auf 75.77 Mrd. $ und lag über der Erwartung. Der Gewinn pro Aktie sprang auf 5.66 $, davon kamen aber 0.73 $ aus einmaligen Steuer- und Zollrückzahlungen. Ohne diese lag er mit 4.93 $ genau im Rahmen. Die Aktie bewegte sich am Freitag kaum.",
+    "zahlen": [
+     {
+      "k": "Umsatz",
+      "ist": "75.77 Mrd. $ (+12.6 %)",
+      "erw": "75.04 Mrd. $ (LSEG)",
+      "urteil": "übertroffen"
+     },
+     {
+      "k": "EPS (Gewinn pro Aktie)",
+      "ist": "5.66 $ (+25.8 %)",
+      "erw": "",
+      "urteil": "mit Sondereffekten"
+     },
+     {
+      "k": "EPS bereinigt (ohne Einmaleffekte)",
+      "ist": "4.93 $ (+13.6 %)",
+      "erw": "4.93 $ (S&P Global)",
+      "urteil": "getroffen"
+     },
+     {
+      "k": "Vergleichbare Umsätze (gleiche Filialen, ohne Benzinpreis und Währung)",
+      "ist": "+7.7 %",
+      "erw": "",
+      "urteil": "stark"
+     },
+     {
+      "k": "Mitgliederbeiträge",
+      "ist": "1.41 Mrd. $ (+6.2 %)",
+      "erw": "",
+      "urteil": "solide"
+     },
+     {
+      "k": "Verlängerungsrate USA und Kanada",
+      "ist": "92.4 %",
+      "erw": "",
+      "urteil": "leicht höher"
+     }
+    ],
+    "gut": [
+     "Mehr Kunden im Laden: Die Besuche stiegen 4.5 %, der Online-Umsatz wuchs 19.6 %.",
+     "84.6 Mio. zahlende Mitglieder (+4.0 %). Die teurere Executive-Mitgliedschaft wuchs mit +9.6 % auf 43.5 Mio. deutlich schneller.",
+     "92.4 % der Mitglieder in den USA und Kanada verlängern ihr Abo. Die Beiträge sind fast reiner Gewinn und das Herz des Geschäftsmodells.",
+     "Die Kosten wachsen langsamer als der Umsatz: Die Betriebsmarge (Anteil Gewinn aus dem Kerngeschäft am Umsatz) stieg von 3.7 % auf 3.9 %."
+    ],
+    "sorgen": [
+     "Von den 5.66 $ Gewinn pro Aktie waren 0.73 $ einmalig (Steuervorteile und Rückzahlung von US-Zöllen). Das wiederholt sich nicht.",
+     "Höhere Benzinpreise blähen das Wachstum auf: Rund 3.3 Prozentpunkte der +11.0 % bei den vergleichbaren Umsätzen kamen nur vom Benzin.",
+     "Die Bruttomarge (was nach dem Einkauf der Ware übrig bleibt) sank auf 11.23 %, im Kerngeschäft um 0.15 Prozentpunkte wegen des Warenmix.",
+     "Die Sonderdividende von 13.3 Mrd. $ (bezahlt am 4. Dezember) kostet Zinserträge: laut Firma 0.18 bis 0.20 $ Gewinn pro Aktie schon im nächsten Quartal.",
+     "Die Bewertung ist hoch: Das KGV (Kurs geteilt durch Gewinn der letzten 12 Monate) liegt bei rund 51. RBC sagt, das starke Momentum sei schon im Kurs."
+    ],
+    "fazit": "Weder Panik noch echte Veränderung: Das Kerngeschäft läuft stark wie immer, die Börse hatte das bei einem Plus von rund 24 % seit Januar aber schon eingepreist, und der Gewinnsprung kommt zu einem guten Teil aus Einmaleffekten.",
+    "quellen": [
+     {
+      "t": "Tickersage: Costco Q1 Geschäftsjahr 2027 (aus der SEC-Meldung 8-K)",
+      "u": "https://tickersage.com/stocks/cost/earnings/q1-fy2027/"
+     },
+     {
+      "t": "Gotrade: Costco schlägt Umsatzerwartung (Konsens LSEG und S&P)",
+      "u": "https://www.heygotrade.com/en/news/costco-earnings-beat-revenue-estimates/"
+     },
+     {
+      "t": "Tradingkey: Abschrift der Telefonkonferenz Q1 2027",
+      "u": "https://www.tradingkey.com/news/transcripts/262344797-"
+     },
+     {
+      "t": "Motley Fool: Costco's Profit Jumped 26%, and Wall Street Shrugged (11.12.2026)",
+      "u": "https://www.fool.com/investing/2026/12/11/costco-s-profit-jumped-26-and-wall-street-shrugged-here-s-why/"
+     },
+     {
+      "t": "Benzinga: 3 Analysten nach den Q1-Zahlen (11.12.2026)",
+      "u": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64083479/costco-stock-outlook-3-analysts-weigh-in-after-strong-q1-earnings"
      }
     ]
    }
