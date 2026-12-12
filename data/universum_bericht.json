@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-05",
- "anzahl": 2185,
+ "stand": "2026-12-12",
+ "anzahl": 1261,
  "indizes": [
   {
    "index": "S&P 500",
@@ -46,19 +46,12 @@
   {
    "index": "SMIM",
    "anzahl": 0,
-   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bd"
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "DAX",
-   "anzahl": 40,
-   "beispiele": [
-    "ADS.DE",
-    "AIR.PA",
-    "ALV.DE",
-    "BAS.DE",
-    "BAYN.DE",
-    "BEI.DE"
-   ]
+   "anzahl": 0,
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "MDAX",
@@ -86,15 +79,8 @@
   },
   {
    "index": "FTSE 250",
-   "anzahl": 250,
-   "beispiele": [
-    "3IN.L",
-    "FOUR.L",
-    "AAS.L",
-    "ASL.L",
-    "AEP.L",
-    "ALFA.L"
-   ]
+   "anzahl": 0,
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "CAC 40",
@@ -110,32 +96,18 @@
   },
   {
    "index": "AEX",
-   "anzahl": 25,
-   "beispiele": [
-    "ABN.AS",
-    "ADYEN.AS",
-    "AGN.AS",
-    "AD.AS",
-    "AKZA.AS",
-    "MT.AS"
-   ]
+   "anzahl": 0,
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "BEL 20",
    "anzahl": 0,
-   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bd"
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "FTSE MIB",
-   "anzahl": 40,
-   "beispiele": [
-    "A2A.MI",
-    "AMP.MI",
-    "AVIO.MI",
-    "AZM.MI",
-    "BGN.MI",
-    "BMED.MI"
-   ]
+   "anzahl": 0,
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "IBEX 35",
@@ -176,72 +148,44 @@
   {
    "index": "OMX Helsinki 25",
    "anzahl": 0,
-   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bd"
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "OBX",
-   "anzahl": 0,
-   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bd"
+   "anzahl": 25,
+   "beispiele": [
+    "AKRBP.OL",
+    "BWLPG.OL",
+    "DNB.OL",
+    "EQNR.OL",
+    "FRO.OL",
+    "GJF.OL"
+   ]
   },
   {
    "index": "S&P/TSX 60",
-   "anzahl": 59,
-   "beispiele": [
-    "AEM.TO",
-    "ATD.TO",
-    "BMO.TO",
-    "BNS.TO",
-    "ABX.TO",
-    "BCE.TO"
-   ]
+   "anzahl": 0,
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "Nikkei 225",
-   "anzahl": 226,
-   "beispiele": [
-    "6857.T",
-    "9202.T",
-    "9201.T",
-    "543A.T",
-    "7267.T",
-    "7202.T"
-   ]
+   "anzahl": 0,
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "Hang Seng",
-   "anzahl": 85,
-   "beispiele": [
-    "0005.HK",
-    "0388.HK",
-    "0939.HK",
-    "1299.HK",
-    "1398.HK",
-    "2318.HK"
-   ]
+   "anzahl": 0,
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "Straits Times",
-   "anzahl": 30,
-   "beispiele": [
-    "A17U.SI",
-    "C38U.SI",
-    "9CI.SI",
-    "C09.SI",
-    "D05.SI",
-    "D01.SI"
-   ]
+   "anzahl": 0,
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "S&P/ASX 200",
-   "anzahl": 200,
-   "beispiele": [
-    "360.AX",
-    "4DX.AX",
-    "A2M.AX",
-    "AAI.AX",
-    "AFI.AX",
-    "AGL.AX"
-   ]
+   "anzahl": 0,
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "ADR Asien",
