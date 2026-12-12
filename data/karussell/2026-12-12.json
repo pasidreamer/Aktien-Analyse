@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-12",
+ "ticker": "NOW",
+ "name": "ServiceNow",
+ "thema": "Wochenrückblick",
+ "stand": "11.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "SERVICENOW · WOCHENRÜCKBLICK",
+   "titel": "Minus 10.6 % in einer Woche: Was ist los bei ServiceNow?",
+   "text": "ServiceNow schloss am Freitag bei 75.55 $, so tief wie seit Anfang 2023 nicht mehr. Seit dem Hoch im Oktober hat die Aktie mehr als die Hälfte verloren.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "75.55 $"
+    },
+    {
+     "label": "DIESE WOCHE",
+     "wert": "−10.6 %",
+     "ton": "rot"
+    },
+    {
+     "label": "SEIT 1. JANUAR",
+     "wert": "−50.7 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Software für Abläufe in Firmen",
+   "text": "Mit ServiceNow melden Mitarbeitende IT-Störungen und stellen Anfragen, die dann automatisch weiterlaufen. Grosse Firmen zahlen dafür ein Abo, immer öfter mit KI-Assistenten.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Santa Clara, USA"
+    },
+    {
+     "label": "Chef",
+     "wert": "Bill McDermott"
+    },
+    {
+     "label": "Kunden über 5 Mio. $ pro Jahr",
+     "wert": "680"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE WOCHE BEWEGTE",
+   "titel": "Zwei schwache Tage",
+   "quelle": "Quelle: ServiceNow Q3 vom 28.10.2026, NYSE",
+   "zeilen": [
+    {
+     "k": "Donnerstag",
+     "sub": "Schluss unter dem Tief vom April",
+     "wert": "−4.8 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Freitag",
+     "sub": "Tiefster Schluss seit Anfang 2023",
+     "wert": "−5.5 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Umsatz Q3",
+     "sub": "4.11 Mrd. $ im Quartal",
+     "wert": "+20.5 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Vertragsbestand Q4",
+     "sub": "Prognose, nach 20.5 % im Q3",
+     "wert": "+18.5 %",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Der Vertragsbestand ist Umsatz für die nächsten zwölf Monate, der schon unterschrieben ist. Seit dieser Prognose fällt die Aktie."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Wächst und verdient Geld",
+   "name": "Qualität",
+   "wert": 77,
+   "punkte": [
+    "Die Abo-Einnahmen stiegen im dritten Quartal um 21 % auf 3.99 Mrd. $.",
+    "Nach offiziellen Regeln bleiben 9.5 % Marge. Ohne Aktienvergütungen und Kosten für Übernahmen sind es 32.5 %.",
+    "Nach mehreren Übernahmen stiegen die Schulden von Ende 2025 bis Ende September von 1.5 auf 7.5 Mrd. $."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Klare Abwärtsstruktur",
+   "name": "Timing",
+   "wert": 25,
+   "punkte": [
+    "Seit dem Hoch von 159.50 $ im Oktober macht ServiceNow tiefere Tiefs.",
+    "Am Donnerstag schloss sie unter dem Tief vom April bei 81.24 $. Die Struktur ist nach unten gebrochen.",
+    "Der RSI, ein Mass für das Tempo, liegt bei 22. Stark überverkauft heisst noch nicht Boden."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom April 2026",
+   "text": "Am Donnerstag schloss ServiceNow erstmals darunter. Am Freitag lag der Kurs 7.0 % tiefer.",
+   "marke_label": "TIEF VOM APRIL 2026",
+   "marke": "81.24 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Bleibt der Kurs darunter, gilt der Bruch. Frühere Haltestellen sind erst die Wochenschlüsse vom Herbst 2022 bis Anfang 2023 zwischen 68.35 $ und 73.31 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Schliesst eine Woche wieder über 81.24 $, war der Bruch ein Fehlausbruch. Das wäre für mich ein erstes Zeichen für einen Boden."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Gutes Geschäft, schwacher Chart",
+   "absaetze": [
+    "ServiceNow wächst um rund 20 % und verdient Geld. Die Börse zweifelt aber, ob das Wachstum hält, weil der Vertragsbestand langsamer zulegt und die KI-Konkurrenz wächst.",
+    "Im Chart sehe ich noch keinen Boden. Ein Wochenschluss über 81.24 $ wäre für mich das erste Zeichen. Bis dahin beobachte ich."
+   ],
+   "frage": "Ist ServiceNow nach minus 50 % eine Chance oder ein fallendes Messer? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "ServiceNow verliert in einer Woche 10.6 % und schliesst am Freitag bei 75.55 $. Seit dem Hoch im Oktober hat die Aktie mehr als die Hälfte verloren, obwohl der Umsatz zuletzt um 20.5 % wuchs. Am Donnerstag fiel sie unter das Tief vom April bei 81.24 $, und genau diese Marke entscheidet jetzt.",
+ "hashtags": [
+  "#servicenow",
+  "#aktien",
+  "#börse",
+  "#wochenrückblick",
+  "#now"
+ ]
+}
