@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-13",
+ "ticker": "TSM",
+ "name": "TSMC",
+ "thema": "Ampel-Check",
+ "stand": "11.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "TSMC · AMPEL-CHECK",
+   "titel": "Gewinn plus 69 %, Aktie minus 32 %: Was ist los?",
+   "text": "TSMC baut Chips für viele bekannte Firmen, auch für Nvidia. Das Geschäft wächst stark, der Kurs fällt seit Oktober. Heute ein ruhiger Blick auf Zahlen und Chart.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "330.97 $"
+    },
+    {
+     "label": "UNTER DEM REKORD",
+     "wert": "−32.1 %",
+     "ton": "rot"
+    },
+    {
+     "label": "QUALITÄT",
+     "wert": "88 / 100",
+     "ton": "gruen"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Fertigt Chips für andere",
+   "text": "TSMC stellt Chips im Auftrag her. Firmen wie Nvidia, Apple oder AMD liefern den Bauplan, TSMC produziert in eigenen Fabriken. Eigene Chips unter eigenem Namen verkauft TSMC keine.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Hsinchu, Taiwan"
+    },
+    {
+     "label": "Umsatz Q3",
+     "wert": "46.72 Mrd. $"
+    },
+    {
+     "label": "Anteil modernste Chips",
+     "wert": "79 %"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Rekord im dritten Quartal",
+   "quelle": "Quelle: TSMC, Q3-Bericht und Umsatz November",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "46.72 Mrd. $ im dritten Quartal",
+     "wert": "+41 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn",
+     "sub": "4.60 $ pro Aktie (ADR)",
+     "wert": "+69 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Bruttomarge",
+     "sub": "vor einem Jahr 59.5 %",
+     "wert": "66.4 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Umsatz November",
+     "sub": "zum Oktober, zum Vorjahr +63.5 %",
+     "wert": "−4.3 %",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Fürs vierte Quartal erwartet TSMC 52.3 bis 54.3 Mrd. $ Umsatz."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Sehr profitabel, ein Klumpenrisiko",
+   "name": "Qualität",
+   "wert": 88,
+   "punkte": [
+    "Von 100 $ Umsatz blieben im dritten Quartal 58.70 $ Betriebsgewinn. Vor einem Jahr waren es 50.60 $.",
+    "79 % des Umsatzes mit Chip-Scheiben kommen aus den modernsten Verfahren (7 Nanometer und feiner). Diese Technik beherrschen nur wenige Firmen.",
+    "Die meisten Fabriken stehen in Taiwan. Spannungen mit China sind deshalb ein Risiko, das in keiner Bilanz steht."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Abwärtsstruktur seit Oktober",
+   "name": "Timing",
+   "wert": 44,
+   "punkte": [
+    "Anfang Oktober stand das Rekordhoch bei 487.47 $. Seither bildet der Kurs tiefere Hochs und tiefere Tiefs.",
+    "Die Erholung im November endete bei 416.80 $. Am 20. November fiel die Aktie an einem Tag um 9.5 % auf 318.71 $.",
+    "Diese Woche verlor sie 7.7 % und liegt nur noch 3.9 % über dem Novembertief."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom November",
+   "text": "Hier drehte die Aktie im November nach oben. Heute liegt der Kurs 3.9 % darüber.",
+   "marke_label": "TIEF WOCHE 16.11.",
+   "marke": "318.48 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Schliesst eine Woche darunter, läuft die Abwärtsstruktur weiter. Erste Haltestelle ist die Range vom Herbst 2025 zwischen 273.36 $ und 302.84 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann könnte hier ein Boden entstehen. Ein Wochenschluss über 398.37 $ wäre für mich ein Zeichen dafür."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starkes Geschäft, nervöser Kurs",
+   "absaetze": [
+    "Umsatz und Gewinn wachsen schneller als vor einem Jahr, und die Marge ist gestiegen. Die Aktie liegt trotzdem 32 % unter dem Rekord.",
+    "Viele Anleger zweifeln, ob die Ausgaben für KI so hoch bleiben. Im Chart schaue ich, ob das Tief bei 318.48 $ hält."
+   ],
+   "frage": "Ist die Lage in Taiwan für dich ein Risiko? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "TSMC verdient 69 % mehr als vor einem Jahr, die Aktie liegt trotzdem 32 % unter dem Rekord. Der Chip-Hersteller fertigt für Firmen wie Nvidia und Apple und erwartet fürs vierte Quartal bis zu 54.3 Mrd. $ Umsatz. Im Chart entscheidet jetzt das Novembertief bei 318.48 $.",
+ "hashtags": [
+  "#tsmc",
+  "#aktien",
+  "#börse",
+  "#ampelcheck",
+  "#tsm"
+ ]
+}
