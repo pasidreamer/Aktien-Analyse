@@ -1,0 +1,92 @@
+{
+ "datum": "2026-12-14",
+ "ticker": "META",
+ "name": "Meta",
+ "thema": "Kursbewegung",
+ "stand": "11.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "META · KURSBEWEGUNG",
+   "titel": "Plus 5.9 % an einem Tag: Was treibt Meta an?",
+   "text": "Am Freitag stieg Meta um 5.85 %, der S&P 500 nur um 0.28 %. Am gleichen Tag nannte die Bank JPMorgan Meta eine ihrer liebsten Internet-Aktien für 2027. Eine eigene Meldung der Firma gab es keine.",
+   "kpis": [
+    {"label": "KURS", "wert": "687.34 $"},
+    {"label": "FREITAG", "wert": "+5.85 %", "ton": "gruen"},
+    {"label": "DIESE WOCHE", "wert": "+9.85 %", "ton": "gruen"}
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Lebt fast nur von Werbung",
+   "text": "Meta besitzt Facebook, Instagram, WhatsApp und Messenger. Fast der ganze Umsatz kommt aus Werbung in diesen Apps. Dazu baut Meta eigene KI-Modelle und den Assistenten Muse.",
+   "fakten": [
+    {"label": "Sitz", "wert": "Menlo Park, USA"},
+    {"label": "Nutzer pro Tag", "wert": "3.64 Mrd."},
+    {"label": "Umsatz Q3", "wert": "64.60 Mrd. $"}
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Viel Umsatz, viel Ausgaben",
+   "quelle": "Quelle: Meta, Q3-Bericht vom 21.10.2026",
+   "zeilen": [
+    {"k": "Umsatz", "sub": "64.60 Mrd. $ im dritten Quartal", "wert": "+26 %", "ton": "gruen"},
+    {"k": "Preis pro Anzeige", "sub": "Zahl der Anzeigen +10 %", "wert": "+14 %", "ton": "gruen"},
+    {"k": "Betriebsgewinn", "sub": "belastet durch 9.89 Mrd. $ für einen Rechtsvergleich", "wert": "−37 %", "ton": "rot"},
+    {"k": "Freier Cashflow", "sub": "Investitionen von 34.91 Mrd. $ im Quartal", "wert": "−2.12 Mrd. $", "ton": "rot"}
+   ],
+   "erklaerung": "Freier Cashflow ist das Geld nach allen Investitionen. Für Q4 erwartet Meta 73 bis 76 Mrd. $ Umsatz."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Starkes Geschäft, teurer Ausbau",
+   "name": "Qualität",
+   "wert": 73,
+   "punkte": [
+    "Ohne den Rechtsvergleich blieben von 100 $ Umsatz gut 35 $ Betriebsgewinn. Vor einem Jahr waren es 40 $.",
+    "Für 2026 plant Meta bis zu 145 Mrd. $ Investitionen, vor allem in KI-Rechenzentren.",
+    "Die Schulden stiegen seit Ende 2025 von 58.74 auf 80.92 Mrd. $. Meta hält aber 82.45 Mrd. $ Bargeld."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Knapp über dem Julihoch",
+   "name": "Timing",
+   "wert": 37,
+   "punkte": [
+    "Seit März pendelt die Aktie zwischen rund 520 $ und 780 $. Das Novembertief bei 558.68 $ lag höher als die Tiefs im März und Juli.",
+    "Seit diesem Tief stieg der Kurs um 23 %. Die Woche schloss bei 687.34 $, knapp über dem Hoch vom Juli bei 686.08 $.",
+    "Bis zum Hoch vom September bei 779.82 $ fehlen noch 11.9 %. Der RSI (ein Mass für das Tempo) ist mit 55 neutral."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Hoch vom Juli",
+   "text": "Diese Marke hat die Aktie am Freitag überwunden. Der Kurs liegt nur 0.2 % darüber, ein kleiner Rücksetzer testet sie schon wieder.",
+   "marke_label": "HOCH WOCHE 6.7.",
+   "marke": "686.08 $",
+   "szenarien": [
+    {"art": "bruch", "titel": "Bricht sie", "text": "Schliesst eine Woche wieder darunter, war der Ausbruch ein Fehlsignal. Die Aktie bleibt dann in der Spanne seit März, wichtige Haltestelle ist das Novembertief bei 558.68 $."},
+    {"art": "halten", "titel": "Hält sie", "text": "Dann wird das alte Hoch zur Unterstützung. Darüber beginnt bei 704.28 $ die Range vom Sommer 2025. Ein Wochenschluss darüber wäre für mich ein Zeichen von Stärke."}
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Gute Zahlen, hohe Ausgaben",
+   "absaetze": [
+    "Der Umsatz wächst um 26 % und die Preise pro Anzeige steigen. Gleichzeitig fliesst das Geld in KI-Rechenzentren, im dritten Quartal blieb nach den Investitionen nichts übrig.",
+    "Ein Tag mit plus 5.85 % ist für mich noch kein Trendwechsel. Ich schaue, ob die Aktie über dem Julihoch bei 686.08 $ bleibt."
+   ],
+   "frage": "Lohnen sich die Milliarden für KI bei Meta? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Meta stieg am Freitag um 5.85 % und schloss die Woche mit fast 10 % Plus. Der Umsatz wuchs im dritten Quartal um 26 %, die hohen Ausgaben für KI drückten den freien Cashflow aber ins Minus. Im Chart entscheidet jetzt das Hoch vom Juli bei 686.08 $.",
+ "hashtags": ["#metaplatforms", "#aktien", "#börse", "#kursbewegung", "#meta"]
+}
