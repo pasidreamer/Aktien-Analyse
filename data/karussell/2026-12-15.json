@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-15",
+ "ticker": "ORCL",
+ "name": "Oracle",
+ "thema": "Quartalszahlen",
+ "stand": "14.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "ORACLE · QUARTALSZAHLEN",
+   "titel": "Cloud plus 80 %, Geld minus 24 Mrd. $",
+   "text": "Oracle hat gestern Abend Zahlen gemeldet. Umsatz und Gewinn lagen über den Erwartungen. Gleichzeitig gab die Firma im Quartal 24.4 Mrd. $ mehr aus, als sie einnahm.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "98.60 $"
+    },
+    {
+     "label": "UMSATZ",
+     "wert": "+38 %",
+     "ton": "gruen"
+    },
+    {
+     "label": "VOM HOCH",
+     "wert": "−60.6 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Vom Datenbankhaus zur Cloud",
+   "text": "Oracle verkauft seit Jahrzehnten Datenbanken und Firmensoftware. Heute wächst vor allem die Cloud: Oracle vermietet Rechenleistung, auch an KI-Firmen.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Austin, USA"
+    },
+    {
+     "label": "Umsatz Q2",
+     "wert": "22.09 Mrd. $"
+    },
+    {
+     "label": "Auftragsbestand",
+     "wert": "638 Mrd. $"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Wachstum auf Pump",
+   "quelle": "Quelle: Oracle, Q2-Bericht vom 14.12.2026",
+   "zeilen": [
+    {
+     "k": "Cloud-Infrastruktur",
+     "sub": "10.04 Mrd. $ Umsatz im Quartal",
+     "wert": "+146 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn pro Aktie",
+     "sub": "erwartet waren rund 1.89 $ (bereinigt)",
+     "wert": "2.04 $",
+     "ton": "gruen"
+    },
+    {
+     "k": "Software",
+     "sub": "das alte Kerngeschäft schrumpft",
+     "wert": "−4 %",
+     "ton": "orange"
+    },
+    {
+     "k": "Freier Cashflow",
+     "sub": "Investitionen: 30.83 Mrd. $",
+     "wert": "−24.4 Mrd. $",
+     "ton": "rot"
+    }
+   ],
+   "erklaerung": "Freier Cashflow ist das Geld nach allen Investitionen. Ins Plus soll er erst im Geschäftsjahr 2028 drehen."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Starkes Wachstum, dünnes Polster",
+   "name": "Qualität",
+   "wert": 50,
+   "punkte": [
+    "Fürs laufende Geschäftsjahr plant Oracle 90 bis 95 Mrd. $ Investitionen.",
+    "Dafür holte die Firma im Quartal 20 Mrd. $ frisches Geld, je zur Hälfte mit neuen Aktien zu 116 $ und neuen Anleihen.",
+    "Der Auftragsbestand von 638 Mrd. $ ist riesig, hängt aber stark an wenigen grossen KI-Kunden."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Abwärtstrend mit Bruch",
+   "name": "Timing",
+   "wert": 23,
+   "punkte": [
+    "Seit dem Hoch bei 250.25 $ macht die Aktie tiefere Hochs und tiefere Tiefs.",
+    "Ende November fiel sie unter das Tief vom Dezember 2023 bei 99.26 $.",
+    "Der RSI (ein Mass für das Tempo) steht im Wochenchart bei 34."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom 7. Dezember",
+   "text": "Der tiefste Kurs seit 2023. Der Schlusskurs vom Montag liegt 6.9 % darüber.",
+   "marke_label": "TIEF 7.12.2026",
+   "marke": "92.27 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Dann geht der Abwärtstrend weiter. Darunter zeigt der Chart der letzten drei Jahre keine Haltestelle mehr."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Ein Wochenschluss zurück über 99.26 $ würde den Bruch aufheben. Erster Widerstand wäre dann die Range vom Frühling 2024 zwischen 114.88 $ und 127.79 $."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Gutes Quartal, teure Wette",
+   "absaetze": [
+    "Die Cloud wächst schneller als erwartet. Für das nächste Quartal plant Oracle 36 bis 40 % mehr Umsatz. Bezahlt wird das mit Schulden und neuen Aktien.",
+    "Gute Zahlen allein drehen für mich keinen Abwärtstrend. Ich beobachte, ob die Aktie eine Woche über 99.26 $ schliesst."
+   ],
+   "frage": "Geht Oracles KI-Wette auf? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Oracle steigert den Cloud-Umsatz um 80 %, gibt im Quartal aber 24.4 Mrd. $ mehr aus als es einnimmt. Die Zahlen lagen über den Erwartungen, die Aktie hat seit dem Hoch trotzdem 60.6 % verloren. Im Chart entscheidet jetzt das Tief vom 7. Dezember bei 92.27 $.",
+ "hashtags": [
+  "#oracle",
+  "#aktien",
+  "#börse",
+  "#quartalszahlen",
+  "#orcl"
+ ]
+}
