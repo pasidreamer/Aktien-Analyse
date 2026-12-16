@@ -1,6 +1,16 @@
 {
  "karussells": [
   {
+   "datum": "2026-12-16",
+   "ticker": "HEI",
+   "name": "HEICO",
+   "thema": "Quartalszahlen",
+   "titel": "Gewinn plus 33 %, Aktie nachbörslich minus 3.5 %",
+   "bilder": 7,
+   "caption": "HEICO verdient im Quartal 33 % mehr, nachbörslich fällt die Aktie trotzdem um 3.5 %. Der Flugzeug-Zulieferer wächst vor allem mit Elektronik, bei den Ersatzteilen sank das Wachstum ohne Zukäufe auf 9 %. Im Chart entscheidet jetzt das Novembertief bei 322.30 $.\n\nPersönliche Meinung, keine Anlageberatung. Mach deine eigene Recherche.\n\n#heico #aktien #börse #quartalszahlen #hei",
+   "eigene_position": false
+  },
+  {
    "datum": "2026-12-15",
    "ticker": "ORCL",
    "name": "Oracle",
