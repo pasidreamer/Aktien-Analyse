@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-16",
+ "ticker": "HEI",
+ "name": "HEICO",
+ "thema": "Quartalszahlen",
+ "stand": "15.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "HEICO · QUARTALSZAHLEN",
+   "titel": "Gewinn plus 33 %, Aktie nachbörslich minus 3.5 %",
+   "text": "HEICO hat am Dienstagabend Zahlen gemeldet. Der Umsatz erreichte einen Rekord. Nachbörslich fiel die Aktie trotzdem auf rund 345 $.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "357.50 $"
+    },
+    {
+     "label": "GEWINN Q4",
+     "wert": "+33 %",
+     "ton": "gruen"
+    },
+    {
+     "label": "NACHBÖRSLICH",
+     "wert": "−3.5 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Ersatzteile und Elektronik",
+   "text": "HEICO baut Ersatzteile für Flugzeuge, die günstiger sind als die Originalteile der Hersteller. Der zweite Bereich liefert Elektronik-Bauteile, zum Beispiel für Rüstung und Raumfahrt.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Hollywood, Florida"
+    },
+    {
+     "label": "Umsatz 2026",
+     "wert": "5.43 Mrd. $"
+    },
+    {
+     "label": "Dividende",
+     "wert": "seit 1979"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Elektronik zieht, Ersatzteile bremsen",
+   "quelle": "Quelle: HEICO, Q4-Bericht vom 15.12.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "1.46 Mrd. $ im Quartal",
+     "wert": "+21 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn pro Aktie",
+     "sub": "ein Jahr zuvor 1.33 $",
+     "wert": "1.77 $",
+     "ton": "gruen"
+    },
+    {
+     "k": "Elektronik organisch",
+     "sub": "Wachstum ohne Zukäufe",
+     "wert": "+25 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Ersatzteile organisch",
+     "sub": "im ganzen Jahr noch +13 %",
+     "wert": "+9 %",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Organisch heisst: Wachstum ohne gekaufte Firmen. HEICO hat im Geschäftsjahr sieben Firmen übernommen."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Hohe Marge, hoher Preis",
+   "name": "Qualität",
+   "wert": 78,
+   "punkte": [
+    "Die operative Marge stieg im Quartal auf 25.8 %, ein Jahr zuvor waren es 23.1 %.",
+    "Die Nettoschulden liegen beim 1.4-fachen des Jahresgewinns vor Zinsen und Abschreibungen. Das ist tief.",
+    "Die Aktie kostet rund 55-mal den Jahresgewinn von 6.45 $ pro Aktie. Das ist sehr teuer."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Aufwärts, knapp unter dem Hoch",
+   "name": "Timing",
+   "wert": 55,
+   "punkte": [
+    "Vom Tief am 23. Oktober bei 285.21 $ stieg die Aktie bis zum 4. Dezember auf 373.79 $.",
+    "Seit Oktober macht sie höhere Tiefs, das letzte am 20. November bei 322.30 $.",
+    "Das Hoch vom 6. August bei 376.86 $ hat sie knapp verpasst. Nach den Zahlen folgte nachbörslich ein Rücksetzer."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom 20. November",
+   "text": "Das letzte höhere Tief der Aufwärtsstruktur. Der Schlusskurs vom Dienstag liegt 10.9 % darüber.",
+   "marke_label": "TIEF 20.11.2026",
+   "marke": "322.30 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Dann wäre die Aufwärtsstruktur seit Oktober gebrochen. Erste Haltestelle wäre die Range von Mitte September bis Ende Oktober zwischen rund 285 $ und 316 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann bleibt der Aufwärtstrend intakt. Ein Wochenschluss über dem Augusthoch bei 376.86 $ wäre ein neues Hoch und ein Zeichen für Stärke."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Rekordjahr mit kleinem Haken",
+   "absaetze": [
+    "Der Gewinn stieg im Quartal um 33 %, die Dividende steigt um 8 %. Der Haken: Bei den Ersatzteilen sank das Wachstum ohne Zukäufe auf 9 %.",
+    "Beim 55-fachen Gewinn reicht schon ein kleiner Dämpfer für einen Rücksetzer. Ich beobachte, ob die Aktie über dem Novembertief bei 322.30 $ bleibt."
+   ],
+   "frage": "Ist dir HEICO den hohen Preis wert? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "HEICO verdient im Quartal 33 % mehr, nachbörslich fällt die Aktie trotzdem um 3.5 %. Der Flugzeug-Zulieferer wächst vor allem mit Elektronik, bei den Ersatzteilen sank das Wachstum ohne Zukäufe auf 9 %. Im Chart entscheidet jetzt das Novembertief bei 322.30 $.",
+ "hashtags": [
+  "#heico",
+  "#aktien",
+  "#börse",
+  "#quartalszahlen",
+  "#hei"
+ ]
+}
