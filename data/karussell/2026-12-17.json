@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-17",
+ "ticker": "LEN",
+ "name": "Lennar",
+ "thema": "Quartalszahlen",
+ "stand": "16.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "LENNAR · QUARTALSZAHLEN",
+   "titel": "Marge schrumpft, Aktie nachbörslich minus 9 %",
+   "text": "Der US-Hausbauer Lennar hat am Mittwochabend Zahlen gemeldet. Umsatz und Gewinn lagen klar unter den Erwartungen. Nachbörslich fiel die Aktie um rund 9 %.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "69.93 $"
+    },
+    {
+     "label": "NACHBÖRSLICH",
+     "wert": "−9 %",
+     "ton": "rot"
+    },
+    {
+     "label": "SEIT NOV.-HOCH",
+     "wert": "−26.6 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Häuser bauen und finanzieren",
+   "text": "Lennar baut in den USA Einfamilienhäuser und verkauft sie direkt an die Käufer. Ein eigener Finanzbereich vermittelt den Käufern dazu die Hypothek.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Miami, Florida"
+    },
+    {
+     "label": "Häuser 2026",
+     "wert": "77'670"
+    },
+    {
+     "label": "Umsatz 2026",
+     "wert": "30.25 Mrd. $"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Weniger Häuser, tiefere Marge",
+   "quelle": "Quelle: Lennar Q4-Bericht, Investing.com",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "7.65 Mrd. $, erwartet 8.73 Mrd. $",
+     "wert": "−18 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Gewinn pro Aktie",
+     "sub": "bereinigt, erwartet 1.43 $",
+     "wert": "0.79 $",
+     "ton": "rot"
+    },
+    {
+     "k": "Bruttomarge Häuser",
+     "sub": "ein Jahr zuvor 17.0 %",
+     "wert": "12.2 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Neue Aufträge",
+     "sub": "15'954 Häuser im Quartal",
+     "wert": "−20 %",
+     "ton": "rot"
+    }
+   ],
+   "erklaerung": "Die Bruttomarge zeigt, was nach den Baukosten übrig bleibt. Für das nächste Quartal erwartet Lennar rund 11 %."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Solide Bilanz, schwache Marge",
+   "name": "Qualität",
+   "wert": 42,
+   "punkte": [
+    "Rabatte für Käufer kosteten 2026 im Schnitt 12.9 % des Umsatzes. Das drückt die Marge.",
+    "Die Kosten für Verwaltung und Verkauf stiegen auf 10.1 % des Umsatzes, ein Jahr zuvor waren es 7.9 %.",
+    "Die Schulden machen nur 16.6 % des Kapitals aus. Lennar kaufte 2026 eigene Aktien für 940 Mio. $ zurück."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Klare Abwärtsstruktur",
+   "name": "Timing",
+   "wert": 15,
+   "punkte": [
+    "Seit dem Hoch im Februar bei 124.16 $ macht die Aktie tiefere Hochs und tiefere Tiefs.",
+    "Die Erholung bis 95.22 $ am 5. November blieb unter dem Juni-Hoch bei 96.03 $.",
+    "Am Dienstag schloss sie erstmals unter dem Oktobertief bei 71.78 $. Sie liegt klar unter den Durchschnitten der letzten 50 und 200 Wochen."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom 14. Oktober",
+   "text": "Das letzte Tief der Abwärtsstruktur. Seit Dienstag schliesst die Aktie darunter, nachbörslich fiel sie noch tiefer.",
+   "marke_label": "TIEF 14.10.2026",
+   "marke": "71.78 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Schliesst die Woche unter 71.78 $, ist der Bruch bestätigt. Darunter zeigt der Wochenchart der letzten zwei Jahre keine Haltestelle mehr."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Holt sich die Aktie die Marke rasch zurück, wäre der Rutsch ein Fehlausbruch. Ein Wochenschluss über dem Novembertief bei 79.69 $ wäre ein erstes Zeichen für einen Boden."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Hausbauer im Rabattkampf",
+   "absaetze": [
+    "Lennar verkauft seine Häuser mit hohen Rabatten. Der Gewinn fiel im Quartal auf 6 Cent pro Aktie.",
+    "Die Bilanz ist solide. Solange die Aktie unter dem Oktobertief bei 71.78 $ liegt, ist der Abwärtstrend für mich intakt. Ich beobachte, ob sich ein Boden bildet."
+   ],
+   "frage": "Glaubst du, der US-Häusermarkt erholt sich 2027? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Lennar verdient im Quartal nur noch 6 Cent pro Aktie, nachbörslich fällt die Aktie um rund 9 %. Der US-Hausbauer lockt Käufer mit hohen Rabatten, die Marge auf Häuser sank von 17.0 % auf 12.2 %. Im Chart liegt die Aktie jetzt unter dem Oktobertief bei 71.78 $.",
+ "hashtags": [
+  "#lennar",
+  "#aktien",
+  "#börse",
+  "#quartalszahlen",
+  "#len"
+ ]
+}
