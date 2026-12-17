@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11",
+ "stand": "2026-12-17",
  "hinweis": "Kurze Auswertung der Quartalszahlen. Reaktion rechnet die App aus den Kursen.",
  "eintraege": {
   "GOOGL": [
@@ -3113,6 +3113,80 @@
      {
       "t": "Benzinga: 3 Analysten nach den Q1-Zahlen (11.12.2026)",
       "u": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64083479/costco-stock-outlook-3-analysts-weigh-in-after-strong-q1-earnings"
+     }
+    ]
+   }
+  ],
+  "GIS": [
+   {
+    "datum": "2026-12-17",
+    "zeit": "vor",
+    "quartal": "Q2 Geschäftsjahr 2027",
+    "reaktion_quelle": 0.2,
+    "titel": "Gewinn besser als befürchtet, Umsatz schrumpft weiter",
+    "kurz": "General Mills hat 4 % weniger umgesetzt, aber mit 1.06 $ pro Aktie mehr verdient als erwartet. Die Jahresprognose bleibt, der Gewinn dürfte aber am unteren Rand landen. Die Aktie bewegte sich am Vormittag kaum (+0.2 %).",
+    "zahlen": [
+     {
+      "k": "Umsatz",
+      "ist": "4.66 Mrd. $ (−4 %)",
+      "erw": "4.71 Mrd. $",
+      "urteil": "knapp verfehlt"
+     },
+     {
+      "k": "Organisches Wachstum (ohne Zukäufe, Verkäufe und Währungen)",
+      "ist": "−2 % (Menge −3 Punkte, Preis +1 Punkt)",
+      "erw": "",
+      "urteil": "schwach"
+     },
+     {
+      "k": "EPS bereinigt (Gewinn pro Aktie ohne Sondereffekte)",
+      "ist": "1.06 $ (−4 %)",
+      "erw": "0.94 $",
+      "urteil": "übertroffen"
+     },
+     {
+      "k": "Bereinigter Betriebsgewinn",
+      "ist": "726 Mio. $ (−15 %)",
+      "erw": "",
+      "urteil": "schwach"
+     },
+     {
+      "k": "Bruttomarge bereinigt (was vom Umsatz nach Herstellkosten bleibt)",
+      "ist": "33.3 % (−1.5 Punkte)",
+      "erw": "",
+      "urteil": "gesunken"
+     },
+     {
+      "k": "Prognose Geschäftsjahr 2027 EPS bereinigt",
+      "ist": "3.00 bis 3.20 $, eher am unteren Rand",
+      "erw": "vorher 3.00 bis 3.20 $",
+      "urteil": "bestätigt"
+     }
+    ],
+    "gut": [
+     "Der bereinigte Gewinn pro Aktie lag 13 % über der Erwartung der Analysten.",
+     "Das Geschäft mit Grossküchen und Restaurants (Foodservice) wuchs organisch um 3 %, dessen Gewinn um 11 %.",
+     "Die Firma will im Geschäftsjahr 2027 mindestens 750 Mio. $ Kosten sparen. Die Dividende wurde weiter bezahlt (660 Mio. $ im Halbjahr)."
+    ],
+    "sorgen": [
+     "Im wichtigsten Teil, Detailhandel Nordamerika, sank der Umsatz organisch um 4 % und der Gewinn um 19 %. Es werden weniger Packungen verkauft.",
+     "Rohstoffe und Herstellung werden teurer. Die Firma rechnet mit rund 6 % höheren Kosten im vierten Quartal. Preiserhöhungen helfen laut der neuen Chefin Dana McNabb erst im Geschäftsjahr 2028.",
+     "Der Free Cashflow (Geld, das nach Investitionen übrig bleibt) lag im Halbjahr bei rund 654 Mio. $ und deckte die Dividende von 660 Mio. $ knapp nicht. Aktienrückkäufe gab es keine.",
+     "Der ausgewiesene Gewinn pro Aktie von 1.57 $ ist durch einen Einmalgewinn von 120 Mio. $ beim Rückkauf von Schulden aufgebläht."
+    ],
+    "fazit": "Keine Panik und keine Wende: Das Quartal war etwas besser als befürchtet, aber sinkende Mengen und steigende Kosten drücken weiter auf den Gewinn, die Aktie steht nahe dem Jahrestief.",
+    "quellen": [
+     {
+      "t": "General Mills: Zahlen Q2 Geschäftsjahr 2027 (SEC, 17.12.2026)",
+      "u": "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/a20261217ex99.htm"
+     },
+     {
+      "t": "Investing.com: General Mills Q2 2027, Gewinn über Erwartung, Umsatz unter Druck",
+      "u": "https://ca.investing.com/news/stock-market-news/general-mills-q2-2027-slides-eps-beats-sales-still-under-pressure-93CH-5019317"
+     },
+     {
+      "t": "Benzinga: General Mills warnt vor steigenden Kosten",
+      "u": "https://www.benzinga.com/markets/earnings/26/12/64253508/cheerios-maker-general-mills-warns-of-mounting-cost-pressure"
      }
     ]
    }
