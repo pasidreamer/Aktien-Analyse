@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-18",
+ "ticker": "MU",
+ "name": "Micron",
+ "thema": "Quartalszahlen",
+ "stand": "17.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "MICRON · QUARTALSZAHLEN",
+   "titel": "Umsatz plus 366 %, Aktie nachbörslich minus 6 %",
+   "text": "Der Speicherchip-Hersteller Micron hat am Donnerstagabend Rekordzahlen gemeldet. Umsatz und Gewinn lagen über den Erwartungen. Nachbörslich fiel die Aktie trotzdem um rund 6 %.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "859.81 $"
+    },
+    {
+     "label": "NACHBÖRSLICH",
+     "wert": "−6 %",
+     "ton": "rot"
+    },
+    {
+     "label": "SEIT JUNI-HOCH",
+     "wert": "−31.5 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Speicher für Computer und KI",
+   "text": "Micron stellt Speicherchips her. DRAM ist der Arbeitsspeicher in Computern und Servern. Für KI-Rechenzentren liefert Micron HBM, einen besonders schnellen Speicher direkt neben dem Prozessor.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Boise, Idaho"
+    },
+    {
+     "label": "Gegründet",
+     "wert": "1978"
+    },
+    {
+     "label": "Umsatz im Quartal",
+     "wert": "63.61 Mrd. $"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Rekord, aber langsameres Wachstum",
+   "quelle": "Quelle: Micron Q1-Bericht 2027 (SEC), TradingKey",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "63.61 Mrd. $, ein Jahr zuvor 13.64 Mrd. $",
+     "wert": "+366 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn pro Aktie",
+     "sub": "bereinigt, ein Jahr zuvor 4.77 $",
+     "wert": "39.93 $",
+     "ton": "gruen"
+    },
+    {
+     "k": "Bruttomarge",
+     "sub": "bereinigt, ein Jahr zuvor 56.8 %",
+     "wert": "87.0 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Ausblick Umsatz",
+     "sub": "68 Mrd. $, im Quartal davor noch +17 %",
+     "wert": "+7 %",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Die Bruttomarge zeigt, was nach den Herstellkosten übrig bleibt."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Rekordmarge im Zyklusgeschäft",
+   "name": "Qualität",
+   "wert": 66,
+   "punkte": [
+    "36.5 Mrd. $ freier Cashflow in einem Quartal, dazu 119 Mrd. $ an Geld und Anlagen.",
+    "Speicherchips sind ein Zyklusgeschäft. Die Preise steigen noch, aber langsamer.",
+    "JPMorgan erwartet den Preisgipfel im ersten Halbjahr 2027. Dann könnte die Marge sinken."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Erste Gegenwehr im Abwärtstrend",
+   "name": "Timing",
+   "wert": 48,
+   "punkte": [
+    "Seit dem Hoch am 25. Juni bei 1255 $ macht die Aktie tiefere Hochs und tiefere Tiefs. Das letzte Tief lag am 25. November bei 548.13 $.",
+    "Das Tief vom 7. Dezember bei 653.88 $ lag schon höher. Die Verkäufer verlieren an Kraft.",
+    "Am Donnerstag schloss die Aktie über dem Hoch vom 11. November bei 827.58 $. Nachbörslich fiel sie wieder darunter."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Hoch vom 11. November",
+   "text": "Hier drehte die Aktie im November nach unten. Nachbörslich lag sie mit 806.80 $ wieder darunter.",
+   "marke_label": "HOCH 11.11.2026",
+   "marke": "827.58 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Schliesst die Woche unter 827.58 $, war der Ausbruch ein Fehlausbruch. Die nächsten Haltestellen wären das Tief vom 7. Dezember bei 653.88 $ und das Novembertief bei 548.13 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Bleibt die Aktie darüber, wäre das ein erstes höheres Hoch. Die nächste Marke im Chart ist das Oktoberhoch bei 990 $."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starke Zahlen, offene Frage",
+   "absaetze": [
+    "Micron verdient pro Aktie mehr als achtmal so viel wie vor einem Jahr. Am Geschäft gibt es im Moment wenig auszusetzen.",
+    "Die Börse fragt, wie lange die Speicherpreise so hoch bleiben. Ich beobachte, ob die Aktie über 827.58 $ zurückkommt."
+   ],
+   "frage": "Sind Speicherchips für dich ein KI-Gewinner oder ein Zyklus, der bald dreht? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Micron steigert den Umsatz um 366 %, nachbörslich fällt die Aktie trotzdem um rund 6 %. Der Speicherchip-Hersteller behält 87 % des Umsatzes als Bruttomarge, das Wachstum zum Vorquartal soll aber von 17 % auf 7 % sinken. Im Chart entscheidet jetzt das Hoch vom 11. November bei 827.58 $.",
+ "hashtags": [
+  "#micron",
+  "#aktien",
+  "#börse",
+  "#quartalszahlen",
+  "#mu"
+ ]
+}
