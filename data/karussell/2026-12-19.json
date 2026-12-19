@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-19",
+ "ticker": "HPE",
+ "name": "HPE",
+ "thema": "Wochenrückblick",
+ "stand": "18.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "HPE · WOCHENRÜCKBLICK",
+   "titel": "Plus 14.7 % in einer Woche: Was treibt HPE an?",
+   "text": "HPE schloss am Freitag bei 48.32 $. Allein am Donnerstag stieg die Aktie um 6.3 %, zusammen mit anderen Herstellern von KI-Hardware.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "48.32 $"
+    },
+    {
+     "label": "DIESE WOCHE",
+     "wert": "+14.7 %",
+     "ton": "gruen"
+    },
+    {
+     "label": "SEIT REKORDHOCH",
+     "wert": "−34.3 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Server und Netzwerke für Firmen",
+   "text": "Hewlett Packard Enterprise baut Server, Speicher und Netzwerktechnik für Firmen und Rechenzentren. Am schnellsten wachsen Server für KI-Anwendungen.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Texas, USA"
+    },
+    {
+     "label": "Chef",
+     "wert": "Antonio Neri"
+    },
+    {
+     "label": "Dividende pro Quartal",
+     "wert": "0.17 $"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE WOCHE BEWEGTE",
+   "titel": "Ein starker Donnerstag",
+   "quelle": "Quelle: HPE Q4 GJ 2026 vom 23.11.2026, NYSE",
+   "zeilen": [
+    {
+     "k": "Donnerstag",
+     "sub": "Schluss bei 47.15 $",
+     "wert": "+6.3 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Umsatz Q4",
+     "sub": "14.5 Mrd. $ im Quartal",
+     "wert": "+50 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Server Q4",
+     "sub": "8.8 Mrd. $, vor allem KI",
+     "wert": "+95 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Netzwerk Q4",
+     "sub": "Marge 22.1 % statt 23.4 %",
+     "wert": "+12 %",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Einen Grund nur für HPE fand ich keinen, die ganze KI-Hardware stieg. Für das nächste Quartal erwartet HPE 51 bis 57 % mehr Umsatz."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Starkes Wachstum, teure Aktie",
+   "name": "Qualität",
+   "wert": 51,
+   "punkte": [
+    "Im Quartal bis Ende Oktober wuchs der Umsatz um 50 % auf 14.5 Mrd. $.",
+    "Für 2027 erwartet HPE einen Gewinn pro Aktie von 5.05 bis 5.35 $ ohne Sondereffekte.",
+    "Für Bewertung und Kapitalrendite gibt es in der App wenig Punkte. Darum nur Gelb."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Seitwärts nach dem Absturz",
+   "name": "Timing",
+   "wert": 45,
+   "punkte": [
+    "Nach dem Rekordhoch von 73.56 $ im Oktober fiel HPE bis 24. November auf 40.19 $.",
+    "Seither pendelt der Kurs zwischen rund 40 $ und 50 $. An steigenden Tagen war das Volumen höher, ein Hinweis auf Käufer.",
+    "Am Freitag schloss HPE so hoch wie seit dem 12. November nicht mehr."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Die Decke vom Dezember",
+   "text": "Am 3. Dezember schloss HPE bei 48.01 $, danach fiel der Kurs auf 41.45 $. Jetzt liegt er knapp darüber.",
+   "marke_label": "SCHLUSS VOM 3. DEZEMBER",
+   "marke": "48.01 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Dann bleibt HPE in der Range. Haltestellen sind 41.45 $ vom 14. Dezember und 40.19 $ vom 24. November."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann ist die Decke durchbrochen. Die nächsten Widerstände liegen bei 50.25 $ und 55.09 $."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Gutes Quartal, nervöse Aktie",
+   "absaetze": [
+    "Die Zahlen sind stark, vor allem bei KI-Servern. Nach der Verdoppelung 2026 ist aber viel Hoffnung im Kurs, und die Aktie schwankt heftig.",
+    "Der Wochenschluss über 48.01 $ ist für mich ein erstes gutes Zeichen. Überzeugt wäre ich erst über 50.25 $. Bis dahin beobachte ich."
+   ],
+   "frage": "Ist HPE für dich ein KI-Gewinner oder zu wild? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "HPE steigt in einer Woche um 14.7 % und schliesst am Freitag bei 48.32 $. Einen eigenen Grund gab es nicht, die Aktie stieg am Donnerstag mit der ganzen KI-Hardware um 6.3 %. Im letzten Quartal wuchs der Umsatz um 50 %, bei den Servern um 95 %. Im Chart entscheidet jetzt der Schluss vom 3. Dezember bei 48.01 $.",
+ "hashtags": [
+  "#hewlettpackard",
+  "#aktien",
+  "#börse",
+  "#wochenrückblick",
+  "#hpe"
+ ]
+}
