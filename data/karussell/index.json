@@ -1,6 +1,16 @@
 {
  "karussells": [
   {
+   "datum": "2026-12-19",
+   "ticker": "HPE",
+   "name": "HPE",
+   "thema": "Wochenrückblick",
+   "titel": "Plus 14.7 % in einer Woche: Was treibt HPE an?",
+   "bilder": 7,
+   "caption": "HPE steigt in einer Woche um 14.7 % und schliesst am Freitag bei 48.32 $. Einen eigenen Grund gab es nicht, die Aktie stieg am Donnerstag mit der ganzen KI-Hardware um 6.3 %. Im letzten Quartal wuchs der Umsatz um 50 %, bei den Servern um 95 %. Im Chart entscheidet jetzt der Schluss vom 3. Dezember bei 48.01 $.\n\nPersönliche Meinung, keine Anlageberatung. Mach deine eigene Recherche.\n\n#hewlettpackard #aktien #börse #wochenrückblick #hpe",
+   "eigene_position": false
+  },
+  {
    "datum": "2026-12-18",
    "ticker": "MU",
    "name": "Micron",
