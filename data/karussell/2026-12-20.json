@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-20",
+ "ticker": "RELX",
+ "name": "RELX",
+ "thema": "Ampel-Check",
+ "stand": "18.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "RELX · AMPEL-CHECK",
+   "titel": "Plus 49 % seit dem Tief: Ist die KI-Angst vorbei?",
+   "text": "RELX verkauft Daten und Fachwissen an Firmen und Forscher. Im Februar fiel die Aktie aus Angst vor KI stark. Heute ein ruhiger Blick auf Zahlen und Chart.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "41.18 $"
+    },
+    {
+     "label": "SEIT DEM TIEF",
+     "wert": "+49.4 %",
+     "ton": "gruen"
+    },
+    {
+     "label": "QUALITÄT",
+     "wert": "79 / 100",
+     "ton": "gruen"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Daten für Profis",
+   "text": "Zu RELX gehören der Wissenschaftsverlag Elsevier und die Rechtsdatenbank LexisNexis. Dazu kommen Analysen, mit denen Banken und Versicherer Betrug erkennen, und grosse Fachmessen.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "London, Grossbritannien"
+    },
+    {
+     "label": "Umsatz 1. Halbjahr",
+     "wert": "4.87 Mrd. £"
+    },
+    {
+     "label": "Dividende",
+     "wert": "2 × pro Jahr"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Gleichmässiges Wachstum",
+   "quelle": "Quelle: RELX, Halbjahr 2026 und Update Oktober",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "aus eigener Kraft, 4.87 Mrd. £",
+     "wert": "+7 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Betriebsgewinn",
+     "sub": "aus eigener Kraft, 1.73 Mrd. £",
+     "wert": "+9 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn pro Aktie",
+     "sub": "68.6 Pence, ohne Währungseffekte",
+     "wert": "+11 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Schulden",
+     "sub": "mal Jahresgewinn vor Abschreibungen, vorher 2.2",
+     "wert": "2.3 ×",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Nach neun Monaten lag das Wachstum weiter bei 7 %."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Hohe Marge, mehr Schulden",
+   "name": "Qualität",
+   "wert": 79,
+   "punkte": [
+    "Von 100 £ Umsatz blieben im ersten Halbjahr 35.50 £ Betriebsgewinn. Vor einem Jahr waren es 34.80 £.",
+    "98 % des Gewinns kamen als echtes Geld in die Kasse. Damit kauft RELX 2026 eigene Aktien für 2.25 Mrd. £ zurück.",
+    "Die Nettoschulden stiegen in einem Jahr von 7.44 auf 8.73 Mrd. £. Das kostet ein paar Punkte."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Aufwärts, jetzt in der Range",
+   "name": "Timing",
+   "wert": 64,
+   "punkte": [
+    "Seit dem Junitief bei 30.29 $ bildet die Aktie höhere Hochs und höhere Tiefs. Ende November schloss sie über dem Julihoch bei 38.58 $.",
+    "Seit Oktober pendelt der Kurs zwischen 38.54 $ und 41.98 $. Im Dezember stieg er kurz auf 43.24 $ und fiel zurück.",
+    "So ein Fehlausbruch nach oben kann heissen, dass Verkäufer Aktien abgeben."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Der Boden der Range",
+   "text": "Hier drehte die Aktie Mitte November nach oben. Heute liegt der Kurs 6.9 % darüber.",
+   "marke_label": "RANGE-BODEN",
+   "marke": "38.54 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Schliesst eine Woche darunter, ist die Range nach unten aufgelöst. Erste Haltestelle ist die Range von Juli bis September bei 33.41 $ bis 36.54 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann bleibt die Aufwärtsstruktur intakt. Ein Wochenschluss über 41.98 $ wäre für mich ein Zeichen für den nächsten Schritt."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Das Geschäft wächst weiter",
+   "absaetze": [
+    "Umsatz und Gewinn wachsen auch 2026 gleichmässig. Die Angst vor KI liess die Aktie im Februar trotzdem tief fallen.",
+    "Seither hat sie fast die Hälfte des Verlusts zurückgeholt. Ich schaue, ob der Boden bei 38.54 $ hält."
+   ],
+   "frage": "Hilft KI einer Firma wie RELX oder schadet sie ihr? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "RELX liegt 49 % über dem Tief vom Februar, als die Angst vor KI die Aktie stark fallen liess. Der Konzern hinter Elsevier und LexisNexis wuchs im ersten Halbjahr um 7 % aus eigener Kraft und behält 35.5 % des Umsatzes als Betriebsgewinn. Im Chart entscheidet jetzt die Untergrenze der Range bei 38.54 $.",
+ "hashtags": [
+  "#relxgroup",
+  "#aktien",
+  "#börse",
+  "#ampelcheck",
+  "#relx"
+ ]
+}
