@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-21",
+ "ticker": "UBSG",
+ "name": "UBS",
+ "thema": "Ampel-Check",
+ "stand": "18.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "UBS · AMPEL-CHECK",
+   "titel": "17 % unter dem Hoch: Bremst Bern die UBS?",
+   "text": "UBS ist die grösste Bank der Schweiz. Seit dem Sommerhoch belastet der Streit um strengere Kapitalregeln die Aktie. Der Nationalrat entscheidet erst im März.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "37.23 CHF"
+    },
+    {
+     "label": "VOM HOCH",
+     "wert": "−17.3 %",
+     "ton": "rot"
+    },
+    {
+     "label": "QUALITÄT",
+     "wert": "63 / 100",
+     "ton": "gruen"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Die Bank der Vermögenden",
+   "text": "UBS verwaltet Geld für vermögende Kunden auf der ganzen Welt. Dazu kommen eine Bank für Private und Firmen in der Schweiz, eine Fondsgesellschaft und eine Investmentbank. 2023 übernahm UBS die Credit Suisse.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Zürich, Schweiz"
+    },
+    {
+     "label": "Investierte Vermögen",
+     "wert": "7.3 Bio. $"
+    },
+    {
+     "label": "Dividende",
+     "wert": "1 × pro Jahr"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Mehr Gewinn, viel Neugeld",
+   "quelle": "Quelle: UBS, 3. Quartal 2026 (28.10.2026)",
+   "zeilen": [
+    {
+     "k": "Ertrag",
+     "sub": "13.35 Mrd. $ im Quartal",
+     "wert": "+5 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Reingewinn",
+     "sub": "2.69 Mrd. $ für die Aktionäre",
+     "wert": "+8 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Neugeld",
+     "sub": "in der Vermögensverwaltung",
+     "wert": "55.1 Mrd. $",
+     "ton": "gruen"
+    },
+    {
+     "k": "Kernkapitalquote",
+     "sub": "Polster gegen Verluste, Ziel rund 14 %",
+     "wert": "14.7 %",
+     "ton": ""
+    }
+   ],
+   "erklaerung": "Durch die Übernahme der Credit Suisse spart UBS bisher 13.2 Mrd. $ Kosten. Bis Ende Jahr sollen es 13.7 Mrd. $ sein."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Gute Gewinne, hohe Kosten",
+   "name": "Qualität",
+   "wert": 63,
+   "punkte": [
+    "Die Kosten sanken um knapp 2 %. Trotzdem gingen von 100 $ Ertrag noch 72.30 $ an Kosten.",
+    "Kunden brachten im Quartal 55.1 Mrd. $ neues Geld.",
+    "Die neuen Regeln könnten laut Bloomberg rund 16 Mrd. $ mehr Kernkapital verlangen. Das bremst womöglich die Rückkäufe."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Seitwärts nach starkem Anstieg",
+   "name": "Timing",
+   "wert": 49,
+   "punkte": [
+    "Vom Tief im März bei 28.25 CHF stieg die Aktie bis zum Spätsommer auf 45.04 CHF.",
+    "Seit September pendelt der Wochenschluss zwischen 36.97 und 41.55 CHF.",
+    "Am 16. Dezember schloss sie bei 36.03 CHF unter der Range und kam zurück. Das kann heissen, dass Käufer einsammeln."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Der Boden der Range",
+   "text": "Auf diesem Niveau schloss die Aktie die Woche vom 16. November. Am Freitag lag der Kurs 0.7 % darüber.",
+   "marke_label": "RANGE-BODEN",
+   "marke": "36.97 CHF",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Schliesst eine Woche darunter, ist die Range nach unten aufgelöst. Erste Haltestelle ist die Range von Juli bis September 2025 bei 31.94 bis 33.53 CHF."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann bleibt die Range intakt. Ein Wochenschluss über 41.55 CHF wäre für mich ein Zeichen für den nächsten Schritt."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starkes Geschäft, offene Kapitalfrage",
+   "absaetze": [
+    "Das Geschäft läuft gut. Der Gewinn steigt, Kunden bringen viel neues Geld und die Credit Suisse ist fast integriert. Die Aktie hängt trotzdem an Bern.",
+    "Am 3. Februar kommen die Jahreszahlen, im März entscheidet der Nationalrat. Bis dahin schaue ich, ob der Boden bei 36.97 CHF hält."
+   ],
+   "frage": "Soll die UBS mehr Kapital halten müssen? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "UBS notiert 17 % unter dem Sommerhoch, während Bern über strengere Kapitalregeln streitet. Im dritten Quartal stieg der Gewinn um 8 % auf 2.69 Mrd. $ und Kunden brachten 55.1 Mrd. $ neues Geld. Der Nationalrat entscheidet erst im März. Im Chart liegt die Aktie knapp über dem Range-Boden bei 36.97 CHF.",
+ "hashtags": [
+  "#ubs",
+  "#aktien",
+  "#börse",
+  "#ampelcheck",
+  "#ubsg"
+ ]
+}
