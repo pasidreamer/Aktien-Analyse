@@ -1064,5 +1064,9 @@
   "system": "Schweizer System: eine Dividende pro Jahr, beschlossen an der Generalversammlung im April. UBS legt sie in US-Dollar fest (für 2025: 1.10 $, +22 %) und zahlt an der SIX in Franken, umgerechnet zum Kurs vom Tag vor dem Ex-Tag (2026: 0.857 CHF). Für 2026 stellt UBS eine Erhöhung im mittleren Zehnerprozentbereich zurück. Seit 2020 jedes Jahr erhöht (0.37 → 0.50 → 0.55 → 0.70 → 0.90 → 1.10 $).",
   "form": "Bar in Franken aufs Konto. Die Hälfte stammt aus Kapitaleinlagereserven: ohne Verrechnungssteuer und für Privatpersonen in der Regel einkommenssteuerfrei. Auf die andere Hälfte zieht die Bank 35 % Verrechnungssteuer ab, die du als Person mit Wohnsitz in der Schweiz mit der Steuererklärung zurückbekommst. Steigt der Franken gegenüber dem Dollar, bekommst du etwas weniger Franken.",
   "serie": "5 Erhöhungen in Folge seit 2020 (für 2020 halbiert)."
+ },
+ "HOOD": {
+  "zahlt": false,
+  "text": "Robinhood hat noch nie eine Dividende bezahlt. Die Firma kauft stattdessen eigene Aktien zurück: Programm über 1.5 Mrd. $ für rund drei Jahre, erneuert im März 2026."
  }
 }

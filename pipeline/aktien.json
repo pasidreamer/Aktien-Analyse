@@ -2664,5 +2664,46 @@
   "pe_typ": "KGV",
   "zahlen": "2027-02-03",
   "artifact": "UoJ5hFFKJLFrqh3NiZo3tP"
+ },
+ "HOOD": {
+  "symbol": "HOOD",
+  "name": "Robinhood Markets",
+  "tags": [
+   "Wachstum"
+  ],
+  "land": "USA",
+  "region": "USA",
+  "branche": "Online-Broker",
+  "status": "beobachten",
+  "waehrung": "USD",
+  "kurs": 75.31,
+  "datenstand": "2026-12-22",
+  "kauf": [
+   [
+    61,
+    66
+   ],
+   [
+    48,
+    55
+   ]
+  ],
+  "widerstand": [
+   [
+    90,
+    94
+   ],
+   [
+    111,
+    120
+   ]
+  ],
+  "trigger": 76,
+  "abbruch": 61,
+  "pe": 34.7,
+  "pe_avg": 38.7,
+  "pe_typ": "KGV",
+  "zahlen": "",
+  "artifact": "L8wgHmZNgp7i4qDYwEu8Wb"
  }
 }

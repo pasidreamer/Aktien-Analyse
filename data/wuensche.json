@@ -204,8 +204,9 @@
    "id": "chat-2026-12-22-HOOD",
    "text": "Robinhood Markets (HOOD)",
    "eingang": "2026-12-22T12:00Z",
-   "status": "offen",
-   "hinweis": "Von Pascal im Chat gewünscht. Robinhood Markets, Nasdaq HOOD, USD. Online-Broker (Aktien, Optionen, Krypto). Themen: Abhängigkeit von Krypto- und Optionshandel (schwankende Einnahmen), Zinseinnahmen auf Kundengeld bei sinkenden US-Zinsen, Robinhood Gold (Abo), Prognosemärkte, Expansion Europa/Bitstamp, Banking und Vermögensverwaltung, Aufnahme in den S&P 500, Kursrally und Bewertung (KGV, Kurs-Umsatz-Verhältnis), Insiderverkäufe, Free Cashflow und Aktienrückkäufe, Verwässerung durch Aktienvergütung. Keine Dividende prüfen. Kennzahlen: verwaltete Kundenvermögen, Nettoeinzahlungen, zahlende Gold-Abonnenten, Umsatz pro Kunde. Sell the News / Buy the Dip prüfen (ereignis-Feld), Marktstruktur mit Haltestellen."
+   "status": "fertig",
+   "hinweis": "Von Pascal im Chat gewünscht. Robinhood Markets, Nasdaq HOOD, USD. Online-Broker (Aktien, Optionen, Krypto). Themen: Abhängigkeit von Krypto- und Optionshandel (schwankende Einnahmen), Zinseinnahmen auf Kundengeld bei sinkenden US-Zinsen, Robinhood Gold (Abo), Prognosemärkte, Expansion Europa/Bitstamp, Banking und Vermögensverwaltung, Aufnahme in den S&P 500, Kursrally und Bewertung (KGV, Kurs-Umsatz-Verhältnis), Insiderverkäufe, Free Cashflow und Aktienrückkäufe, Verwässerung durch Aktienvergütung. Keine Dividende prüfen. Kennzahlen: verwaltete Kundenvermögen, Nettoeinzahlungen, zahlende Gold-Abonnenten, Umsatz pro Kunde. Sell the News / Buy the Dip prüfen (ereignis-Feld), Marktstruktur mit Haltestellen.",
+   "ticker": "HOOD"
   }
  ],
  "stand": "2026-11-11T01:22Z"

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17",
+ "stand": "2026-12-22",
  "aktien": [
   {
    "ticker": "APP",
@@ -24420,6 +24420,390 @@
    ],
    "cheatsheet": "analysen/UBSG.html",
    "claude": "https://claude.ai/artifact/UoJ5hFFKJLFrqh3NiZo3tP"
+  },
+  {
+   "ticker": "HOOD",
+   "symbol": "HOOD",
+   "name": "Robinhood Markets",
+   "tags": [
+    "Wachstum"
+   ],
+   "land": "USA",
+   "region": "USA",
+   "branche": "Online-Broker",
+   "status": "beobachten",
+   "waehrung": "USD",
+   "analyse": {
+    "datenstand": "2026-12-22",
+    "kurs": 75.31,
+    "q": 64,
+    "t": 44
+   },
+   "qualitaet": [
+    {
+     "k": "umsatz",
+     "name": "Umsatztrend",
+     "txt": "4 von 4 Quartalen über Vorjahr (+27, +15, +32, +12 %), aber ohne klare Beschleunigung",
+     "p": 12,
+     "max": 15,
+     "auto": false
+    },
+    {
+     "k": "wachstum",
+     "name": "Wachstumstempo",
+     "txt": "+20.9 % in 12 Monaten (5.08 Mrd. $), 2025 sogar +51.6 %",
+     "p": 10,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "marge",
+     "name": "Operative Marge",
+     "txt": "45.7 % (9 Pkt.). Trend 5 Jahre klar steigend, von −90 % auf +46 % (6 Pkt.)",
+     "p": 15,
+     "max": 15,
+     "auto": false
+    },
+    {
+     "k": "eps",
+     "name": "Gewinnwachstum (EPS)",
+     "txt": "2025 +31 %, aber aktuell schwach: Q3 GAAP −16 %, bereinigt −2 %. Stufe 0 bis 5 %",
+     "p": 2,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "fcf",
+     "name": "Free Cashflow",
+     "txt": "Heute positiv (3.01 Mrd. $), aber stark schwankend: 2021, 2022 und 2024 negativ",
+     "p": 6,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "roic",
+     "name": "ROIC",
+     "txt": "6.7 %: unter 10 % (2 Pkt.), fallend von 10.0 % im Jahr 2025 (−1)",
+     "p": 1,
+     "max": 15,
+     "auto": false
+    },
+    {
+     "k": "schulden",
+     "name": "Schulden",
+     "txt": "Netto-Cash 2.28 Mrd. $",
+     "p": 10,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "bewertung",
+     "name": "Bewertung vs. eigene Historie",
+     "txt": "KGV 34.7 gegen eigenen Schnitt 38.7, rund 10 % günstiger. Nur 2 Jahre Gewinn-Historie und knapp an der Grenze, darum etwas unter 10",
+     "p": 8,
+     "max": 15,
+     "auto": true
+    }
+   ],
+   "timing": [
+    {
+     "k": "trend_w",
+     "name": "Trend Woche (EMA 50/200)",
+     "txt": "Kurs über EMA 200 (65.6), unter EMA 50 (90.0), EMA 50 über 200 aber fallend: tiefer Rücksetzer im Aufwärtstrend",
+     "p": 12,
+     "max": 20,
+     "auto": true
+    },
+    {
+     "k": "trend_d",
+     "name": "Trend Tag (EMA 50/200)",
+     "txt": "Kurs unter beiden, EMA 50 unter 200 seit 12.11. Abstand zur EMA 50 klein, zur EMA 200 gross",
+     "p": 1,
+     "max": 10,
+     "auto": true
+    },
+    {
+     "k": "smc",
+     "name": "Struktur (SMC)",
+     "txt": "Bruch nach unten im November. Seither Range 61 bis 76 $ mit höherem Tief (62.90 $ am 16.12.), Ausbruch noch offen",
+     "p": 8,
+     "max": 20,
+     "auto": false
+    },
+    {
+     "k": "rsi",
+     "name": "RSI Tag/Woche",
+     "txt": "Bullische Divergenz auf beiden Zeitebenen (Woche 33 zu 37, Tag 22.8 zu 30.6), Tag heute 53",
+     "p": 12,
+     "max": 15,
+     "auto": true
+    },
+    {
+     "k": "ad",
+     "name": "A/D Tag/Woche",
+     "txt": "Tag positiv (höher bei gleichem Kurs), Woche fällt seit Monaten mit dem Kurs",
+     "p": 10,
+     "max": 20,
+     "auto": true
+    },
+    {
+     "k": "smart",
+     "name": "Smart Money",
+     "txt": "Start 3, gehäufte Insider-Verkäufe −3. Rückkauf unter 2 % des Börsenwerts pro Jahr",
+     "p": 0,
+     "max": 10,
+     "auto": false
+    },
+    {
+     "k": "saison",
+     "name": "Saisonalität",
+     "txt": "Januar bis März überwiegend negativ, Trefferquote unter 50 %, wenig Daten",
+     "p": 1,
+     "max": 5,
+     "auto": true
+    }
+   ],
+   "bewertung": {
+    "wert": 34.7,
+    "schnitt": 38.7,
+    "typ": "KGV"
+   },
+   "zonen": {
+    "kauf": [
+     [
+      61,
+      66
+     ],
+     [
+      48,
+      55
+     ]
+    ],
+    "widerstand": [
+     [
+      90,
+      94
+     ],
+     [
+      111,
+      120
+     ]
+    ],
+    "trigger": 76,
+    "abbruch": 61
+   },
+   "zahlen": "",
+   "dividende": "keine",
+   "div_info": {
+    "zahlt": false,
+    "text": "Robinhood hat noch nie eine Dividende bezahlt. Die Firma kauft stattdessen eigene Aktien zurück: Programm über 1.5 Mrd. $ für rund drei Jahre, erneuert im März 2026."
+   },
+   "chance": {
+    "ticker": "HOOD",
+    "stand": "2026-12-22",
+    "sorgen": [
+     "Der Kryptohandel bricht ein: Im Quartal bis September 2026 sank der Krypto-Umsatz um 55 % auf 120 Mio. $, im November 2026 lag das Krypto-Volumen 48 % unter dem Vorjahr.",
+     "Der Gewinn pro Aktie sinkt trotz Rekordumsatz: 0.51 $ im Quartal bis September, 16 % weniger als vor einem Jahr. Die Kosten stiegen um 16 %.",
+     "Tiefere US-Zinsen drücken die Zinseinnahmen (Q3: −9 %). Laut Firma kostet jede Senkung um 0.25 Prozentpunkte rund 1.5 % Umsatz.",
+     "Im November sanken die Kundenvermögen um 5 % auf 362.9 Mrd. $ und die Kredite an Kunden für Wertpapierkäufe (Margin) um 15 %. Die Handelslaune kühlt ab."
+    ],
+    "sorgen_art": "gemischt",
+    "sorgen_art_text": "Das Geschäft wächst weiter (Rekordumsatz, hohe Nettoeinzahlungen), aber der Rückgang bei Krypto und Zinsen ist echt und trifft den Gewinn direkt.",
+    "aufloeser": [
+     {
+      "was": "Kundendaten Dezember: Nettoeinzahlungen, Handelsvolumen, Krypto",
+      "wann": "Mitte Januar 2027"
+     },
+     {
+      "was": "Start Handel am Wochenende für ausgewählte Aktien und ETF",
+      "wann": "laut Berichten Januar 2027"
+     },
+     {
+      "was": "Quartalszahlen bis Dezember 2026 mit Kostenplan 2027",
+      "wann": "voraussichtlich Februar 2027"
+     },
+     {
+      "was": "Erholung am Kryptomarkt",
+      "wann": "offen"
+     }
+    ],
+    "schub_stufe": "mittel",
+    "schub_treiber": [
+     {
+      "titel": "Prognosemärkte",
+      "text": "Wetten auf Sport, Wahlen oder Zinsentscheide brachten im Quartal bis September 173 Mio. $ Umsatz, mehr als 6-mal so viel wie vor einem Jahr. Im November wurden 6.5 Mrd. Verträge gehandelt (+117 %). Das hat Krypto als drittgrössten Umsatzbringer schon überholt. Das Risiko: Regeln für solche Wetten können sich ändern.",
+      "wann": "2026 bis 2027"
+     },
+     {
+      "titel": "Robinhood Gold und Vermögen",
+      "text": "5.2 Mio. zahlende Gold-Kunden (+34 %), bei neuen Kunden rund 40 %. Dazu 15.7 Mrd. $ Nettoeinzahlungen im Quartal bis September. Mehr Vermögen bringt mehr Zins-, Abo- und Handelseinnahmen, auch ohne Krypto.",
+      "wann": "laufend"
+     },
+     {
+      "titel": "Neue Märkte und Handel rund um die Uhr",
+      "text": "Ausser der EU und Grossbritannien hat Robinhood eine Lizenz in Dubai und eine erste Zulassung in Singapur. Handel rund um die Uhr und am Wochenende soll mehr Umsatz pro Kunde bringen. Noch unbewiesen.",
+      "wann": "2027"
+     }
+    ],
+    "schub_beweis": "Achte in den Zahlen im Februar 2027 auf den Umsatz mit Ereignis-Verträgen, die Zahl der Gold-Kunden und vor allem darauf, ob der Gewinn pro Aktie wieder über dem Vorjahr liegt.",
+    "szenario": "Wenn Prognosemärkte und Gold weiter so wachsen und sich Krypto stabilisiert, wird Robinhood weniger abhängig von der Handelslaune, und der Gewinn kann wieder steigen. Dann wirkt das heutige KGV von rund 35 günstig. Das grösste Risiko: Eine längere Flaute an der Börse und bei Krypto. 2022 sank der Umsatz in so einer Phase um 25 %.",
+    "ereignis": {
+     "titel": "Kurs halbiert, Zahlen im Februar 2027",
+     "art": "offen",
+     "termine": [
+      {
+       "was": "Kundendaten Dezember",
+       "wann": "Mitte Januar 2027"
+      },
+      {
+       "was": "Quartalszahlen Q4 2026",
+       "wann": "voraussichtlich Februar 2027, noch nicht bestätigt"
+      }
+     ],
+     "text": "Die Aktie fiel vom Hoch im Oktober 2025 (153.86 $) um rund 60 % bis auf 61.26 $. Die Firma ist nicht kaputt: Umsatz und Kundengeld sind auf Rekord. Darum kann das ein Buy-the-Dip-Fall sein, also ein Rücksetzer bei einer intakten Firma. Dagegen spricht: Der Gewinn pro Aktie sinkt, und nach jeder der letzten vier Quartalszahlen fiel die Aktie. Vor den Zahlen im Februar sind Bewegungen von 10 % in beide Richtungen normal. Die Aktie schwankt rund 2.5-mal so stark wie der Markt.",
+     "vorgehen": [
+      {
+       "titel": "Abwarten auf Bestätigung",
+       "text": "Bis ein Tagesschluss über 76 $ und danach ein Wochenschluss über der Range den Boden bestätigt. Sicherer, aber teurer."
+      },
+      {
+       "titel": "Kauf an der Range-Unterkante",
+       "text": "Im Bereich 61 bis 66 $, mit klarer Regel: Schliesst eine Woche unter 61 $, ist die Idee falsch und du steigst aus. Nächste Haltestelle wäre dann 48 bis 55 $."
+      },
+      {
+       "titel": "In Tranchen",
+       "text": "Nicht alles vor den Zahlen im Februar. Zum Beispiel ein Teil an der Unterkante, der Rest erst nach den Zahlen, wenn der Gewinn wieder wächst."
+      }
+     ]
+    },
+    "quellen": [
+     {
+      "titel": "Robinhood Q3 2026 (SEC, 27.10.2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001783879/000178387926000164/q32026robinhoodexhibit991.htm"
+     },
+     {
+      "titel": "Robinhood Kundendaten November 2026 (10.12.2026)",
+      "url": "https://investors.robinhood.com/news-releases/news-release-details/robinhood-markets-inc-reports-november-2026-operating-data"
+     },
+     {
+      "titel": "TIKR: Robinhood 2026 im Minus, Handel am Wochenende im Januar (6.12.2026)",
+      "url": "https://www.tikr.com/blog/robinhood-is-down-39-in-2026-as-crypto-revenue-halves-weekend-trading-arrives-in-january"
+     },
+     {
+      "titel": "Trefis: Was über die nächsten sechs Monate entscheidet (30.11.2026)",
+      "url": "https://www.trefis.com/stock/hood/articles2/629638/what-will-decide-robinhood-stock-over-the-next-six-months/2026-11-30"
+     }
+    ]
+   },
+   "fazit": "Robinhood wächst weiter: Im Quartal bis September 2026 gab es einen Rekordumsatz von 1.42 Mrd. $ (+12 %), 15.7 Mrd. $ neue Kundengelder und 5.2 Mio. zahlende Gold-Kunden (+34 %). Die Marge ist mit 45.7 % sehr hoch, und die Firma hat mehr Bargeld als Schulden. Darum Qualität hellgrün (64). Aber der Gewinn pro Aktie sinkt (Q3: 0.51 $, −16 %), der Kryptohandel hat sich halbiert, und der Kapitalertrag (ROIC) ist mit 6.7 % schwach. Die Aktie fiel vom Hoch 153.86 $ (Oktober 2025) um rund 60 % auf 61.26 $ (25.11.2026) und steht heute bei 75.31 $. Timing orange (44): Seit Mitte November eine Range zwischen 61 und 76 $ mit einem höheren Tief am 16.12. Heute schliesst der Kurs genau an der Oberkante. Der Trigger bei 76 $ ist noch nicht ausgelöst. Insider verkaufen seit Februar laufend, gekauft hat keiner. Keine Anlageberatung.",
+   "about": "Robinhood ist ein Online-Broker aus den USA. Kunden handeln Aktien, Optionen (Wetten auf steigende oder fallende Kurse mit Hebel), Kryptowährungen und seit 2025 auch Ereignis-Verträge (Prognosemärkte: Wetten auf Sportresultate, Wahlen oder Zinsentscheide). Dazu kommen Sparkonten, Altersvorsorge-Konten, eine Kreditkarte und das Abo Robinhood Gold (höhere Zinsen auf Bargeld, günstigere Kredite). Über die Krypto-Börse Bitstamp ist Robinhood auch in Europa aktiv. Im Quartal bis September 2026 kamen 61 % des Umsatzes aus dem Handel (Transaktionen: Optionen 399 Mio. $, Prognosemärkte 173 Mio. $, Aktien 121 Mio. $, Krypto 120 Mio. $), 29 % aus Zinsen auf Kundengeld und Krediten (415 Mio. $) und 10 % aus Sonstigem (142 Mio. $, u. a. Gold-Abos). Ende November 2026 hatte Robinhood 28.8 Mio. Kunden mit Geld auf dem Konto und verwaltete 362.9 Mrd. $ Kundenvermögen.",
+   "kpis": [
+    {
+     "ampel": "g",
+     "name": "Umsatzwachstum",
+     "wert": "+20.9 %",
+     "text": "Letzte 12 Monate bis September 2026: 5.08 Mrd. $. Das Tempo sinkt aber: 2025 waren es +51.6 %, im Quartal bis September 2026 nur noch +12 %."
+    },
+    {
+     "ampel": "g",
+     "name": "Operative Marge",
+     "wert": "45.7 %",
+     "text": "Letzte 12 Monate. Von 100 $ Umsatz bleiben rund 46 $ Betriebsgewinn. Sehr hoch. 2023 war die Marge noch tief negativ (−28.7 %)."
+    },
+    {
+     "ampel": "w",
+     "name": "Gewinn pro Aktie (EPS)",
+     "wert": "2.17 $",
+     "text": "Letzte 12 Monate nach den offiziellen Regeln (GAAP). 2025: 2.05 $ (+31 %). Im Quartal bis September 2026 aber nur 0.51 $, 16 % weniger als vor einem Jahr. Ohne Sondereffekte 0.60 $ (−2 %)."
+    },
+    {
+     "ampel": "r",
+     "name": "ROIC",
+     "wert": "6.7 %",
+     "text": "Kapitalrendite: Auf 100 $ eingesetztes Kapital verdient Robinhood rund 7 $. Schwach und tiefer als 2025 (10.0 %). Bei einem Broker ist die Zahl verzerrt, weil viel Kundengeld in der Bilanz steht."
+    },
+    {
+     "ampel": "w",
+     "name": "Free Cashflow",
+     "wert": "3.01 Mrd. $",
+     "text": "Letzte 12 Monate. Bei einem Broker schwankt diese Zahl stark, weil Kundengeld und Kredite an Kunden mitzählen. In 3 der letzten 5 Jahre negativ (2021, 2022, 2024)."
+    },
+    {
+     "ampel": "g",
+     "name": "Nettocash",
+     "wert": "2.28 Mrd. $",
+     "text": "Robinhood hat 24.83 Mrd. $ Bargeld und 22.55 Mrd. $ Schulden. Die Schulden finanzieren vor allem die Kredite an Kunden. Netto bleibt ein Plus."
+    },
+    {
+     "ampel": "w",
+     "name": "KGV",
+     "wert": "34.7",
+     "text": "Kurs-Gewinn-Verhältnis: Du zahlst das 34.7-Fache des Jahresgewinns. Eigener Schnitt nur über 2 Jahre mit Gewinn: 38.7 (2024: 23.3, 2025: 54.0). Rund 10 % günstiger als üblich. Auf den erwarteten Gewinn: 27.4."
+    },
+    {
+     "ampel": "r",
+     "name": "Dividende",
+     "wert": "keine",
+     "text": "Robinhood zahlt keine Dividende. Die Firma kauft eigene Aktien zurück: Programm über 1.5 Mrd. $, erneuert im März 2026, für rund drei Jahre. Das sind etwa 0.7 % des Börsenwerts pro Jahr."
+    }
+   ],
+   "zonen_text": [
+    {
+     "art": "r",
+     "wert": "111 bis 120 $",
+     "text": "Widerstand: Hochs vom Juni, Juli und Oktober 2026 (112.50, 120.05 und 111.99 $)."
+    },
+    {
+     "art": "r",
+     "wert": "90 bis 94 $",
+     "text": "Widerstand: Tages-EMA 200 (90.93 $), Wochen-EMA 50 (89.95 $) und Hochs vom April und Mai 2026 (93.32 und 94.40 $)."
+    },
+    {
+     "art": "t",
+     "wert": "76 $",
+     "text": "Trigger: Tagesschluss über der Range-Oberkante (75.87 $ am 1.12.). Ein Wochenschluss darüber bestätigt den Ausbruch."
+    },
+    {
+     "art": "s",
+     "wert": "61 bis 66 $",
+     "text": "Kaufzone 1: Unterkante der Range: Tiefs vom 25.11. (61.26 $), 16.12. (62.90 $) und März 2026 (63.51 $), dazu die Wochen-EMA 200 (65.63 $)."
+    },
+    {
+     "art": "s",
+     "wert": "48 bis 55 $",
+     "text": "Kaufzone 2: Wochenschlüsse Ende April bis Anfang Mai 2025 (48.59 bis 54.65 $), von dort startete die grosse Rally 2025."
+    },
+    {
+     "art": "r",
+     "wert": "61 $",
+     "text": "Abbruch: Wochenschluss unter dem Tief vom 25.11. (61.26 $). Dann wäre die Range gescheitert, nächste Haltestelle 48 bis 55 $."
+    }
+   ],
+   "pro": [
+    "Rekordumsatz im Quartal bis September 2026: 1.42 Mrd. $ (+12 %). Das bereinigte Betriebsergebnis vor Abschreibungen (EBITDA) erreichte mit 808 Mio. $ ebenfalls einen Rekord, Marge 57 %.",
+    "Starke Nettoeinzahlungen: 15.7 Mrd. $ im Quartal bis September, 82.4 Mrd. $ in 12 Monaten bis November. Kunden bringen also laufend neues Geld.",
+    "Robinhood Gold wächst: 5.2 Mio. zahlende Kunden (+34 %). Bei neuen Kunden schliessen rund 40 % das Abo ab. Das sind wiederkehrende Einnahmen.",
+    "Prognosemärkte als neuer Motor: 173 Mio. $ Umsatz im Quartal bis September (mehr als 6-mal so viel wie vor einem Jahr), im November 6.5 Mrd. gehandelte Verträge (+117 %).",
+    "Netto mehr Bargeld als Schulden (2.28 Mrd. $), Kosten im Griff: Kostenrahmen 2026 am oberen Ende um 25 Mio. $ gesenkt.",
+    "Charttechnisch: Fehlausbruch unter das März-Tief, höheres Tief am 16.12., steigende Tages-A/D und bullische RSI-Divergenz."
+   ],
+   "contra": [
+    "Krypto bricht ein: Umsatz −55 % im Quartal bis September, Handelsvolumen im November −48 % gegenüber Vorjahr.",
+    "Der Gewinn pro Aktie sinkt (Q3: −16 %). Die Kosten stiegen um 16 %, die Vorsorge für Kreditausfälle von 26 auf 71 Mio. $.",
+    "Zinseinnahmen fallen (Q3: −9 %). Tiefere US-Zinsen drücken den Umsatz weiter.",
+    "Das Geschäft hängt an der Handelslaune der Kunden. In schwachen Börsenphasen sinken Umsatz und Gewinn schnell (2022: Umsatz −25 %).",
+    "Insider verkaufen laufend, keiner kauft. Der Chef hält dank Klasse-B-Aktien viel Stimmrecht.",
+    "Sehr schwankungsreich (Beta 2.57). Nach den letzten vier Quartalszahlen fiel die Aktie jedes Mal."
+   ],
+   "smart_money": [
+    "Robinhood selbst: Aktienrückkauf mit 1.5 Mrd. $ für rund drei Jahre (erneuert im März 2026). Im Quartal bis März 2026 kaufte Robinhood für 250 Mio. $ zurück (im Schnitt rund 81 $), im Quartal bis September nur noch für 25 Mio. $ (rund 105 $). Seit 2024 insgesamt 1.3 Mrd. $. Die Aktienzahl sank in 12 Monaten leicht um 0.4 % auf 900.5 Mio. Löhne in Aktien: 80 Mio. $ im Quartal bis September.",
+    "Insider-Verkäufe: Chef Vlad Tenev verkaufte 2026 dreimal nach einem festen Plan (10b5-1, beschlossen im September 2025): 375'000 Aktien im April (rund 70 $), 375'000 im Juli (rund 116 $) und 259'166 am 21.9. (32.5 Mio. $, rund 125.58 $). Mitgründer Baiju Bhatt verkaufte am 23.2. 65'694 Aktien zu 72.30 $ (4.7 Mio. $). Käufe von Insidern am Markt: keine gefunden. Tenev hält weiter rund 48 Mio. Aktien mit Stimmrecht-Vorteil (Klasse B).",
+    "Analysten: 34 Analysten, Kursziel im Schnitt 116.53 $ (StockAnalysis, 20.12.). Im Oktober lag es noch bei 134.90 $. Die Ziele werden also gesenkt.",
+    "Leerverkäufer: 40.8 Mio. Aktien leerverkauft, 5.2 % der handelbaren Aktien. Leerverkäufer wetten auf fallende Kurse.",
+    "Schwankung: Beta 2.57. Die Aktie bewegt sich im Schnitt rund 2.5-mal so stark wie der Gesamtmarkt."
+   ],
+   "cheatsheet": "analysen/HOOD.html",
+   "claude": "https://claude.ai/artifact/L8wgHmZNgp7i4qDYwEu8Wb"
   }
  ]
 }
