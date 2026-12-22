@@ -1,0 +1,45 @@
+{
+ "datum": "2026-12-22",
+ "ticker": "UBER",
+ "name": "Uber",
+ "thema": "Ampel-Check",
+ "stand": "21.12.2026",
+ "slides": [
+  {"typ": "hook", "kicker": "UBER · AMPEL-CHECK", "titel": "9 Tage im Minus: Fahren Robotaxis Uber davon?",
+   "text": "Vom 2. bis 15. Dezember fiel Uber neun Handelstage in Folge, so lange wie noch nie. Auslöser war eine Herabstufung von Wells Fargo wegen der Robotaxis von Waymo und Tesla.",
+   "kpis": [{"label": "KURS", "wert": "60.42 $"}, {"label": "UNTER DEM REKORD", "wert": "−39.6 %", "ton": "rot"}, {"label": "QUALITÄT", "wert": "85 / 100", "ton": "gruen"}]},
+  {"typ": "firma", "kicker": "WAS DIE FIRMA MACHT", "titel": "Die App für Fahrten und Essen",
+   "text": "Uber vermittelt Fahrten und liefert Essen und Einkäufe aus. Die Firma besitzt kaum eigene Autos und verdient an jeder Buchung über die App mit.",
+   "fakten": [{"label": "Sitz", "wert": "San Francisco, USA"}, {"label": "Nutzer pro Monat", "wert": "215 Mio."}, {"label": "Buchungen Q3", "wert": "59.8 Mrd. $"}]},
+  {"typ": "zahlen", "kicker": "WAS DIE ZAHLEN ZEIGEN", "titel": "Das Geschäft wächst weiter", "quelle": "Quelle: Uber, 3. Quartal 2026 (4.11.2026)",
+   "zeilen": [
+    {"k": "Bruttobuchungen", "sub": "Wert aller Fahrten und Bestellungen", "wert": "+20 %", "ton": "gruen"},
+    {"k": "Umsatz", "sub": "14.77 Mrd. $, Fahrdienst allein −2 %", "wert": "+10 %", "ton": "orange"},
+    {"k": "Betriebsgewinn", "sub": "1.45 Mrd. $ nach Buchhaltung", "wert": "+30 %", "ton": "gruen"},
+    {"k": "Freier Cashflow", "sub": "2.54 Mrd. $ im Quartal", "wert": "+14 %", "ton": "gruen"}],
+   "erklaerung": "Für das vierte Quartal erwartet Uber 18 bis 22 % mehr Buchungen. Die nächsten Zahlen folgen Anfang Februar."},
+  {"typ": "skala", "kicker": "AMPEL 1: QUALITÄT", "titel": "Heute stark, morgen offen", "name": "Qualität", "wert": 85,
+   "punkte": [
+    "Von 100 $ Umsatz blieben im Quartal 9.80 $ Betriebsgewinn, vor einem Jahr rund 8 $.",
+    "Uber kaufte im Quartal für 750 Mio. $ eigene Aktien zurück. Eine Dividende gibt es nicht.",
+    "Wells Fargo erwartet, dass Waymo und Tesla 2028 rund 13 % der US-Fahrten machen. Heute sind es 2 %."]},
+  {"typ": "skala", "kicker": "STRUKTUR IM WOCHENCHART", "titel": "Der Boden ist gebrochen", "name": "Timing", "wert": 24,
+   "punkte": [
+    "Seit dem Hoch von 101.99 $ im September 2025 fallen die Hochs und Tiefs.",
+    "In der Woche vom 7. Dezember schloss Uber unter dem Tief vom März 2025 bei 60.63 $. Damit brach die Struktur nach unten.",
+    "Am 15. Dezember schloss der Kurs bei 57.61 $, so tief wie seit Januar 2024 nicht mehr. Seither kam er auf 60.42 $ zurück."]},
+  {"typ": "marke", "kicker": "DIE ENTSCHEIDENDE MARKE", "titel": "Tiefster Schluss seit 2024",
+   "text": "Bei 59.83 $ schloss Uber die Woche vom 14. Dezember. Am Montag lag der Kurs 1.0 % darüber.",
+   "marke_label": "WOCHENSCHLUSS 14.12.", "marke": "59.83 $",
+   "szenarien": [
+    {"art": "bruch", "titel": "Bricht sie", "text": "Schliesst eine Woche darunter, geht der Abwärtstrend weiter. Erste Haltestelle ist das Tief vom Juli 2024 bei 54.84 $, die zweite das Tief vom November 2023 bei 50.72 $."},
+    {"art": "halten", "titel": "Hält sie", "text": "Dann war der Rutsch auf 57.61 $ vielleicht ein Fehlausbruch. Ein Wochenschluss über der alten Range bei 69.18 $ wäre für mich ein erstes Zeichen."}]},
+  {"typ": "fazit", "kicker": "MEIN FAZIT", "titel": "Starke Zahlen, grosse Angst",
+   "absaetze": [
+    "Ubers Geschäft wächst weiter um rund 20 %. Die Börse fürchtet, dass Robotaxi-Firmen ab 2028 einen Teil der Fahrten selbst vermitteln. Ob das stimmt, zeigt sich erst in den Zahlen der nächsten Jahre.",
+    "Im Chart ist die Struktur gebrochen und das Timing steht bei 24. Ich beobachte, ob der Wochenschluss von 59.83 $ hält und sich ein höheres Tief bildet."],
+   "frage": "Werden Robotaxis für Uber zur Gefahr oder zum Geschäft? Deine Meinung in die Kommentare."}
+ ],
+ "caption": "Uber fiel neun Handelstage in Folge und liegt 39.6 % unter dem Rekord. Auslöser war eine Herabstufung von Wells Fargo wegen der Robotaxis von Waymo und Tesla. Dabei wuchsen die Buchungen im dritten Quartal um 20 %. Im Chart entscheidet jetzt der Wochenschluss bei 59.83 $.",
+ "hashtags": ["#ubertechnologies", "#aktien", "#börse", "#ampelcheck", "#uber"]
+}
