@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-23",
+ "ticker": "V",
+ "name": "Visa",
+ "thema": "Ampel-Check",
+ "stand": "22.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "VISA · AMPEL-CHECK",
+   "titel": "11 Wochen Range: Knackt Visa jetzt den Rekord?",
+   "text": "Visa schloss am Dienstag bei 438.72 $, nur 0.8 % unter dem Rekord von 442.23 $ aus der ersten Novemberwoche. Seit Oktober pendelt die Aktie zwischen rund 402 $ und diesem Hoch.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "438.72 $"
+    },
+    {
+     "label": "UNTER DEM REKORD",
+     "wert": "−0.8 %",
+     "ton": "orange"
+    },
+    {
+     "label": "TIMING",
+     "wert": "73 / 100",
+     "ton": "gruen"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Das Netz hinter der Karte",
+   "text": "Visa betreibt das Netz, über das Banken und Händler Kartenzahlungen abwickeln. An jeder Zahlung verdient die Firma eine kleine Gebühr. Die Karten geben die Banken aus und tragen auch das Kreditrisiko.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "San Francisco, USA"
+    },
+    {
+     "label": "Umsatz 2026",
+     "wert": "45.9 Mrd. $"
+    },
+    {
+     "label": "Transaktionen 2026",
+     "wert": "281 Mrd."
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Rekordjahr mit Tempo",
+   "quelle": "Quelle: Visa, Q4-Zahlen vom 27.10.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "Juli bis September, 12.1 Mrd. $",
+     "wert": "+13 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn pro Aktie",
+     "sub": "bereinigt, 3.48 $",
+     "wert": "+17 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Transaktionen",
+     "sub": "74.2 Mrd. im Quartal",
+     "wert": "+10 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Rabatte an Banken",
+     "sub": "Client Incentives, 5.1 Mrd. $",
+     "wert": "+21 %",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Die Dividende stieg um 16 % auf 0.78 $ pro Quartal. Neue Zahlen folgen voraussichtlich Ende Januar."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Top-Geschäft, hoher Preis",
+   "name": "Qualität",
+   "wert": 77,
+   "punkte": [
+    "Von jedem Umsatzdollar bleiben bereinigt rund 67 Cent als Betriebsgewinn.",
+    "Im Geschäftsjahr 2026 kaufte Visa für 20.5 Mrd. $ eigene Aktien zurück.",
+    "Die Aktie kostet rund 33 bereinigte Jahresgewinne, im eigenen Schnitt etwa 29."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Oben in der Range",
+   "name": "Timing",
+   "wert": 73,
+   "punkte": [
+    "Seit dem Tief vom März bei 293.89 $ bildet Visa höhere Tiefs. Im Herbst brach der Kurs über den alten Rekord von 375.51 $.",
+    "Seit Oktober läuft eine Range bis 442.23 $. Am 27. Oktober und am 20. November hielt der Boden bei rund 402 $.",
+    "An steigenden Tagen wurde fast doppelt so viel gehandelt wie an fallenden. Das spricht eher für Käufer."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Der Boden der Range",
+   "text": "Bei 401.87 $ liegt der Boden der Range seit Oktober. Der Kurs steht 9.2 % darüber.",
+   "marke_label": "BODEN DER RANGE",
+   "marke": "401.87 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Ein Wochenschluss darunter spricht für Verkäufer. Erste Haltestelle ist der alte Rekord von 375.51 $ vom Juni 2025, die zweite die Range bei 336.02 bis 358.86 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann bleibt die Aufwärtsstruktur intakt. Ein Wochenschluss über 442.23 $ wäre für mich ein Zeichen für die Käufer."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Stark und schon teuer",
+   "absaetze": [
+    "Visa wächst zweistellig und gibt viel Geld an die Aktionäre zurück. Dafür kostet die Aktie mehr als im eigenen Schnitt.",
+    "Im Chart steht Visa oben in der Range. Ich beobachte, ob ein Wochenschluss über 442.23 $ gelingt oder der Kurs zum Boden bei 401.87 $ zurückläuft."
+   ],
+   "frage": "Bleibt Visa auch mit Stablecoins unverzichtbar? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Visa schliesst bei 438.72 $ und steht nur 0.8 % unter dem Rekord von 442.23 $. Seit Oktober pendelt die Aktie in einer Range zwischen 401.87 $ und diesem Hoch. Im letzten Quartal wuchs der Umsatz um 13 %, der bereinigte Gewinn pro Aktie um 17 %.",
+ "hashtags": [
+  "#visa",
+  "#aktien",
+  "#börse",
+  "#ampelcheck",
+  "#v"
+ ]
+}
