@@ -1,0 +1,92 @@
+{
+ "datum": "2026-12-24",
+ "ticker": "COST",
+ "name": "Costco",
+ "thema": "Ampel-Check",
+ "stand": "23.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "COSTCO · AMPEL-CHECK",
+   "titel": "6 % unter dem Rekord: Wie teuer ist Costco?",
+   "text": "Costco schloss am Mittwoch bei 1046.57 $, 6.0 % unter dem Rekordschluss von 1113.74 $ vom 16. November. Mitte Dezember fiel die Aktie trotz starker Quartalszahlen bis auf 1011.81 $.",
+   "kpis": [
+    {"label": "KURS", "wert": "1046.57 $"},
+    {"label": "UNTER DEM REKORD", "wert": "−6.0 %", "ton": "orange"},
+    {"label": "QUALITÄT", "wert": "78 / 100", "ton": "gruen"}
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Einkaufen nur mit Mitgliedschaft",
+   "text": "Costco betreibt grosse Lagerhallen, in denen nur Mitglieder einkaufen dürfen. Die Waren sind knapp kalkuliert, viel Gewinn kommt aus den Jahresbeiträgen. In den USA und Kanada verlängern 92.4 % der Mitglieder ihr Abo.",
+   "fakten": [
+    {"label": "Sitz", "wert": "Issaquah, USA"},
+    {"label": "Umsatz 2026", "wert": "303.2 Mrd. $"},
+    {"label": "Lagerhallen", "wert": "951"}
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Mehr Kunden, mehr Umsatz",
+   "quelle": "Quelle: Costco, Q1-Zahlen vom 10.12.2026",
+   "zeilen": [
+    {"k": "Umsatz", "sub": "12 Wochen bis 22.11., 75.77 Mrd. $", "wert": "+12.6 %", "ton": "gruen"},
+    {"k": "Vergleichbare Umsätze", "sub": "ohne Benzinpreis und Währung", "wert": "+7.7 %", "ton": "gruen"},
+    {"k": "Online-Umsatz", "sub": "digital ausgelöste Verkäufe", "wert": "+19.6 %", "ton": "gruen"},
+    {"k": "Gewinn pro Aktie", "sub": "5.66 $, davon 0.73 $ einmalig", "wert": "+25.8 %", "ton": "orange"}
+   ],
+   "erklaerung": "Ohne Einmaleffekte aus Steuern und Zöllen bleiben 4.93 $ pro Aktie. Dazu kam eine Sonderdividende von 30 $."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Treue Kunden, hoher Preis",
+   "name": "Qualität",
+   "wert": 78,
+   "punkte": [
+    "Im Geschäftsjahr 2026 stieg der Gewinn pro Aktie um 14 % auf 20.76 $.",
+    "Von 100 $ Umsatz bleiben nur rund 3 $ Gewinn. Dafür bringen die Mitgliederbeiträge 5.9 Mrd. $ im Jahr.",
+    "Die Aktie kostet rund 48 Jahresgewinne. Für einen Händler ist das sehr viel."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Mitten in der Range",
+   "name": "Timing",
+   "wert": 58,
+   "punkte": [
+    "Seit dem Tief vom Dezember 2025 bei 844.06 $ bildet Costco höhere Tiefs. Im November brach der Kurs über das Hoch vom Mai bei 1096 $.",
+    "Seit Oktober pendelt die Aktie auf Wochenbasis zwischen 989.11 $ und 1106.21 $. Der Kurs steht etwa in der Mitte.",
+    "An steigenden Tagen wurde etwas mehr gehandelt als an fallenden. Ein klares Bild gibt das noch nicht."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Der Boden der Range",
+   "text": "Bei 989.11 $ schloss Costco in der ersten Oktoberwoche. Dort liegt der Boden der Range, der Kurs steht 5.8 % darüber.",
+   "marke_label": "BODEN DER RANGE",
+   "marke": "989.11 $",
+   "szenarien": [
+    {"art": "bruch", "titel": "Bricht sie", "text": "Ein Wochenschluss darunter spricht für Verkäufer. Erste Haltestelle ist die Range vom Sommer 2024 bei 838 bis 886 $, die zweite das alte Hoch von 787.08 $ vom März 2024."},
+    {"art": "halten", "titel": "Hält sie", "text": "Dann bleibt die Aufwärtsstruktur intakt. Ein Wochenschluss über 1106.21 $ wäre für mich ein Zeichen für die Käufer."}
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starkes Geschäft, voller Preis",
+   "absaetze": [
+    "Costco gewinnt Kunden und wächst schneller als viele Händler. Ein Teil des Gewinnsprungs im letzten Quartal war aber einmalig, und die Aktie ist teuer.",
+    "Im Chart steht Costco mitten in der Range. Ich beobachte, ob der Boden bei 989.11 $ hält oder ein Wochenschluss über 1106.21 $ gelingt."
+   ],
+   "frage": "Würdest du für Costco 48 Jahresgewinne bezahlen? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Costco schliesst bei 1046.57 $ und liegt 6.0 % unter dem Rekordschluss vom November. Im letzten Quartal wuchs der Umsatz um 12.6 % auf 75.77 Mrd. $, ein Teil des Gewinnsprungs war aber einmalig. Im Chart pendelt die Aktie seit Oktober zwischen 989.11 $ und 1106.21 $.",
+ "hashtags": ["#costco", "#aktien", "#börse", "#ampelcheck", "#cost"]
+}
