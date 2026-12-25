@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-25",
+ "ticker": "SYK",
+ "name": "Stryker",
+ "thema": "Ampel-Check",
+ "stand": "24.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "STRYKER · AMPEL-CHECK",
+   "titel": "Minus 10.6 % seit November: Wackelt Stryker?",
+   "text": "Stryker schloss an Heiligabend bei 298.98 $. Am 27. November waren es noch 334.27 $. Eine neue Firmenmeldung dazu fand ich nicht, die Sorgen um Hüften, Knie und Lieferprobleme bleiben.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "298.98 $"
+    },
+    {
+     "label": "SEIT 27. NOVEMBER",
+     "wert": "−10.6 %",
+     "ton": "rot"
+    },
+    {
+     "label": "UNTER DEM JAHRESHOCH",
+     "wert": "−22.8 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Technik für den Operationssaal",
+   "text": "Stryker beliefert Spitäler. Die grössere Sparte liefert Geräte für Operationssaal, Notfall und Neurochirurgie. Die zweite stellt künstliche Knie und Hüften her, eingesetzt mit Hilfe des Mako-Roboters. Mit dem Kauf von Inari kamen Katheter gegen Blutgerinnsel dazu.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Michigan, USA"
+    },
+    {
+     "label": "Umsatz Q3",
+     "wert": "6.52 Mrd. $"
+    },
+    {
+     "label": "Dividende",
+     "wert": "0.88 $ pro Quartal"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Geräte stark, Gelenke schwach",
+   "quelle": "Quelle: Stryker, Q3-Zahlen vom 29.10.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "Juli bis September, 6.52 Mrd. $",
+     "wert": "+7.7 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Geräte und Neuro",
+     "sub": "organisch, 3.66 Mrd. $",
+     "wert": "+9.1 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Hüften",
+     "sub": "Umsatz mit Hüftimplantaten",
+     "wert": "−1.0 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Gewinn je Aktie",
+     "sub": "bereinigt, 3.52 $",
+     "wert": "+10.3 %",
+     "ton": "gruen"
+    }
+   ],
+   "erklaerung": "Organisch heisst ohne Zukäufe und Währungen. Ziel 2026: organisch 6.5 bis 7.0 % mehr Umsatz."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Solide und günstiger",
+   "name": "Qualität",
+   "wert": 71,
+   "punkte": [
+    "Von 100 $ Umsatz bleiben bereinigt 26.2 $ als Betriebsgewinn. Vor einem Jahr waren es 25.6 $.",
+    "Die Dividende steigt jedes Jahr. Im dritten Quartal kaufte Stryker zudem für 1 Mrd. $ eigene Aktien zurück.",
+    "Gemessen am Jahresziel kostet die Aktie rund 20 Jahresgewinne, Ende November über 22."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Range mit Druck nach unten",
+   "name": "Timing",
+   "wert": 41,
+   "punkte": [
+    "Seit dem Rekord von 406 $ im Januar 2025 bildet Stryker tiefere Hochs. Das letzte lag Anfang November bei 349 $.",
+    "Seit Oktober pendeln die Wochenschlüsse zwischen 290.35 $ und 334.27 $. Ein kurzer Ausbruch nach oben im November hielt nicht.",
+    "An fallenden Tagen wurde etwas mehr gehandelt. Das spricht eher für Verkäufer."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Der Boden der Range",
+   "text": "Bei 290.35 $ schloss Stryker am 18. Dezember, so tief wie seit Mitte Oktober nicht mehr. Der Kurs steht 3.0 % darüber.",
+   "marke_label": "BODEN DER RANGE",
+   "marke": "290.35 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Ein Wochenschluss darunter verlässt die Range. Haltestellen sind die Range vom September bei 272 bis 277 $ und das Jahrestief von 269.75 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann bleibt Stryker in der Range. Ein Wochenschluss über 334.27 $ wäre für mich ein Zeichen für die Käufer."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Gutes Geschäft, schwacher Chart",
+   "absaetze": [
+    "Stryker wächst weiter, vor allem mit Geräten für Spitäler. Schwach laufen Hüften und Knie, dazu kommen Lieferprobleme bei Inari.",
+    "Ich beobachte, ob 290.35 $ bis zu den Zahlen Ende Januar hält."
+   ],
+   "frage": "Stryker für 20 Jahresgewinne: Chance oder Falle? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Stryker hat seit Ende November 10.6 % verloren und liegt 22.8 % unter dem Jahreshoch. Im dritten Quartal wuchs der Umsatz um 7.7 %, mit Hüftimplantaten setzte die Firma aber 1.0 % weniger um. Im Chart entscheidet jetzt der Boden der Range bei 290.35 $.",
+ "hashtags": [
+  "#stryker",
+  "#aktien",
+  "#börse",
+  "#ampelcheck",
+  "#syk"
+ ]
+}
