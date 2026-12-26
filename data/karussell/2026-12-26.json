@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-26",
+ "ticker": "DRO",
+ "name": "DroneShield",
+ "thema": "Wochenrückblick",
+ "stand": "24.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "DRONESHIELD · WOCHENRÜCKBLICK",
+   "titel": "Plus 9.3 % in einer Woche: Dreht DroneShield?",
+   "text": "DroneShield schloss am Donnerstag bei 1.535 AUD. Seit dem Tief im November liegt die Aktie 52 % höher, unter dem Jahreshoch vom Januar aber immer noch 68 % tiefer.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "1.535 AUD"
+    },
+    {
+     "label": "DIESE WOCHE",
+     "wert": "+9.3 %",
+     "ton": "gruen"
+    },
+    {
+     "label": "SEIT JAHRESHOCH",
+     "wert": "−68.1 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Abwehr gegen feindliche Drohnen",
+   "text": "DroneShield baut Geräte, die Drohnen erkennen und mit Funkstörung zur Landung oder Umkehr zwingen. Dazu kommt Software im Abo. Die meisten Kunden sind Armeen, vor allem in Europa.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Sydney, Australien"
+    },
+    {
+     "label": "Chef seit April 2026",
+     "wert": "Angus Bean"
+    },
+    {
+     "label": "Umsatz mit Armeen",
+     "wert": "85 %"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE WOCHE BEWEGTE",
+   "titel": "Viel Plus ohne neuen Auftrag",
+   "quelle": "Quelle: DroneShield Halbjahresbericht 2026, Präsentation 3.12.2026",
+   "zeilen": [
+    {
+     "k": "Woche",
+     "sub": "von 1.405 auf 1.535 AUD",
+     "wert": "+9.3 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Umsatz H1 2026",
+     "sub": "125.8 Mio. AUD",
+     "wert": "+74 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Verlust H1 2026",
+     "sub": "32.2 Mio. AUD, im Verhältnis zum Umsatz",
+     "wert": "−26 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Feste Aufträge 2027",
+     "sub": "in AUD, Stand 27.11.2026",
+     "wert": "37 Mio.",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Einen neuen Auftrag meldete DroneShield diese Woche keinen. Am Montag gab es nur ein neues Zubehör für Drohnen-Detektoren."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Wachstum mit Verlusten",
+   "name": "Qualität",
+   "wert": 39,
+   "punkte": [
+    "Umsatz im 1. Halbjahr 2026: +74 %. Für das ganze Jahr erwartet die Firma 250 bis 270 Mio. AUD.",
+    "Verlust im Halbjahr: 32.2 Mio. AUD. Die Kasse sank auf 180 Mio. AUD, Schulden gibt es keine.",
+    "Die Aufsicht ASIC prüft Meldungen und Aktienverkäufe vom November 2025."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Ausbruch im Abwärtstrend",
+   "name": "Timing",
+   "wert": 41,
+   "punkte": [
+    "Tiefere Hochs seit Januar: 4.81, 3.56 und 2.28 AUD. Der grosse Trend zeigt nach unten.",
+    "Nach dem Tief von 1.01 AUD Ende November kam am 8. Dezember ein höheres Tief bei 1.25 AUD.",
+    "Diese Woche ging der Kurs über das alte Hoch von 1.50 AUD aus dem Jahr 2024."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Hoch von 2024",
+   "text": "Bei 1.50 AUD drehte die Aktie im September 2024 nach unten. Jetzt soll die Marke als Boden halten.",
+   "marke_label": "HOCH 2024",
+   "marke": "1.50 AUD",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Dann war es ein Fehlsignal. Haltestellen: 1.41 AUD, danach die Range von 1.18 bis 1.32 AUD aus 2024."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann wird ein Boden wahrscheinlicher. Widerstand: die Range von 1.61 bis 1.75 AUD aus dem Spätsommer 2026."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Spannend, aber sehr riskant",
+   "absaetze": [
+    "Drohnenabwehr ist gefragt, und der Umsatz wächst. Solange DroneShield Verluste schreibt und die ASIC-Untersuchung läuft, bleibt die Aktie für mich eine Wette.",
+    "Der Sprung über 1.50 AUD ist ein erstes gutes Zeichen. Wichtiger sind für mich die Jahreszahlen am 23. Februar 2027. Bis dahin beobachte ich."
+   ],
+   "frage": "Ist DroneShield für dich eine Chance oder zu heiss? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "DroneShield steigt in einer Woche um 9.3 % auf 1.535 AUD, ohne neuen Auftrag. Im 1. Halbjahr 2026 wuchs der Umsatz um 74 %, die Firma machte aber 32.2 Mio. AUD Verlust. Im Chart entscheidet jetzt das alte Hoch von 1.50 AUD aus dem Jahr 2024.",
+ "hashtags": [
+  "#droneshield",
+  "#aktien",
+  "#börse",
+  "#wochenrückblick",
+  "#dro"
+ ]
+}
