@@ -1,7 +1,7 @@
 {
-"stand": "2026-12-19",
+"stand": "2026-12-26",
 "stufe": 2,
-"anzahl": 2182,
+"anzahl": 1815,
 "aktien": [
 {
 "symbol": "0001.HK",
@@ -494,16 +494,6 @@
 ]
 },
 {
-"symbol": "1332.T",
-"name": "Nissui Corporation",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
 "symbol": "1378.HK",
 "name": "China Hongqiao Group",
 "sektor_quelle": null,
@@ -524,66 +514,6 @@
 ]
 },
 {
-"symbol": "1605.T",
-"name": "Inpex Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "1721.T",
-"name": "Comsys Holdings Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "1801.T",
-"name": "Taisei Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "1802.T",
-"name": "Obayashi Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "1803.T",
-"name": "Shimizu Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "1808.T",
-"name": "Haseko Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
 "symbol": "1810.HK",
 "name": "Xiaomi",
 "sektor_quelle": null,
@@ -591,16 +521,6 @@
 "land": "Hongkong/China",
 "indizes": [
 "Hang Seng"
-]
-},
-{
-"symbol": "1812.T",
-"name": "Kajima Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
 ]
 },
 {
@@ -614,16 +534,6 @@
 ]
 },
 {
-"symbol": "1925.T",
-"name": "Daiwa House Industry Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
 "symbol": "1928.HK",
 "name": "Sands China",
 "sektor_quelle": null,
@@ -631,16 +541,6 @@
 "land": "Hongkong/China",
 "indizes": [
 "Hang Seng"
-]
-},
-{
-"symbol": "1928.T",
-"name": "Sekisui House, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
 ]
 },
 {
@@ -654,16 +554,6 @@
 ]
 },
 {
-"symbol": "1963.T",
-"name": "JGC Corporation",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
 "symbol": "1997.HK",
 "name": "Wharf Real Estate Investment Company Limited",
 "sektor_quelle": null,
@@ -671,16 +561,6 @@
 "land": "Hongkong/China",
 "indizes": [
 "Hang Seng"
-]
-},
-{
-"symbol": "2002.T",
-"name": "Nisshin Seifun Group Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
 ]
 },
 {
@@ -721,26 +601,6 @@
 "land": "Hongkong/China",
 "indizes": [
 "Hang Seng"
-]
-},
-{
-"symbol": "2269.T",
-"name": "Meiji Holdings Company, Limited",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "2282.T",
-"name": "NH Foods Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
 ]
 },
 {
@@ -814,56 +674,6 @@
 ]
 },
 {
-"symbol": "2413.T",
-"name": "M3 Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "2432.T",
-"name": "Dena Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "2501.T",
-"name": "Sapporo Holdings Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "2502.T",
-"name": "Asahi Group Holdings, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "2503.T",
-"name": "Kirin Holdings Co, Ltd",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
 "symbol": "2618.HK",
 "name": "JD Logistics",
 "sektor_quelle": null,
@@ -894,56 +704,6 @@
 ]
 },
 {
-"symbol": "2768.T",
-"name": "Sojitz Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "2801.T",
-"name": "Kikkoman Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "2802.T",
-"name": "Ajinomoto Co., Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "285A.T",
-"name": "Kioxia Holdings Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "2871.T",
-"name": "Nichirei Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
 "symbol": "2899.HK",
 "name": "Zijin Mining",
 "sektor_quelle": null,
@@ -954,116 +714,6 @@
 ]
 },
 {
-"symbol": "2914.T",
-"name": "Japan Tobacco Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "3086.T",
-"name": "J. Front Retailing Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "3092.T",
-"name": "ZOZO Co., Ltd",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "3099.T",
-"name": "Isetan Mitsukoshi Holdings Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "3289.T",
-"name": "Tokyu Land Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "3382.T",
-"name": "Seven &amp; I Holdings Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "3401.T",
-"name": "Teijin Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "3402.T",
-"name": "Toray Industries, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "3405.T",
-"name": "Kuraray Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "3407.T",
-"name": "Asahi Kasei Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "3436.T",
-"name": "SUMCO Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
 "symbol": "360.AX",
 "name": "Life360",
 "sektor_quelle": "Information Technology",
@@ -1071,16 +721,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "3659.T",
-"name": "Nexon Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
 ]
 },
 {
@@ -1101,26 +741,6 @@
 "land": "Hongkong/China",
 "indizes": [
 "Hang Seng"
-]
-},
-{
-"symbol": "3697.T",
-"name": "SHIFT Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "3861.T",
-"name": "Oji Holdings Corporation",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
 ]
 },
 {
@@ -1154,326 +774,6 @@
 ]
 },
 {
-"symbol": "4004.T",
-"name": "Resonac Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4005.T",
-"name": "Sumitomo Chemical Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4021.T",
-"name": "Nissan Chemical Industries, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4042.T",
-"name": "Tosoh Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4043.T",
-"name": "Tokuyama Corporation",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4061.T",
-"name": "Denka Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4063.T",
-"name": "Shin-Etsu Chemical Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4151.T",
-"name": "Kyowa Hakko Kirin Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4183.T",
-"name": "Mitsui Chemicals, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4188.T",
-"name": "Mitsubishi Chemical Holdings Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4208.T",
-"name": "Ube Industries, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4307.T",
-"name": "Nomura Research Institute Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4324.T",
-"name": "Dentsu Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4385.T",
-"name": "Mercari Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4452.T",
-"name": "Kao Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4502.T",
-"name": "Takeda Pharmaceutical Company Limited",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4503.T",
-"name": "Astellas Pharma Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4506.T",
-"name": "Sumitomo Dainippon Pharma Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4507.T",
-"name": "Shionogi &amp; Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4519.T",
-"name": "Chugai Pharmaceutical Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4523.T",
-"name": "Eisai Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4543.T",
-"name": "Terumo Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4568.T",
-"name": "Daiichi Sankyo Company, Limited",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4578.T",
-"name": "Otsuka Holdings Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4661.T",
-"name": "Oriental Land Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4689.T",
-"name": "LY Corporation",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4704.T",
-"name": "Trend Micro Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4751.T",
-"name": "CyberAgent Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4755.T",
-"name": "Rakuten Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4901.T",
-"name": "Fujifilm Holdings Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4902.T",
-"name": "Konica Minolta Holdings, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "4911.T",
-"name": "Shiseido Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
 "symbol": "4DX.AX",
 "name": "4DMedical",
 "sektor_quelle": "Healthcare",
@@ -1481,476 +781,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "5019.T",
-"name": "Idemitsu Kosan Co., Ltd",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5020.T",
-"name": "Eneos Holdings",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5101.T",
-"name": "The Yokohama Rubber Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5108.T",
-"name": "Bridgestone Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5201.T",
-"name": "AGC Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5214.T",
-"name": "Nippon Electric Glass Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5233.T",
-"name": "Taiheiyo Cement Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5301.T",
-"name": "Tokai Carbon Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5332.T",
-"name": "Toto Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5333.T",
-"name": "NGK Insulators, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5401.T",
-"name": "Nippon Steel Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5406.T",
-"name": "Kobe Steel, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5411.T",
-"name": "JFE Holdings, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "543A.T",
-"name": "Archion Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5631.T",
-"name": "The Japan Steel Works, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5706.T",
-"name": "Mitsui Mining &amp; Smelting Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5711.T",
-"name": "Mitsubishi Materials Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5713.T",
-"name": "Sumitomo Metal Mining Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5714.T",
-"name": "Dowa Holdings Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5801.T",
-"name": "The Furukawa Electric Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5802.T",
-"name": "Sumitomo Electric Industries, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5803.T",
-"name": "Fujikura Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5831.T",
-"name": "Shizuoka Financial Group",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "5E2.SI",
-"name": "Seatrium Limited",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
-"symbol": "6098.T",
-"name": "Recruit Holdings Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6103.T",
-"name": "Okuma Holdings, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6113.T",
-"name": "Amada Co. Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6146.T",
-"name": "Disco Corporation Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6178.T",
-"name": "Japan Post Holdings Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6273.T",
-"name": "SMC Corporation",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6301.T",
-"name": "Komatsu Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6302.T",
-"name": "Sumitomo Heavy Industries, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6305.T",
-"name": "Hitachi Construction Machinery Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6326.T",
-"name": "Kubota Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6361.T",
-"name": "Ebara Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6367.T",
-"name": "Daikin Industries, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6471.T",
-"name": "NSK Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6472.T",
-"name": "NTN Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6473.T",
-"name": "JTEKT Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6479.T",
-"name": "MinebeaMitsumi, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6501.T",
-"name": "Hitachi, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6503.T",
-"name": "Mitsubishi Electric Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6504.T",
-"name": "Fuji Electric Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6506.T",
-"name": "Yaskawa Electric Corporation, Limited",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6526.T",
-"name": "Socionext Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6532.T",
-"name": "Baycurrent Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6594.T",
-"name": "Nidec",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
 ]
 },
 {
@@ -1964,16 +794,6 @@
 ]
 },
 {
-"symbol": "6645.T",
-"name": "Omron Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
 "symbol": "6690.HK",
 "name": "Haier",
 "sektor_quelle": null,
@@ -1981,127 +801,6 @@
 "land": "Hongkong/China",
 "indizes": [
 "Hang Seng"
-]
-},
-{
-"symbol": "6701.T",
-"name": "NEC Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6702.T",
-"name": "Fujitsu Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6723.T",
-"name": "Renesas Electronics",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6724.T",
-"name": "Seiko Epson Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6752.T",
-"name": "Panasonic Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6753.T",
-"name": "Sharp Corporation",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6758.T",
-"name": "Sony Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6762.T",
-"name": "TDK Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6770.T",
-"name": "Alps Alpine Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6841.T",
-"name": "Yokogawa Electric Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6857.T",
-"name": "r 2026[update], the company with the largest influence on the index is Advantest",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225",
-"Nikkei 225"
-]
-},
-{
-"symbol": "6861.T",
-"name": "Keyence Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
 ]
 },
 {
@@ -2115,676 +814,6 @@
 ]
 },
 {
-"symbol": "6902.T",
-"name": "Denso Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6920.T",
-"name": "Lasertec",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6954.T",
-"name": "FANUC Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6963.T",
-"name": "Rohm Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6971.T",
-"name": "Kyocera Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6976.T",
-"name": "Taiyo Yuden Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6981.T",
-"name": "Murata Manufacturing Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "6988.T",
-"name": "Nitto Denko",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7004.T",
-"name": "Kanadevia Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7011.T",
-"name": "Mitsubishi Heavy Industries, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7012.T",
-"name": "Kawasaki Heavy Industries, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7013.T",
-"name": "IHI Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7186.T",
-"name": "Yokohama Financial Group",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7201.T",
-"name": "Nissan Motor Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7202.T",
-"name": "Isuzu Motors Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7203.T",
-"name": "Toyota Motor Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7211.T",
-"name": "Mitsubishi Motors Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7261.T",
-"name": "Mazda Motor Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7267.T",
-"name": "Honda Motor Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7269.T",
-"name": "Suzuki Motor Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7270.T",
-"name": "Subaru Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7272.T",
-"name": "Yamaha Motor Company, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7453.T",
-"name": "Muji Co., Ltd",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7532.T",
-"name": "Pan Pacific International Holdings Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7731.T",
-"name": "Nikon Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7733.T",
-"name": "Olympus Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7735.T",
-"name": "SCREEN Holdings",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7741.T",
-"name": "Hoya Corporation",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7751.T",
-"name": "Canon Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7752.T",
-"name": "Ricoh Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7832.T",
-"name": "Bandai Namco Holdings, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7911.T",
-"name": "Toppan Printing Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7912.T",
-"name": "Dai Nippon Printing Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7951.T",
-"name": "Yamaha Corporation",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "7974.T",
-"name": "Nintendo Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8001.T",
-"name": "Itochu Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8002.T",
-"name": "Marubeni Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8015.T",
-"name": "Toyota Tsusho Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8031.T",
-"name": "Mitsui &amp; Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8035.T",
-"name": "Tokyo Electron Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8053.T",
-"name": "Sumitomo Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8058.T",
-"name": "Mitsubishi Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8233.T",
-"name": "Takashimaya Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8252.T",
-"name": "Marui Group Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8253.T",
-"name": "Credit Saison Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8267.T",
-"name": "Aeon Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8304.T",
-"name": "Aozora Bank, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8306.T",
-"name": "Mitsubishi UFJ Financial Group, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8308.T",
-"name": "Resona Holdings, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8309.T",
-"name": "Sumitomo Mitsui Trust Holdings, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8316.T",
-"name": "Sumitomo Mitsui Financial Group, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8331.T",
-"name": "The Chiba Bank, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8354.T",
-"name": "Fukuoka Financial Group, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8411.T",
-"name": "Mizuho Financial Group, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8591.T",
-"name": "Orix Co.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8601.T",
-"name": "Daiwa Securities Group Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8604.T",
-"name": "Nomura Holdings, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8630.T",
-"name": "Sompo Holdings, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8697.T",
-"name": "Japan Exchange Group Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8725.T",
-"name": "MS&amp;AD Insurance Group, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8750.T",
-"name": "Dai-ichi Life Insurance Company, Limited",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8766.T",
-"name": "Tokio Marine Holdings, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8795.T",
-"name": "T&amp;D Holdings, Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8801.T",
-"name": "Mitsui Fudosan Co., Ltd",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8802.T",
-"name": "Mitsubishi Estate Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8804.T",
-"name": "Tokyo Tatemono Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "8830.T",
-"name": "Sumitomo Realty &amp; Development Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
 "symbol": "8TRA.DE",
 "name": "Traton",
 "sektor_quelle": "nan",
@@ -2792,246 +821,6 @@
 "land": "Deutschland",
 "indizes": [
 "MDAX"
-]
-},
-{
-"symbol": "9001.T",
-"name": "Tobu Railway Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9005.T",
-"name": "Tokyu Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9007.T",
-"name": "Odakyu Electric Railway Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9008.T",
-"name": "Keio Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9009.T",
-"name": "Keisei Electric Railway Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9020.T",
-"name": "East Japan Railway Company",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9021.T",
-"name": "West Japan Railway Company",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9022.T",
-"name": "Central Japan Railway Company",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9064.T",
-"name": "Yamato Holdings Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9101.T",
-"name": "Nippon Yusen K.K.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9104.T",
-"name": "Mitsui O.S.K. Lines, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9107.T",
-"name": "Kawasaki Kisen Kaisha, Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9147.T",
-"name": "Nippon Express Holdings Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9201.T",
-"name": "Japan Airlines Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9202.T",
-"name": "ANA Holdings Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9432.T",
-"name": "Nippon Telegraph &amp; Telephone Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9433.T",
-"name": "KDDI Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9434.T",
-"name": "SoftBank Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9501.T",
-"name": "Tokyo Electric Power Company Holdings, Incorporated",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9502.T",
-"name": "Chubu Electric Power Co., Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9503.T",
-"name": "The Kansai Electric Power Co., Inc.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9531.T",
-"name": "Tokyo Gas Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9532.T",
-"name": "Osaka Gas Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9602.T",
-"name": "Toho Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
 ]
 },
 {
@@ -3055,36 +844,6 @@
 ]
 },
 {
-"symbol": "9735.T",
-"name": "Secom Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9766.T",
-"name": "Konami Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9843.T",
-"name": "Nitori Holdings Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
 "symbol": "9888.HK",
 "name": "Baidu",
 "sektor_quelle": null,
@@ -3102,26 +861,6 @@
 "land": "Hongkong/China",
 "indizes": [
 "Hang Seng"
-]
-},
-{
-"symbol": "9983.T",
-"name": "Fast Retailing Co., Ltd.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
-]
-},
-{
-"symbol": "9984.T",
-"name": "SoftBank Group Corp.",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Japan",
-"indizes": [
-"Nikkei 225"
 ]
 },
 {
@@ -3155,16 +894,6 @@
 ]
 },
 {
-"symbol": "9CI.SI",
-"name": "CapitaLand Investment",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
 "symbol": "A",
 "name": "Agilent Technologies",
 "sektor_quelle": "Health Care",
@@ -3172,26 +901,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "A17U.SI",
-"name": "CapitaLand Ascendas REIT",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
-"symbol": "A2A.MI",
-"name": "A2A",
-"sektor_quelle": "Utilities",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -3215,16 +924,6 @@
 ]
 },
 {
-"symbol": "AAF.L",
-"name": "Airtel Africa",
-"sektor_quelle": "Telecommunications Service Providers",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "AAI.AX",
 "name": "Alcoa",
 "sektor_quelle": "Materials",
@@ -3242,16 +941,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "AAL.L",
-"name": "Anglo American plc",
-"sektor_quelle": "Industrial Metals and Mining",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -3315,33 +1004,13 @@
 ]
 },
 {
-"symbol": "ABDN.L",
-"name": "Aberdeen Group",
-"sektor_quelle": "Investment Banking and Brokerage Services",
+"symbol": "ABN.AS",
+"name": "ABN AMRO",
+"sektor_quelle": "Financials",
 "region": "Europa",
-"land": "Grossbritannien",
+"land": "Niederlande",
 "indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "ABF.L",
-"name": "Associated British Foods",
-"sektor_quelle": "Food Producers",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "ABI.BR",
-"name": "AB InBev",
-"sektor_quelle": "Consumer Staples",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
+"AEX"
 ]
 },
 {
@@ -3415,16 +1084,6 @@
 ]
 },
 {
-"symbol": "ACKB.BR",
-"name": "Ackermans & van Haaren",
-"sektor_quelle": "Industrials",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
-]
-},
-{
 "symbol": "ACM",
 "name": "AECOM",
 "sektor_quelle": "Industrials",
@@ -3462,6 +1121,16 @@
 "land": "Spanien",
 "indizes": [
 "IBEX 35"
+]
+},
+{
+"symbol": "AD.AS",
+"name": "Ahold Delhaize",
+"sektor_quelle": "Consumer Staples",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
 ]
 },
 {
@@ -3515,16 +1184,6 @@
 ]
 },
 {
-"symbol": "ADM.L",
-"name": "Admiral Group",
-"sektor_quelle": "Non-life Insurance",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "ADP",
 "name": "Automatic Data Processing",
 "sektor_quelle": "Industrials",
@@ -3555,13 +1214,13 @@
 ]
 },
 {
-"symbol": "AED.BR",
-"name": "Aedifica",
-"sektor_quelle": "Real Estate",
+"symbol": "ADYEN.AS",
+"name": "Adyen",
+"sektor_quelle": "Industrials",
 "region": "Europa",
-"land": "Belgien",
+"land": "Niederlande",
 "indizes": [
-"BEL 20"
+"AEX"
 ]
 },
 {
@@ -3685,6 +1344,16 @@
 ]
 },
 {
+"symbol": "AGN.AS",
+"name": "Aegon",
+"sektor_quelle": "Financials",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
+]
+},
+{
 "symbol": "AGNC",
 "name": "AGNC Investment",
 "sektor_quelle": "Financials",
@@ -3692,16 +1361,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "AGS.BR",
-"name": "Ageas",
-"sektor_quelle": "Financials",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
 ]
 },
 {
@@ -3816,16 +1475,6 @@
 ]
 },
 {
-"symbol": "AJBU.SI",
-"name": "Keppel DC Reit",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
 "symbol": "AJG",
 "name": "Arthur J. Gallagher & Co.",
 "sektor_quelle": "Financials",
@@ -3843,6 +1492,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "AKZA.AS",
+"name": "AkzoNobel",
+"sektor_quelle": "Basic Materials",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
 ]
 },
 {
@@ -3996,6 +1655,16 @@
 ]
 },
 {
+"symbol": "ALSYDB.CO",
+"name": "AL Sydbank",
+"sektor_quelle": "Banks",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
+]
+},
+{
 "symbol": "ALV",
 "name": "Autoliv",
 "sektor_quelle": "Consumer Discretionary",
@@ -4013,16 +1682,6 @@
 "land": "Deutschland",
 "indizes": [
 "DAX"
-]
-},
-{
-"symbol": "ALW.L",
-"name": "Alliance Witan",
-"sektor_quelle": "Closed End Investments",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -4056,6 +1715,16 @@
 ]
 },
 {
+"symbol": "AMBU.CO",
+"name": "Ambu",
+"sektor_quelle": "Health Care",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
+]
+},
+{
 "symbol": "AMC.AX",
 "name": "Amcor",
 "sektor_quelle": "Materials",
@@ -4063,16 +1732,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "AMC.L",
-"name": "Airtel Mobile Commerce",
-"sektor_quelle": "Investment Banking and Brokerage Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -4163,16 +1822,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "AMP.MI",
-"name": "Amplifon",
-"sektor_quelle": "Health Care",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -4286,16 +1935,6 @@
 ]
 },
 {
-"symbol": "ANTO.L",
-"name": "Antofagasta plc",
-"sektor_quelle": "Industrial Metals and Mining",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "ANZ.AX",
 "name": "Australia & New Zealand Banking Group",
 "sektor_quelle": "Financials",
@@ -4353,16 +1992,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "APAM.BR",
-"name": "Aperam",
-"sektor_quelle": "Basic Materials",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
 ]
 },
 {
@@ -4476,16 +2105,6 @@
 ]
 },
 {
-"symbol": "ARE",
-"name": "Alexandria Real Estate Equities",
-"sektor_quelle": "Real Estate",
-"region": "USA",
-"land": "USA",
-"indizes": [
-"S&P 500"
-]
-},
-{
 "symbol": "ARES",
 "name": "Ares Management",
 "sektor_quelle": "Financials",
@@ -4503,16 +2122,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "ARGX.BR",
-"name": "arGEN-X [nl]",
-"sektor_quelle": "Health Care",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
 ]
 },
 {
@@ -4613,6 +2222,36 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "ASM.AS",
+"name": "ASM International",
+"sektor_quelle": "Technology",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
+]
+},
+{
+"symbol": "ASML.AS",
+"name": "ASML Holding",
+"sektor_quelle": "Technology",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
+]
+},
+{
+"symbol": "ASRNL.AS",
+"name": "ASR Nederland",
+"sektor_quelle": "Financials",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
 ]
 },
 {
@@ -4756,26 +2395,6 @@
 ]
 },
 {
-"symbol": "AUTO.L",
-"name": "Autotrader Group",
-"sektor_quelle": "Software and Computer Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "AV.L",
-"name": "Aviva",
-"sektor_quelle": "Life Insurance",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "AVAV",
 "name": "AeroVironment",
 "sektor_quelle": "Industrials",
@@ -4793,16 +2412,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "AVIO.MI",
-"name": "Avio",
-"sektor_quelle": "Aerospace",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -4906,16 +2515,6 @@
 ]
 },
 {
-"symbol": "AZE.BR",
-"name": "Azelis Group",
-"sektor_quelle": "Industrials",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
-]
-},
-{
 "symbol": "AZJ.AX",
 "name": "Aurizon",
 "sektor_quelle": "Industrials",
@@ -4923,26 +2522,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "AZM.MI",
-"name": "Azimut",
-"sektor_quelle": "Financial Services",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
-"symbol": "AZN.L",
-"name": "AstraZeneca",
-"sektor_quelle": "Pharmaceuticals, Biotechnology and Marijuana Producers",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -4973,26 +2552,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "BA.L",
-"name": "BAE Systems",
-"sektor_quelle": "Aerospace and Defense",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "BAB.L",
-"name": "Babcock International",
-"sektor_quelle": "Aerospace and Defense",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -5056,26 +2615,6 @@
 ]
 },
 {
-"symbol": "BAMI.MI",
-"name": "Banco BPM",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
-"symbol": "BARC.L",
-"name": "Barclays",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "BAS.DE",
 "name": "BASF",
 "sektor_quelle": "Chemicals",
@@ -5083,16 +2622,6 @@
 "land": "Deutschland",
 "indizes": [
 "DAX"
-]
-},
-{
-"symbol": "BATS.L",
-"name": "British American Tobacco",
-"sektor_quelle": "Tobacco",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -5113,16 +2642,6 @@
 "land": "Deutschland",
 "indizes": [
 "DAX"
-]
-},
-{
-"symbol": "BBOX.L",
-"name": "Tritax Big Box REIT",
-"sektor_quelle": "Real Estate Investment Trusts",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -5156,16 +2675,6 @@
 ]
 },
 {
-"symbol": "BBY.L",
-"name": "Balfour Beatty",
-"sektor_quelle": "Construction and Materials",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "BC",
 "name": "Brunswick",
 "sektor_quelle": "Consumer Discretionary",
@@ -5173,16 +2682,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "BC.MI",
-"name": "Brunello Cucinelli",
-"sektor_quelle": "Consumer Products and Services",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -5296,6 +2795,16 @@
 ]
 },
 {
+"symbol": "BESI.AS",
+"name": "BE Semiconductors",
+"sektor_quelle": "Technology",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
+]
+},
+{
 "symbol": "BF-B",
 "name": "Brown–Forman",
 "sektor_quelle": "Consumer Staples",
@@ -5346,16 +2855,6 @@
 ]
 },
 {
-"symbol": "BGEO.L",
-"name": "Lion Finance Group",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "BGFD.L",
 "name": "Baillie Gifford Japan Trust",
 "sektor_quelle": "Investment Trusts",
@@ -5373,16 +2872,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "BGN.MI",
-"name": "Banca Generali",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -5536,16 +3025,6 @@
 ]
 },
 {
-"symbol": "BLND.L",
-"name": "British Land",
-"sektor_quelle": "Real Estate Investment Trusts",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "BME.L",
 "name": "B&M",
 "sektor_quelle": "Retailers",
@@ -5556,16 +3035,6 @@
 ]
 },
 {
-"symbol": "BMED.MI",
-"name": "Banca Mediolanum",
-"sektor_quelle": "Financial Services",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
 "symbol": "BMO.TO",
 "name": "Bank of Montreal",
 "sektor_quelle": "Financial Services",
@@ -5573,16 +3042,6 @@
 "land": "Kanada",
 "indizes": [
 "S&P/TSX 60"
-]
-},
-{
-"symbol": "BMPS.MI",
-"name": "Banca Monte dei Paschi di Siena",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -5646,16 +3105,6 @@
 ]
 },
 {
-"symbol": "BN4.SI",
-"name": "Keppel Corporation",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
 "symbol": "BNKR.L",
 "name": "Bankers Investment Trust",
 "sektor_quelle": "Investment Trusts",
@@ -5703,16 +3152,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "BNZL.L",
-"name": "Bunzl",
-"sektor_quelle": "General Industrials",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -5766,16 +3205,6 @@
 ]
 },
 {
-"symbol": "BP.L",
-"name": "BP",
-"sektor_quelle": "Non-Renewable Energy",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "BPCR.L",
 "name": "Biopharma Credit",
 "sektor_quelle": "Investment Trusts",
@@ -5783,16 +3212,6 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
-]
-},
-{
-"symbol": "BPE.MI",
-"name": "BPER Banca",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -5823,16 +3242,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "BRBY.L",
-"name": "Burberry Group",
-"sektor_quelle": "Personal Goods",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -5936,16 +3345,6 @@
 ]
 },
 {
-"symbol": "BS6.SI",
-"name": "Yangzijiang Shipbuilding Holdings [zh]",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
 "symbol": "BSL.AX",
 "name": "BlueScope",
 "sektor_quelle": "Materials",
@@ -5976,26 +3375,6 @@
 ]
 },
 {
-"symbol": "BT-A.L",
-"name": "BT Group",
-"sektor_quelle": "Telecommunications Service Providers",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "BTRW.L",
-"name": "Barratt Redrow",
-"sektor_quelle": "Household Goods and Home Construction",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "BTSG",
 "name": "BrightSpring Health Services",
 "sektor_quelle": "Health Care",
@@ -6003,16 +3382,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "BUOU.SI",
-"name": "Frasers Logistics & Commercial Trust",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
 ]
 },
 {
@@ -6146,16 +3515,6 @@
 ]
 },
 {
-"symbol": "BZU.MI",
-"name": "Buzzi",
-"sektor_quelle": "Construction and Materials",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
 "symbol": "C",
 "name": "Citigroup",
 "sektor_quelle": "Financials",
@@ -6163,36 +3522,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "C09.SI",
-"name": "City Developments Limited",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
-"symbol": "C38U.SI",
-"name": "CapitaLand Integrated Commercial Trust",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
-"symbol": "C6L.SI",
-"name": "Singapore Airlines",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
 ]
 },
 {
@@ -6273,6 +3602,16 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
+]
+},
+{
+"symbol": "CARL.CO",
+"name": "Carlsberg Group",
+"sektor_quelle": "Food, Beverage and Tobacco",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
 ]
 },
 {
@@ -6403,36 +3742,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "CCC.L",
-"name": "Computacenter",
-"sektor_quelle": "Software and Computer Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "CCEP.L",
-"name": "Coca-Cola Europacific Partners",
-"sektor_quelle": "Beverages",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "CCH.L",
-"name": "Coca-Cola HBC",
-"sektor_quelle": "Beverages",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -6996,16 +4305,6 @@
 ]
 },
 {
-"symbol": "CNA.L",
-"name": "Centrica",
-"sektor_quelle": "Gas, Water and Multi-utilities",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "CNC",
 "name": "Centene Corporation",
 "sektor_quelle": "Health Care",
@@ -7196,6 +4495,16 @@
 ]
 },
 {
+"symbol": "COLO.CO",
+"name": "Coloplast",
+"sektor_quelle": "Health Care",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
+]
+},
+{
 "symbol": "CON.DE",
 "name": "Continental",
 "sektor_quelle": "Automotive",
@@ -7296,16 +4605,6 @@
 ]
 },
 {
-"symbol": "CPG.L",
-"name": "Compass Group",
-"sektor_quelle": "Consumer Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "CPNG",
 "name": "CPNG",
 "sektor_quelle": null,
@@ -7313,16 +4612,6 @@
 "land": "Südkorea",
 "indizes": [
 "ADR Asien"
-]
-},
-{
-"symbol": "CPR.MI",
-"name": "Campari",
-"sektor_quelle": "Food, Beverage and Tobacco",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -7383,16 +4672,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "CRDA.L",
-"name": "Croda International",
-"sektor_quelle": "Chemicals",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -7583,16 +4862,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "CTEC.L",
-"name": "Convatec",
-"sektor_quelle": "Medical Equipment and Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -7806,26 +5075,6 @@
 ]
 },
 {
-"symbol": "D01.SI",
-"name": "DFI Retail Group Holdings Limited",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
-"symbol": "D05.SI",
-"name": "DBS Group Holdings",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
 "symbol": "DAL",
 "name": "Delta Air Lines",
 "sektor_quelle": "Industrials",
@@ -7833,6 +5082,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "DANSKE.CO",
+"name": "Danske Bank",
+"sektor_quelle": "Banks",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
 ]
 },
 {
@@ -7906,16 +5165,6 @@
 ]
 },
 {
-"symbol": "DCC.L",
-"name": "DCC Energy",
-"sektor_quelle": "Industrial Support Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "DCI",
 "name": "Donaldson Company",
 "sektor_quelle": "Industrials",
@@ -7976,6 +5225,16 @@
 ]
 },
 {
+"symbol": "DEMANT.CO",
+"name": "Demant",
+"sektor_quelle": "Health Care",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
+]
+},
+{
 "symbol": "DG",
 "name": "Dollar General",
 "sektor_quelle": "Consumer Staples",
@@ -7993,16 +5252,6 @@
 "land": "Frankreich",
 "indizes": [
 "CAC 40"
-]
-},
-{
-"symbol": "DGE.L",
-"name": "Diageo",
-"sektor_quelle": "Beverages",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -8053,16 +5302,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "DIE.BR",
-"name": "D'Ieteren",
-"sektor_quelle": "Consumer Discretionary",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
 ]
 },
 {
@@ -8256,16 +5495,6 @@
 ]
 },
 {
-"symbol": "DPLM.L",
-"name": "Diploma",
-"sektor_quelle": "Industrial Support Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "DPZ",
 "name": "Domino's",
 "sektor_quelle": "Consumer Discretionary",
@@ -8323,6 +5552,26 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "DSFIR.AS",
+"name": "DSM Firmenich AG",
+"sektor_quelle": "Consumer Staples",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
+]
+},
+{
+"symbol": "DSV.CO",
+"name": "DSV",
+"sektor_quelle": "Industrial Goods and Services",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
 ]
 },
 {
@@ -8556,16 +5805,6 @@
 ]
 },
 {
-"symbol": "EDV.L",
-"name": "Endeavour Mining",
-"sektor_quelle": "Precious Metals and Mining",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "EEFT",
 "name": "Euronet Worldwide",
 "sektor_quelle": "Financials",
@@ -8673,16 +5912,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "ELI.BR",
-"name": "Elia Group",
-"sektor_quelle": "Utilities",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
 ]
 },
 {
@@ -8796,16 +6025,6 @@
 ]
 },
 {
-"symbol": "ENEL.MI",
-"name": "Enel",
-"sektor_quelle": "Utilities",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
 "symbol": "ENG.MC",
 "name": "Enagás",
 "sektor_quelle": "Energy",
@@ -8823,16 +6042,6 @@
 "land": "Frankreich",
 "indizes": [
 "CAC 40"
-]
-},
-{
-"symbol": "ENI.MI",
-"name": "Eni",
-"sektor_quelle": "Energy",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -9276,6 +6485,16 @@
 ]
 },
 {
+"symbol": "EXO.AS",
+"name": "Exor",
+"sektor_quelle": "Financials",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
+]
+},
+{
 "symbol": "EXP",
 "name": "Eagle Materials",
 "sektor_quelle": "Materials",
@@ -9306,16 +6525,6 @@
 ]
 },
 {
-"symbol": "EXPN.L",
-"name": "Experian",
-"sektor_quelle": "Industrial Support Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "EXPO",
 "name": "Exponent, Inc.",
 "sektor_quelle": "Industrials",
@@ -9336,16 +6545,6 @@
 ]
 },
 {
-"symbol": "EZJ.L",
-"name": "EasyJet",
-"sektor_quelle": "Travel and Leisure",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "F",
 "name": "Ford Motor Company",
 "sektor_quelle": "Consumer Discretionary",
@@ -9353,16 +6552,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "F34.SI",
-"name": "Wilmar International",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
 ]
 },
 {
@@ -9416,16 +6605,6 @@
 ]
 },
 {
-"symbol": "FBK.MI",
-"name": "FinecoBank",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
 "symbol": "FBU.AX",
 "name": "Fletcher Building",
 "sektor_quelle": "Industrials",
@@ -9456,16 +6635,6 @@
 ]
 },
 {
-"symbol": "FCIT.L",
-"name": "F & C Investment Trust",
-"sektor_quelle": "Closed End Investments",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "FCN",
 "name": "FTI Consulting",
 "sektor_quelle": "Industrials",
@@ -9483,16 +6652,6 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
-]
-},
-{
-"symbol": "FCT.MI",
-"name": "Fincantieri",
-"sektor_quelle": "Shipbuilding",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -9786,6 +6945,16 @@
 ]
 },
 {
+"symbol": "FLS.CO",
+"name": "FLSmidth & Co.",
+"sektor_quelle": "Construction and Materials",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
+]
+},
+{
 "symbol": "FLT.AX",
 "name": "Flight Centre Travel Group",
 "sektor_quelle": "Consumer Discretionary",
@@ -10007,16 +7176,6 @@
 ]
 },
 {
-"symbol": "FRES.L",
-"name": "Fresnillo plc",
-"sektor_quelle": "Precious Metals and Mining",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "FRT",
 "name": "Federal Realty Investment Trust",
 "sektor_quelle": "Real Estate",
@@ -10127,26 +7286,6 @@
 ]
 },
 {
-"symbol": "G.MI",
-"name": "Generali",
-"sektor_quelle": "Insurance",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
-"symbol": "G13.SI",
-"name": "Genting Singapore PLC",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
 "symbol": "G1A.DE",
 "name": "GEA Group",
 "sektor_quelle": "Mechanical Engineering",
@@ -10209,16 +7348,6 @@
 ]
 },
 {
-"symbol": "GAW.L",
-"name": "Games Workshop",
-"sektor_quelle": "Leisure Goods",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "GBCI",
 "name": "Glacier Bancorp",
 "sektor_quelle": "Financials",
@@ -10236,16 +7365,6 @@
 "land": "Deutschland",
 "indizes": [
 "MDAX"
-]
-},
-{
-"symbol": "GBLB.BR",
-"name": "GBL",
-"sektor_quelle": "Financials",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
 ]
 },
 {
@@ -10499,16 +7618,6 @@
 ]
 },
 {
-"symbol": "GLEN.L",
-"name": "Glencore",
-"sektor_quelle": "Industrial Metals and Mining",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "GLPI",
 "name": "Gaming and Leisure Properties",
 "sektor_quelle": "Real Estate",
@@ -10536,6 +7645,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "GMAB.CO",
+"name": "Genmab",
+"sektor_quelle": "Health Care",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
 ]
 },
 {
@@ -10576,6 +7695,16 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
+]
+},
+{
+"symbol": "GN.CO",
+"name": "GN Store Nord",
+"sektor_quelle": "Health Care",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
 ]
 },
 {
@@ -10789,16 +7918,6 @@
 ]
 },
 {
-"symbol": "GSK.L",
-"name": "GSK plc",
-"sektor_quelle": "Pharmaceuticals, Biotechnology and Marijuana Producers",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "GWRE",
 "name": "Guidewire Software",
 "sektor_quelle": "Information Technology",
@@ -10856,16 +7975,6 @@
 "land": "Kanada",
 "indizes": [
 "S&P/TSX 60"
-]
-},
-{
-"symbol": "H78.SI",
-"name": "Hongkong Land Holdings",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
 ]
 },
 {
@@ -11009,6 +8118,16 @@
 ]
 },
 {
+"symbol": "HEIA.AS",
+"name": "Heineken",
+"sektor_quelle": "Consumer Staples",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
+]
+},
+{
 "symbol": "HEN3.DE",
 "name": "Henkel",
 "sektor_quelle": "Consumer Goods",
@@ -11016,16 +8135,6 @@
 "land": "Deutschland",
 "indizes": [
 "DAX"
-]
-},
-{
-"symbol": "HER.MI",
-"name": "Hera",
-"sektor_quelle": "Utilities",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -11196,26 +8305,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "HLMA.L",
-"name": "Halma plc",
-"sektor_quelle": "Electronic and Electrical Equipment",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "HLN.L",
-"name": "Haleon",
-"sektor_quelle": "Pharmaceuticals, Biotechnology and Marijuana Producers",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -11429,16 +8518,6 @@
 ]
 },
 {
-"symbol": "HSBA.L",
-"name": "HSBC",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "HSIC",
 "name": "Henry Schein",
 "sektor_quelle": "Health Care",
@@ -11466,16 +8545,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "HSX.L",
-"name": "Hiscox",
-"sektor_quelle": "Non-life Insurance",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -11599,16 +8668,6 @@
 ]
 },
 {
-"symbol": "HWDN.L",
-"name": "Howdens Joinery",
-"sektor_quelle": "Retailers",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "HWM",
 "name": "Howmet Aerospace",
 "sektor_quelle": "Industrials",
@@ -11656,16 +8715,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "IAG.L",
-"name": "International Airlines Group",
-"sektor_quelle": "Travel and Leisure",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -11736,16 +8785,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "ICG.L",
-"name": "ICG",
-"sektor_quelle": "Investment Banking and Brokerage Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -11869,16 +8908,6 @@
 ]
 },
 {
-"symbol": "IG.MI",
-"name": "Italgas",
-"sektor_quelle": "Utilities",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
 "symbol": "IGET.L",
 "name": "Invesco Global Equity Income Trust",
 "sektor_quelle": "Investment Trusts",
@@ -11909,16 +8938,6 @@
 ]
 },
 {
-"symbol": "IHG.L",
-"name": "IHG Hotels & Resorts",
-"sektor_quelle": "Travel and Leisure",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "IHP.L",
 "name": "IntegraFin Holdings",
 "sektor_quelle": "Financial Services",
@@ -11926,16 +8945,6 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
-]
-},
-{
-"symbol": "III.L",
-"name": "3i",
-"sektor_quelle": "Investment Banking and Brokerage Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -11959,13 +8968,13 @@
 ]
 },
 {
-"symbol": "IMB.L",
-"name": "Imperial Brands",
-"sektor_quelle": "Tobacco",
+"symbol": "IMCD.AS",
+"name": "IMCD",
+"sektor_quelle": "Basic Materials",
 "region": "Europa",
-"land": "Grossbritannien",
+"land": "Niederlande",
 "indizes": [
-"FTSE 100"
+"AEX"
 ]
 },
 {
@@ -11976,16 +8985,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "IMI.L",
-"name": "IMI",
-"sektor_quelle": "Electronic and Electrical Equipment",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -12029,16 +9028,6 @@
 ]
 },
 {
-"symbol": "INF.L",
-"name": "Informa",
-"sektor_quelle": "Media",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "INFY",
 "name": "INFY",
 "sektor_quelle": null,
@@ -12046,6 +9035,16 @@
 "land": "Indien",
 "indizes": [
 "ADR Asien"
+]
+},
+{
+"symbol": "INGA.AS",
+"name": "ING Group",
+"sektor_quelle": "Financials",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
 ]
 },
 {
@@ -12106,26 +9105,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "INVP.L",
-"name": "Investec",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "INW.MI",
-"name": "INWIT",
-"sektor_quelle": "Telecommunications",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -12199,16 +9178,6 @@
 ]
 },
 {
-"symbol": "ISP.MI",
-"name": "Intesa Sanpaolo",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
 "symbol": "ISRG",
 "name": "Intuitive Surgical",
 "sektor_quelle": "Health Care",
@@ -12219,6 +9188,16 @@
 ]
 },
 {
+"symbol": "ISS.CO",
+"name": "ISS",
+"sektor_quelle": "Industrial Goods and Services",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
+]
+},
+{
 "symbol": "IT",
 "name": "Gartner",
 "sektor_quelle": "Information Technology",
@@ -12226,26 +9205,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "ITH.L",
-"name": "Ithaca Energy",
-"sektor_quelle": "Non-Renewable Energy",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "ITRK.L",
-"name": "Intertek",
-"sektor_quelle": "Industrial Support Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -12316,26 +9275,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "J36.SI",
-"name": "Jardine Matheson Holdings Limited",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
-"symbol": "J69U.SI",
-"name": "Frasers Centrepoint Trust",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
 ]
 },
 {
@@ -12416,16 +9355,6 @@
 "land": "China",
 "indizes": [
 "ADR Asien"
-]
-},
-{
-"symbol": "JD.L",
-"name": "JD Sports",
-"sektor_quelle": "Retailers",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -12619,6 +9548,16 @@
 ]
 },
 {
+"symbol": "JYSK.CO",
+"name": "Jyske Bank",
+"sektor_quelle": "Banks",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
+]
+},
+{
 "symbol": "K.TO",
 "name": "Kinross Gold Corporation",
 "sektor_quelle": "Basic Materials",
@@ -12646,16 +9585,6 @@
 "land": "Südkorea",
 "indizes": [
 "ADR Asien"
-]
-},
-{
-"symbol": "KBC.BR",
-"name": "KBC",
-"sektor_quelle": "Financials",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
 ]
 },
 {
@@ -12786,16 +9715,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "KGF.L",
-"name": "Kingfisher plc",
-"sektor_quelle": "Retailers",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -12959,6 +9878,16 @@
 ]
 },
 {
+"symbol": "KPN.AS",
+"name": "KPN",
+"sektor_quelle": "Telecommunications",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
+]
+},
+{
 "symbol": "KR",
 "name": "Kroger",
 "sektor_quelle": "Consumer Staples",
@@ -13069,26 +9998,6 @@
 ]
 },
 {
-"symbol": "LAND.L",
-"name": "Land Securities",
-"sektor_quelle": "Real Estate Investment Trusts",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "LDO.MI",
-"name": "Leonardo",
-"sektor_quelle": "Industrial Goods and Services",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
 "symbol": "LDOS",
 "name": "Leidos",
 "sektor_quelle": "Industrials",
@@ -13146,16 +10055,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "LGEN.L",
-"name": "Legal & General",
-"sektor_quelle": "Life Insurance",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -13259,16 +10158,6 @@
 ]
 },
 {
-"symbol": "LLOY.L",
-"name": "Lloyds Banking Group",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "LLY",
 "name": "Lilly (Eli)",
 "sektor_quelle": "Health Care",
@@ -13279,19 +10168,19 @@
 ]
 },
 {
-"symbol": "LMP.L",
-"name": "LondonMetric Property",
-"sektor_quelle": "Real Estate Investment Trusts",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "LMT",
 "name": "Lockheed Martin",
 "sektor_quelle": "Industrials",
+"region": "USA",
+"land": "USA",
+"indizes": [
+"S&P 500"
+]
+},
+{
+"symbol": "LNG",
+"name": "Cheniere Energy",
+"sektor_quelle": "Energy",
 "region": "USA",
 "land": "USA",
 "indizes": [
@@ -13369,16 +10258,6 @@
 ]
 },
 {
-"symbol": "LOTB.BR",
-"name": "Lotus Bakeries",
-"sektor_quelle": "Consumer Staples",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
-]
-},
-{
 "symbol": "LOV.AX",
 "name": "Lovisa",
 "sektor_quelle": "Consumer Discretionary",
@@ -13449,16 +10328,6 @@
 ]
 },
 {
-"symbol": "LSEG.L",
-"name": "London Stock Exchange Group",
-"sektor_quelle": "Finance and Credit Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "LSF.AX",
 "name": "L1 Long Short Fund",
 "sektor_quelle": "Financials",
@@ -13479,13 +10348,13 @@
 ]
 },
 {
-"symbol": "LTMC.MI",
-"name": "Lottomatica Group",
-"sektor_quelle": "Gambling",
-"region": "Europa",
-"land": "Italien",
+"symbol": "LTH",
+"name": "Life Time, Inc.",
+"sektor_quelle": "Consumer Discretionary",
+"region": "USA",
+"land": "USA",
 "indizes": [
-"FTSE MIB"
+"S&P 400"
 ]
 },
 {
@@ -13589,16 +10458,6 @@
 ]
 },
 {
-"symbol": "M44U.SI",
-"name": "Mapletree Logistics Trust",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
 "symbol": "MA",
 "name": "Mastercard",
 "sektor_quelle": "Financials",
@@ -13626,6 +10485,17 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "MAERSK.CO",
+"name": "A.P. Møller-Mærsk (class A)",
+"sektor_quelle": "Industrial Goods and Services",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25",
+"OMX Copenhagen 25"
 ]
 },
 {
@@ -13686,16 +10556,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "MB.MI",
-"name": "Mediobanca",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -13789,16 +10649,6 @@
 ]
 },
 {
-"symbol": "ME8U.SI",
-"name": "Mapletree Industrial Trust",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
 "symbol": "MEDP",
 "name": "Medpace",
 "sektor_quelle": "Health Care",
@@ -13816,16 +10666,6 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
-]
-},
-{
-"symbol": "MELE.BR",
-"name": "Melexis [nl]",
-"sektor_quelle": "Electronic Equipment",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
 ]
 },
 {
@@ -13979,16 +10819,6 @@
 ]
 },
 {
-"symbol": "MKS.L",
-"name": "Marks & Spencer",
-"sektor_quelle": "Personal Care, Drug and Grocery Stores",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "MKSI",
 "name": "MKS Inc.[18]",
 "sektor_quelle": "Information Technology",
@@ -14079,16 +10909,6 @@
 ]
 },
 {
-"symbol": "MNG.L",
-"name": "M&G",
-"sektor_quelle": "Investment Banking and Brokerage Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "MNKS.L",
 "name": "Monks Investment Trust",
 "sektor_quelle": "Investment Trusts",
@@ -14159,26 +10979,6 @@
 ]
 },
 {
-"symbol": "MONC.MI",
-"name": "Moncler",
-"sektor_quelle": "Consumer Products and Services",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
-"symbol": "MONT.BR",
-"name": "Montea",
-"sektor_quelle": "Real Estate",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
-]
-},
-{
 "symbol": "MONY.L",
 "name": "MONY Group",
 "sektor_quelle": "Media",
@@ -14206,16 +11006,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "MOS",
-"name": "Mosaic Company (The)",
-"sektor_quelle": "Materials",
-"region": "USA",
-"land": "USA",
-"indizes": [
-"S&P 500"
 ]
 },
 {
@@ -14329,16 +11119,6 @@
 ]
 },
 {
-"symbol": "MRO.L",
-"name": "Melrose Industries",
-"sektor_quelle": "Aerospace and Defense",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "MRSH",
 "name": "Marsh McLennan",
 "sektor_quelle": "Financials",
@@ -14445,7 +11225,8 @@
 "region": "Europa",
 "land": "Frankreich",
 "indizes": [
-"CAC 40"
+"CAC 40",
+"AEX"
 ]
 },
 {
@@ -14486,16 +11267,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "MTLN.L",
-"name": "Metlen Energy & Metals",
-"sektor_quelle": "Gas, Water and Multi-utilities",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -14659,16 +11430,6 @@
 ]
 },
 {
-"symbol": "N2IU.SI",
-"name": "Mapletree Pan Asia Commercial Trust",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
 "symbol": "N91.L",
 "name": "Ninety One",
 "sektor_quelle": "Financial Services",
@@ -14766,6 +11527,16 @@
 "land": "Schweden",
 "indizes": [
 "OMX Stockholm 30"
+]
+},
+{
+"symbol": "NDA.CO",
+"name": "Nordea Bank Abp",
+"sektor_quelle": "Banks",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
 ]
 },
 {
@@ -14879,16 +11650,6 @@
 ]
 },
 {
-"symbol": "NEXI.MI",
-"name": "Nexi",
-"sektor_quelle": "Industrial Goods and Services",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
 "symbol": "NFG",
 "name": "National Fuel Gas",
 "sektor_quelle": "Utilities",
@@ -14906,16 +11667,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "NG.L",
-"name": "National Grid plc",
-"sektor_quelle": "Gas, Water and Multi-utilities",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -14999,6 +11750,16 @@
 ]
 },
 {
+"symbol": "NKT.CO",
+"name": "NKT",
+"sektor_quelle": "Industrial Goods and Services",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
+]
+},
+{
 "symbol": "NLY",
 "name": "Annaly Capital Management",
 "sektor_quelle": "Financials",
@@ -15006,6 +11767,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "NN.AS",
+"name": "NN Group",
+"sektor_quelle": "Financials",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
 ]
 },
 {
@@ -15059,6 +11830,16 @@
 ]
 },
 {
+"symbol": "NOVO.CO",
+"name": "Novo Nordisk",
+"sektor_quelle": "Health Care",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
+]
+},
+{
 "symbol": "NOVT",
 "name": "Novanta",
 "sektor_quelle": "Information Technology",
@@ -15096,6 +11877,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "NSIS.CO",
+"name": "Novonesis",
+"sektor_quelle": "Health Care",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
 ]
 },
 {
@@ -15229,16 +12020,6 @@
 ]
 },
 {
-"symbol": "NWG.L",
-"name": "NatWest Group",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "NWH.AX",
 "name": "NRW Holdings",
 "sektor_quelle": "Industrials",
@@ -15339,16 +12120,6 @@
 ]
 },
 {
-"symbol": "NXT.L",
-"name": "Next plc",
-"sektor_quelle": "Retailers",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "NYT",
 "name": "New York Times Company",
 "sektor_quelle": "Communication Services",
@@ -15366,16 +12137,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "O39.SI",
-"name": "OCBC Bank",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
 ]
 },
 {
@@ -15659,6 +12420,16 @@
 ]
 },
 {
+"symbol": "ORSTED.CO",
+"name": "Ørsted",
+"sektor_quelle": "Utilities",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
+]
+},
+{
 "symbol": "OSB.L",
 "name": "OSB Group",
 "sektor_quelle": "Banks",
@@ -15909,16 +12680,6 @@
 ]
 },
 {
-"symbol": "PCT.L",
-"name": "Polar Capital Technology Trust",
-"sektor_quelle": "Closed End Investments",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "PCTY",
 "name": "Paylocity",
 "sektor_quelle": "Industrials",
@@ -16099,6 +12860,16 @@
 ]
 },
 {
+"symbol": "PHIA.AS",
+"name": "Philips",
+"sektor_quelle": "Health Care",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
+]
+},
+{
 "symbol": "PHM",
 "name": "PulteGroup",
 "sektor_quelle": "Consumer Discretionary",
@@ -16156,16 +12927,6 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
-]
-},
-{
-"symbol": "PIRC.MI",
-"name": "Pirelli & C.",
-"sektor_quelle": "Automobiles and Parts",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -16286,6 +13047,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "PNDORA.CO",
+"name": "Pandora",
+"sektor_quelle": "Consumer Products and Services",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
 ]
 },
 {
@@ -16529,23 +13300,13 @@
 ]
 },
 {
-"symbol": "PRU.L",
-"name": "Prudential plc",
-"sektor_quelle": "Life Insurance",
+"symbol": "PRX.AS",
+"name": "Prosus",
+"sektor_quelle": "Technology",
 "region": "Europa",
-"land": "Grossbritannien",
+"land": "Niederlande",
 "indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "PRY.MI",
-"name": "Prysmian",
-"sektor_quelle": "Industrial Goods and Services",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
+"AEX"
 ]
 },
 {
@@ -16556,16 +13317,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "PSH.L",
-"name": "Pershing Square Holdings",
-"sektor_quelle": "Closed End Investments",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -16586,26 +13337,6 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
-]
-},
-{
-"symbol": "PSON.L",
-"name": "Pearson plc",
-"sektor_quelle": "Media",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "PST.MI",
-"name": "Poste italiane",
-"sektor_quelle": "Financial Services",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -16839,13 +13570,13 @@
 ]
 },
 {
-"symbol": "RACE.MI",
-"name": "Ferrari",
-"sektor_quelle": "Automobiles and Parts",
+"symbol": "RAND.AS",
+"name": "Randstad",
+"sektor_quelle": "Industrials",
 "region": "Europa",
-"land": "Italien",
+"land": "Niederlande",
 "indizes": [
-"FTSE MIB"
+"AEX"
 ]
 },
 {
@@ -16876,6 +13607,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "RBREW.CO",
+"name": "Royal Unibrew",
+"sektor_quelle": "Food, Beverage and Tobacco",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
 ]
 },
 {
@@ -17009,13 +13750,13 @@
 ]
 },
 {
-"symbol": "REL.L",
+"symbol": "REN.AS",
 "name": "RELX",
-"sektor_quelle": "Software and Computer Services",
+"sektor_quelle": "Consumer Discretionary",
 "region": "Europa",
-"land": "Grossbritannien",
+"land": "Niederlande",
 "indizes": [
-"FTSE 100"
+"AEX"
 ]
 },
 {
@@ -17169,16 +13910,6 @@
 ]
 },
 {
-"symbol": "RIO.L",
-"name": "Rio Tinto",
-"sektor_quelle": "Industrial Metals and Mining",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "RJF",
 "name": "Raymond James Financial",
 "sektor_quelle": "Financials",
@@ -17196,16 +13927,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "RKT.L",
-"name": "Reckitt",
-"sektor_quelle": "Personal Care, Drug and Grocery Stores",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -17319,13 +14040,23 @@
 ]
 },
 {
+"symbol": "ROCK.CO",
+"name": "Rockwool International",
+"sektor_quelle": "Construction and Materials",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
+]
+},
+{
 "symbol": "ROIV",
 "name": "Roivant Sciences",
 "sektor_quelle": "Health Care",
 "region": "USA",
 "land": "USA",
 "indizes": [
-"S&P 400"
+"S&P 500"
 ]
 },
 {
@@ -17429,16 +14160,6 @@
 ]
 },
 {
-"symbol": "RR.L",
-"name": "Rolls-Royce Holdings",
-"sektor_quelle": "Aerospace and Defense",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "RRC",
 "name": "Range Resources",
 "sektor_quelle": "Energy",
@@ -17526,16 +14247,6 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
-]
-},
-{
-"symbol": "RTO.L",
-"name": "Rentokil Initial",
-"sektor_quelle": "Industrial Support Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -17636,36 +14347,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "S58.SI",
-"name": "SATS",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
-"symbol": "S63.SI",
-"name": "Singapore Technologies Engineering",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
-"symbol": "S68.SI",
-"name": "Singapore Exchange",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
 ]
 },
 {
@@ -17859,16 +14540,6 @@
 ]
 },
 {
-"symbol": "SBRY.L",
-"name": "Sainsbury's",
-"sektor_quelle": "Personal Care, Drug and Grocery Stores",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "SBUX",
 "name": "Starbucks",
 "sektor_quelle": "Consumer Discretionary",
@@ -17956,16 +14627,6 @@
 "land": "Deutschland",
 "indizes": [
 "MDAX"
-]
-},
-{
-"symbol": "SDLF.L",
-"name": "Standard Life",
-"sektor_quelle": "Life Insurance",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -18079,16 +14740,6 @@
 ]
 },
 {
-"symbol": "SGE.L",
-"name": "Sage Group",
-"sektor_quelle": "Software and Computer Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "SGH.AX",
 "name": "SGH",
 "sektor_quelle": "Industrials",
@@ -18139,16 +14790,6 @@
 ]
 },
 {
-"symbol": "SGRO.L",
-"name": "Segro",
-"sektor_quelle": "Real Estate Investment Trusts",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "SHAW.L",
 "name": "Shawbrook Bank",
 "sektor_quelle": "Banking",
@@ -18189,13 +14830,13 @@
 ]
 },
 {
-"symbol": "SHEL.L",
+"symbol": "SHELL.AS",
 "name": "Shell plc",
-"sektor_quelle": "Non-Renewable Energy",
+"sektor_quelle": "Energy",
 "region": "Europa",
-"land": "Grossbritannien",
+"land": "Niederlande",
 "indizes": [
-"FTSE 100"
+"AEX"
 ]
 },
 {
@@ -18439,16 +15080,6 @@
 ]
 },
 {
-"symbol": "SMIN.L",
-"name": "Smiths Group",
-"sektor_quelle": "General Industrials",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "SMR.AX",
 "name": "Stanmore Resources",
 "sektor_quelle": "Materials",
@@ -18456,16 +15087,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "SMT.L",
-"name": "Scottish Mortgage Investment Trust",
-"sektor_quelle": "Closed End Investments",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -18496,16 +15117,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "SN.L",
-"name": "Smith & Nephew",
-"sektor_quelle": "Medical Equipment and Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -18569,16 +15180,6 @@
 ]
 },
 {
-"symbol": "SOF.BR",
-"name": "Sofina",
-"sektor_quelle": "Financials",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
-]
-},
-{
 "symbol": "SOI.L",
 "name": "Schroder Oriental Income Fund",
 "sektor_quelle": "Financial Services",
@@ -18596,16 +15197,6 @@
 "land": "Australien",
 "indizes": [
 "S&P/ASX 200"
-]
-},
-{
-"symbol": "SOLB.BR",
-"name": "Solvay",
-"sektor_quelle": "Basic Materials",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
 ]
 },
 {
@@ -18669,26 +15260,6 @@
 ]
 },
 {
-"symbol": "SPM.MI",
-"name": "Saipem",
-"sektor_quelle": "Energy",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
-"symbol": "SPX.L",
-"name": "Spirax Group",
-"sektor_quelle": "Industrial Engineering",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "SPXC",
 "name": "SPX Technologies",
 "sektor_quelle": "Industrials",
@@ -18739,16 +15310,6 @@
 ]
 },
 {
-"symbol": "SRG.MI",
-"name": "Snam",
-"sektor_quelle": "Energy",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
 "symbol": "SRP.L",
 "name": "Serco",
 "sektor_quelle": "Support Services",
@@ -18776,16 +15337,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "SSE.L",
-"name": "SSE plc",
-"sektor_quelle": "Electricity",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -18829,16 +15380,6 @@
 ]
 },
 {
-"symbol": "STAN.L",
-"name": "Standard Chartered",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "STE",
 "name": "Steris",
 "sektor_quelle": "Health Care",
@@ -18856,26 +15397,6 @@
 "land": "Finnland",
 "indizes": [
 "OMX Helsinki 25"
-]
-},
-{
-"symbol": "STJ.L",
-"name": "St. James's Place",
-"sektor_quelle": "Investment Banking and Brokerage Services",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
-"symbol": "STLAM.MI",
-"name": "Stellantis",
-"sektor_quelle": "Automobiles and Parts",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -18906,16 +15427,6 @@
 "land": "Deutschland",
 "indizes": [
 "MDAX"
-]
-},
-{
-"symbol": "STMMI.MI",
-"name": "STMicroelectronics",
-"sektor_quelle": "Technology",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -19059,16 +15570,6 @@
 ]
 },
 {
-"symbol": "SVT.L",
-"name": "Severn Trent",
-"sektor_quelle": "Gas, Water and Multi-utilities",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "SW",
 "name": "Smurfit Westrock",
 "sektor_quelle": "Materials",
@@ -19126,16 +15627,6 @@
 "land": "Deutschland",
 "indizes": [
 "DAX"
-]
-},
-{
-"symbol": "SYENS.BR",
-"name": "Syensqo",
-"sektor_quelle": "Basic Materials",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
 ]
 },
 {
@@ -19379,16 +15870,6 @@
 ]
 },
 {
-"symbol": "TEN.MI",
-"name": "Tenaris",
-"sektor_quelle": "Energy",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
 "symbol": "TEP.L",
 "name": "Telecom Plus",
 "sektor_quelle": "Telecomms",
@@ -19449,6 +15930,16 @@
 ]
 },
 {
+"symbol": "TGTX",
+"name": "TG Therapeutics",
+"sektor_quelle": "Health Care",
+"region": "USA",
+"land": "USA",
+"indizes": [
+"S&P 400"
+]
+},
+{
 "symbol": "THC",
 "name": "Tenet Health",
 "sektor_quelle": "Health Care",
@@ -19506,16 +15997,6 @@
 "land": "Finnland",
 "indizes": [
 "OMX Helsinki 25"
-]
-},
-{
-"symbol": "TIT.MI",
-"name": "Telecom Italia",
-"sektor_quelle": "Telecommunications",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -19759,16 +16240,6 @@
 ]
 },
 {
-"symbol": "TPRO.MI",
-"name": "Technoprobe",
-"sektor_quelle": "Technology",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
-]
-},
-{
 "symbol": "TREX",
 "name": "Trex",
 "sektor_quelle": "Industrials",
@@ -19826,16 +16297,6 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
-]
-},
-{
-"symbol": "TRN.MI",
-"name": "Terna",
-"sektor_quelle": "Utilities",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -19899,6 +16360,16 @@
 ]
 },
 {
+"symbol": "TRYG.CO",
+"name": "Tryg",
+"sektor_quelle": "Insurance",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
+]
+},
+{
 "symbol": "TSCO",
 "name": "Tractor Supply",
 "sektor_quelle": "Consumer Discretionary",
@@ -19906,16 +16377,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "TSCO.L",
-"name": "Tesco",
-"sektor_quelle": "Personal Care, Drug and Grocery Stores",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -20129,36 +16590,6 @@
 ]
 },
 {
-"symbol": "U11.SI",
-"name": "United Overseas Bank",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
-"symbol": "U14.SI",
-"name": "UOL Group",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
-"symbol": "U96.SI",
-"name": "Sembcorp Industries",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
 "symbol": "UAL",
 "name": "United Airlines Holdings",
 "sektor_quelle": "Industrials",
@@ -20196,26 +16627,6 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
-]
-},
-{
-"symbol": "UCB.BR",
-"name": "UCB",
-"sektor_quelle": "Health Care",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
-]
-},
-{
-"symbol": "UCG.MI",
-"name": "UniCredit",
-"sektor_quelle": "Banks",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -20299,16 +16710,6 @@
 ]
 },
 {
-"symbol": "ULVR.L",
-"name": "Unilever",
-"sektor_quelle": "Personal Care, Drug and Grocery Stores",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "UMBF",
 "name": "UMB Financial Corp.",
 "sektor_quelle": "Financials",
@@ -20329,13 +16730,23 @@
 ]
 },
 {
-"symbol": "UMI.BR",
-"name": "Umicore",
-"sektor_quelle": "Basic Materials",
+"symbol": "UMG.AS",
+"name": "Universal Music Group",
+"sektor_quelle": "Consumer Discretionary",
 "region": "Europa",
-"land": "Belgien",
+"land": "Niederlande",
 "indizes": [
-"BEL 20"
+"AEX"
+]
+},
+{
+"symbol": "UNA.AS",
+"name": "Unilever",
+"sektor_quelle": "Consumer Staples",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
 ]
 },
 {
@@ -20356,16 +16767,6 @@
 "land": "Spanien",
 "indizes": [
 "IBEX 35"
-]
-},
-{
-"symbol": "UNI.MI",
-"name": "Unipol",
-"sektor_quelle": "Insurance",
-"region": "Europa",
-"land": "Italien",
-"indizes": [
-"FTSE MIB"
 ]
 },
 {
@@ -20489,16 +16890,6 @@
 ]
 },
 {
-"symbol": "UU.L",
-"name": "United Utilities",
-"sektor_quelle": "Gas, Water and Multi-utilities",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "V",
 "name": "Visa Inc.",
 "sektor_quelle": "Financials",
@@ -20506,16 +16897,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "V03.SI",
-"name": "Venture Corporation",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
 ]
 },
 {
@@ -20789,16 +17170,6 @@
 ]
 },
 {
-"symbol": "VOD.L",
-"name": "Vodafone Group",
-"sektor_quelle": "Telecommunications Service Providers",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "VOF.L",
 "name": "VinaCapital Vietnam Opportunity Fund",
 "sektor_quelle": "General Financial",
@@ -20926,6 +17297,16 @@
 "land": "USA",
 "indizes": [
 "S&P 400"
+]
+},
+{
+"symbol": "VWS.CO",
+"name": "Vestas Wind Systems",
+"sektor_quelle": "Energy",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
 ]
 },
 {
@@ -21069,16 +17450,6 @@
 ]
 },
 {
-"symbol": "WDP.BR",
-"name": "WDP [nl]",
-"sektor_quelle": "Real Estate",
-"region": "Europa",
-"land": "Belgien",
-"indizes": [
-"BEL 20"
-]
-},
-{
 "symbol": "WDS.AX",
 "name": "Woodside Energy Group",
 "sektor_quelle": "Energy",
@@ -21096,16 +17467,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "WEIR.L",
-"name": "Weir",
-"sektor_quelle": "Industrial Engineering",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -21189,16 +17550,6 @@
 ]
 },
 {
-"symbol": "WHR",
-"name": "Whirlpool Corporation",
-"sektor_quelle": "Consumer Discretionary",
-"region": "USA",
-"land": "USA",
-"indizes": [
-"S&P 400"
-]
-},
-{
 "symbol": "WING",
 "name": "Wingstop",
 "sektor_quelle": "Consumer Discretionary",
@@ -21236,6 +17587,16 @@
 "land": "Grossbritannien",
 "indizes": [
 "FTSE 250"
+]
+},
+{
+"symbol": "WKL.AS",
+"name": "Wolters Kluwer",
+"sektor_quelle": "Consumer Discretionary",
+"region": "Europa",
+"land": "Niederlande",
+"indizes": [
+"AEX"
 ]
 },
 {
@@ -21379,16 +17740,6 @@
 ]
 },
 {
-"symbol": "WPP.L",
-"name": "WPP",
-"sektor_quelle": "Media",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
-]
-},
-{
 "symbol": "WRB",
 "name": "W. R. Berkley Corporation",
 "sektor_quelle": "Financials",
@@ -21446,16 +17797,6 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
-]
-},
-{
-"symbol": "WTB.L",
-"name": "Whitbread",
-"sektor_quelle": "Travel and Leisure",
-"region": "Europa",
-"land": "Grossbritannien",
-"indizes": [
-"FTSE 100"
 ]
 },
 {
@@ -21659,16 +18000,6 @@
 ]
 },
 {
-"symbol": "Y92.SI",
-"name": "Thai Beverages",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
 "symbol": "YAL.AX",
 "name": "Yancoal Australia",
 "sektor_quelle": "Materials",
@@ -21719,16 +18050,6 @@
 ]
 },
 {
-"symbol": "Z74.SI",
-"name": "Singtel",
-"sektor_quelle": null,
-"region": "Asien",
-"land": "Singapur",
-"indizes": [
-"Straits Times"
-]
-},
-{
 "symbol": "ZAL.DE",
 "name": "Zalando",
 "sektor_quelle": "E-Commerce",
@@ -21756,6 +18077,16 @@
 "land": "USA",
 "indizes": [
 "S&P 500"
+]
+},
+{
+"symbol": "ZEAL.CO",
+"name": "Zealand Pharma",
+"sektor_quelle": "Health Care",
+"region": "Europa",
+"land": "Dänemark",
+"indizes": [
+"OMX Copenhagen 25"
 ]
 },
 {
