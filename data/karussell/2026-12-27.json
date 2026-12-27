@@ -1,0 +1,92 @@
+{
+ "datum": "2026-12-27",
+ "ticker": "NFLX",
+ "name": "Netflix",
+ "thema": "Ampel-Check",
+ "stand": "24.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "NETFLIX · AMPEL-CHECK",
+   "titel": "40 % unter dem Hoch: Bildet Netflix einen Boden?",
+   "text": "Netflix wächst um 12 % und behält mehr als ein Drittel des Umsatzes als Betriebsgewinn. Die Aktie hat seit April trotzdem fast 40 % verloren. Heute ein ruhiger Blick auf Zahlen und Chart.",
+   "kpis": [
+    {"label": "KURS", "wert": "65.59 $"},
+    {"label": "SEIT DEM HOCH", "wert": "−39.8 %", "ton": "rot"},
+    {"label": "QUALITÄT", "wert": "87 / 100", "ton": "gruen"}
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Streaming im Monatsabo",
+   "text": "Netflix bietet gegen ein Monatsabo Serien, Filme und Live-Events an, vieles davon selbst produziert. Geld kommt fast nur aus Abogebühren. Dazu wächst die Werbung im günstigeren Abo.",
+   "fakten": [
+    {"label": "Sitz", "wert": "Los Gatos, USA"},
+    {"label": "Bezahlte Abos", "wert": "über 325 Mio. (Ende 2025)"},
+    {"label": "Umsatz 2026", "wert": "51.1 Mrd. $ (Prognose)"}
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Mehr Gewinn, weniger Werbung",
+   "quelle": "Quelle: Netflix, Aktionärsbrief 3. Quartal 2026",
+   "zeilen": [
+    {"k": "Umsatz", "sub": "3. Quartal, 12.87 Mrd. $", "wert": "+12 %", "ton": "gruen"},
+    {"k": "Betriebsmarge", "sub": "Vorjahr 28.2 %, mit Steuerkosten in Brasilien", "wert": "34.6 %", "ton": "gruen"},
+    {"k": "Gewinn pro Aktie", "sub": "Vorjahr 0.59 $", "wert": "0.87 $", "ton": "gruen"},
+    {"k": "Werbung 2026", "sub": "Prognose gesenkt, vorher 3 Mrd. $", "wert": "2.7 Mrd. $", "ton": "orange"}
+   ],
+   "erklaerung": "Für das 4. Quartal erwartet Netflix 13.44 Mrd. $ Umsatz. Die Marge sinkt dann auf 26 %, auch wegen Kosten für den Stellenabbau."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Hohe Marge, viel Geld",
+   "name": "Qualität",
+   "wert": 87,
+   "punkte": [
+    "Die Betriebsmarge soll 2026 auf 31.5 % steigen. 2025 waren es 29.5 %.",
+    "Im dritten Quartal kaufte Netflix eigene Aktien für 4.8 Mrd. $ zurück, so viel wie noch nie in einem Quartal.",
+    "Die Schulden sind gering. Ein Minus ist das Werbegeschäft, das langsamer wächst als geplant."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Abwärts, jetzt in der Range",
+   "name": "Timing",
+   "wert": 39,
+   "punkte": [
+    "Tiefere Hochs seit Juni 2025: 134.12 $, dann 108.95 $ im April und 83.60 $ im August.",
+    "Am 21. Oktober fiel sie unter das Julitief von 65.08 $. Seither pendelt sie zwischen 56.73 $ und 65.85 $.",
+    "In fallenden Wochen wurde mehr gehandelt. Ein Ausbruch Anfang November scheiterte."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Der Boden der Range",
+   "text": "Hier drehte die Aktie am 20. November. Der Kurs liegt 15.6 % darüber, knapp unter der Obergrenze.",
+   "marke_label": "RANGE-BODEN",
+   "marke": "56.73 $",
+   "szenarien": [
+    {"art": "bruch", "titel": "Bricht sie", "text": "Schliesst eine Woche darunter, läuft der Abwärtstrend weiter. Haltestellen sind das Tief vom April 2024 bei 54.20 $ und die Range von Ende 2023 bei 45.38 $ bis 49.22 $."},
+    {"art": "halten", "titel": "Hält sie", "text": "Ein Wochenschluss über 65.85 $ wäre für mich ein erstes Zeichen für einen Boden. Darüber liegt die Range von 2024 bei 66.58 $ bis 72.28 $."}
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starkes Geschäft, schwacher Chart",
+   "absaetze": [
+    "Netflix wächst, verdient mehr und kauft viele eigene Aktien zurück. Die Börse zweifelt trotzdem, weil die Werbung langsamer wächst als geplant.",
+    "Im Chart ist der Abwärtstrend noch nicht vorbei. Ich schaue, ob die Aktie über 65.85 $ ausbricht und was Netflix im Januar für 2027 erwartet."
+   ],
+   "frage": "Schaust du heute mehr oder weniger Netflix als vor einem Jahr? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Netflix liegt 39.8 % unter dem Hoch vom April, obwohl der Umsatz im dritten Quartal um 12 % wuchs. Die Betriebsmarge stieg auf 34.6 %, das Ziel für den Werbeumsatz senkte Netflix aber von 3 auf 2.7 Mrd. $. Im Chart pendelt die Aktie seit Oktober zwischen 56.73 $ und 65.85 $.",
+ "hashtags": ["#netflix", "#aktien", "#börse", "#ampelcheck", "#nflx"]
+}
