@@ -1,0 +1,92 @@
+{
+ "datum": "2026-12-28",
+ "ticker": "MSFT",
+ "name": "Microsoft",
+ "thema": "Ampel-Check",
+ "stand": "24.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "MICROSOFT · AMPEL-CHECK",
+   "titel": "Minus 25 %, dann plus 11 %: Dreht Microsoft?",
+   "text": "Von Anfang November bis Mitte Dezember verlor Microsoft einen Viertel an Wert. Seither holt die Aktie auf. Heute ein Blick auf Zahlen und Chart.",
+   "kpis": [
+    {"label": "KURS", "wert": "466.63 $"},
+    {"label": "SEIT DEM TIEF", "wert": "+11.5 %", "ton": "gruen"},
+    {"label": "UNTER DEM HOCH", "wert": "−16.5 %", "ton": "rot"}
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Software, Cloud und KI",
+   "text": "Microsoft verkauft Windows und Office, heute meist im Abo als Microsoft 365. Der grösste Treiber ist die Cloud Azure: Firmen mieten dort Rechenleistung, auch für KI. Dazu gehören Xbox und LinkedIn.",
+   "fakten": [
+    {"label": "Sitz", "wert": "Redmond, USA"},
+    {"label": "Gegründet", "wert": "1975"},
+    {"label": "Cloud-Umsatz Q1", "wert": "63.9 Mrd. $"}
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Die Cloud wächst kräftig",
+   "quelle": "Quelle: Microsoft, Q1-Zahlen vom 28.10.2026",
+   "zeilen": [
+    {"k": "Umsatz", "sub": "Juli bis September, 92.3 Mrd. $", "wert": "+19 %", "ton": "gruen"},
+    {"k": "Azure", "sub": "Umsatz der Cloud", "wert": "+48 %", "ton": "gruen"},
+    {"k": "Auftragsbestand", "sub": "vertraglich zugesagt, 677 Mrd. $", "wert": "+73 %", "ton": "gruen"},
+    {"k": "Windows und Geräte", "sub": "Lizenzen für PC-Hersteller und Surface", "wert": "−22 %", "ton": "rot"}
+   ],
+   "erklaerung": "Die Börse schaut auf die Kosten. Im Quartal investierte Microsoft 45.2 Mrd. $, vor allem in Rechenzentren. Im 2. Quartal sollen es über 50 Mrd. $ sein."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Hohe Marge, hohe Kosten",
+   "name": "Qualität",
+   "wert": 81,
+   "punkte": [
+    "Von 100 $ Umsatz blieben im Quartal knapp 50 $ als Betriebsgewinn, insgesamt 45.9 Mrd. $.",
+    "Microsoft zahlte im Quartal 10.2 Mrd. $ als Dividende und für Aktienrückkäufe an die Aktionäre.",
+    "Schwach ist der freie Cashflow. Die Ausgaben für Rechenzentren verbrauchen einen grossen Teil des Geldes."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Range mit Fehlausbruch",
+   "name": "Timing",
+   "wert": 48,
+   "punkte": [
+    "Vom Hoch bei 559.15 $ Anfang November fiel die Aktie bis Mitte Dezember auf 418.67 $.",
+    "Seit Mitte November pendelt sie in einer Range zwischen 439.91 $ und 492.85 $.",
+    "Der Rutsch unter die Range war nach drei Tagen vorbei. In steigenden Wochen wurde 29 % mehr gehandelt, ein Hinweis auf Käufer."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom Dezember",
+   "text": "Hier drehte die Aktie Mitte Dezember. Der Kurs liegt jetzt 11.5 % darüber, mitten in der Range.",
+   "marke_label": "DEZEMBERTIEF",
+   "marke": "418.67 $",
+   "szenarien": [
+    {"art": "bruch", "titel": "Bricht sie", "text": "Schliesst eine Woche darunter, ist der Fehlausbruch gescheitert. Haltestellen sind die Range von Februar bis April 2025 bei 359.84 $ bis 396.99 $ und das Tief vom März 2025 bei 344.79 $."},
+    {"art": "halten", "titel": "Hält sie", "text": "Ein Wochenschluss über 492.85 $ wäre für mich ein Zeichen, dass Käufer übernehmen. Ab 470.38 $ liegt aber eine alte Range von 2025, sie reicht bis 524.11 $."}
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starkes Geschäft, teurer Ausbau",
+   "absaetze": [
+    "Azure wächst um 48 %, der Auftragsbestand um 73 %. Die Börse fragt sich, ob sich die Milliarden für Rechenzentren am Ende lohnen.",
+    "Im Chart sieht der Fehlausbruch im Dezember nach Käufern aus. Ich beobachte, ob die Aktie über 492.85 $ schliesst und was Microsoft bei den nächsten Zahlen zu den Investitionen sagt."
+   ],
+   "frage": "Lohnen sich die Milliarden für KI-Rechenzentren? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Microsoft fiel bis Mitte Dezember 25.1 % unter das Hoch und hat seither 11.5 % aufgeholt. Im letzten Quartal wuchs der Umsatz um 19 %, die Cloud Azure sogar um 48 %. Im Chart entscheidet jetzt das Dezembertief bei 418.67 $.",
+ "hashtags": ["#microsoft", "#aktien", "#börse", "#ampelcheck", "#msft"]
+}
