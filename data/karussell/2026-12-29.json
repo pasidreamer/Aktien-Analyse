@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-29",
+ "ticker": "JNJ",
+ "name": "Johnson & Johnson",
+ "thema": "Ampel-Check",
+ "stand": "28.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "JOHNSON & JOHNSON · AMPEL-CHECK",
+   "titel": "Plus 25 % seit Januar: Wie teuer ist J&J jetzt?",
+   "text": "Johnson & Johnson legte 2026 kräftig zu. Seit dem Hoch Mitte November ging es aber 10.7 % abwärts. Heute ein Blick auf Zahlen und Chart.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "259.13 $"
+    },
+    {
+     "label": "SEIT JAHRESBEGINN",
+     "wert": "+25.2 %",
+     "ton": "gruen"
+    },
+    {
+     "label": "UNTER DEM HOCH",
+     "wert": "−10.7 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Medikamente und Medizintechnik",
+   "text": "J&J macht rund zwei Drittel des Umsatzes mit Medikamenten, etwa gegen Krebs und Schuppenflechte. Der Rest kommt aus der Medizintechnik, zum Beispiel Herzkatheter und Geräte für Operationen. Die Orthopädie will J&J abtrennen.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "New Brunswick, USA"
+    },
+    {
+     "label": "Gegründet",
+     "wert": "1886"
+    },
+    {
+     "label": "Umsatz Q3",
+     "wert": "25.4 Mrd. $"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Umsatz wächst, Gewinn sinkt",
+   "quelle": "Quelle: J&J, Q3-Zahlen vom 13.10.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "Juli bis September, 25.4 Mrd. $",
+     "wert": "+5.9 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Medikamente",
+     "sub": "Innovative Medicine, 16.8 Mrd. $",
+     "wert": "+7.7 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Medizintechnik",
+     "sub": "MedTech, 8.6 Mrd. $",
+     "wert": "+2.5 %",
+     "ton": "orange"
+    },
+    {
+     "k": "Gewinn pro Aktie",
+     "sub": "bereinigt, 2.59 $",
+     "wert": "−7.5 %",
+     "ton": "rot"
+    }
+   ],
+   "erklaerung": "Bereinigt heisst ohne Sondereffekte. Kosten für zwei Biotech-Deals drückten den Gewinn."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Solide, aber teuer",
+   "name": "Qualität",
+   "wert": 57,
+   "punkte": [
+    "Im Oktober hob J&J die Prognose an. Für 2026 erwartet die Firma 101.0 bis 101.4 Mrd. $ Umsatz.",
+    "Der bereinigte Gewinn pro Aktie soll 2026 aber nur um 2.4 bis 3.3 % steigen.",
+    "Beim Kurs von 259.13 $ zahlt man rund das 23-fache des erwarteten Gewinns. Im Schnitt der letzten Jahre waren es rund 17."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Pause im Aufwärtstrend",
+   "name": "Timing",
+   "wert": 58,
+   "punkte": [
+    "Seit dem Frühling 2025 bildet die Aktie höhere Hochs und höhere Tiefs. Das letzte Hoch lag Mitte November bei 290.25 $.",
+    "Seither schliesst sie jede Woche zwischen 254.11 $ und 275.51 $, zurzeit im unteren Teil.",
+    "In fallenden Wochen wurde gut zweieinhalbmal so viel gehandelt wie in steigenden. Das spricht für Verkäufer."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom Juli",
+   "text": "Hier drehte die Aktie im Sommer nach oben. Der Kurs liegt jetzt 3.5 % darüber.",
+   "marke_label": "JULITIEF",
+   "marke": "250.44 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Schliesst eine Woche darunter, kommt das Oktobertief bei 245.17 $ in Gefahr. Fällt auch das, ist der Aufwärtstrend gebrochen. Die nächste Haltestelle wäre die Range von November 2025 bis Januar 2026 bei 195.93 $ bis 211.58 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann bleibt der Aufwärtstrend intakt. Ein Wochenschluss über 275.51 $ wäre für mich ein Zeichen, dass Käufer zurück sind. Bis 285.75 $ liegt aber Widerstand vom November."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Starkes Jahr, hoher Preis",
+   "absaetze": [
+    "Die Medikamente wachsen, obwohl Stelara Umsatz an Nachahmer verliert. Der Gewinn hält nicht mit, und die Aktie ist teurer als früher.",
+    "Im Chart sehe ich eine Pause im Aufwärtstrend. Ich beobachte, ob das Julitief bei 250.44 $ hält und was J&J im Januar zu 2027 sagt."
+   ],
+   "frage": "Zahlst du für J&J das 23-fache des Gewinns? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Johnson & Johnson liegt 2026 mit 25.2 % im Plus, seit dem Hoch im November aber 10.7 % tiefer. Im dritten Quartal wuchs der Umsatz um 5.9 %, der bereinigte Gewinn pro Aktie sank um 7.5 %. Im Chart entscheidet jetzt das Julitief bei 250.44 $.",
+ "hashtags": [
+  "#johnsonandjohnson",
+  "#aktien",
+  "#börse",
+  "#ampelcheck",
+  "#jnj"
+ ]
+}
