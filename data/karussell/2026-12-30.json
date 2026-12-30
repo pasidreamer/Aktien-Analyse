@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-30",
+ "ticker": "IBM",
+ "name": "IBM",
+ "thema": "Ampel-Check",
+ "stand": "29.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "IBM · AMPEL-CHECK",
+   "titel": "Minus 25 % an einem Tag: Ist IBM zurück?",
+   "text": "Am 14. Juli brach IBM an einem einzigen Tag um 25 % ein. Seither hat sich die Aktie kräftig erholt. Heute ein Blick auf Zahlen und Chart.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "284.51 $"
+    },
+    {
+     "label": "SEIT DEM JULITIEF",
+     "wert": "+42.8 %",
+     "ton": "gruen"
+    },
+    {
+     "label": "SEIT JAHRESBEGINN",
+     "wert": "−4.0 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Software für Grossfirmen",
+   "text": "IBM verkauft vor allem Software an grosse Firmen, etwa Red Hat für Rechenzentren und die Cloud. Dazu kommen Beratung und Grossrechner, auf denen viele Banken ihre Zahlungen abwickeln. Langfristig setzt IBM auf Quantencomputer.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Armonk, USA"
+    },
+    {
+     "label": "Gegründet",
+     "wert": "1911"
+    },
+    {
+     "label": "Umsatz Q3",
+     "wert": "17.1 Mrd. $"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Software wächst weiter",
+   "quelle": "Quelle: IBM, Q3-Zahlen vom 21.10.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "Juli bis September, 17.1 Mrd. $",
+     "wert": "+5 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Software",
+     "sub": "7.8 Mrd. $, Red Hat +11 %",
+     "wert": "+8 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Grossrechner",
+     "sub": "IBM Z",
+     "wert": "−20 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Gewinn pro Aktie",
+     "sub": "bereinigt, 2.95 $",
+     "wert": "+11 %",
+     "ton": "gruen"
+    }
+   ],
+   "erklaerung": "Bereinigt heisst ohne Sondereffekte. Grossrechner laufen in Zyklen, das aktuelle Modell kam 2025."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Viel Cash, hohe Schulden",
+   "name": "Qualität",
+   "wert": 54,
+   "punkte": [
+    "Der Free Cashflow, also das Geld nach allen Investitionen, lag im dritten Quartal bei 3.0 Mrd. $. 2026 soll er um über 1 Mrd. $ steigen.",
+    "Nach dem Kauf von Confluent sind die Nettoschulden rund 3.5-mal so hoch wie der Betriebsgewinn vor Abschreibungen.",
+    "Die Dividende stieg 30 Jahre in Folge. Beim heutigen Kurs bringt sie 2.4 % im Jahr."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Erholung mit höheren Tiefs",
+   "name": "Timing",
+   "wert": 56,
+   "punkte": [
+    "Vom Hoch Anfang Juni bei 332.46 $ fiel IBM bis Juli auf 199.19 $. Das war eine Abwärtsstruktur.",
+    "Im November drehte die Aktie bei rund 224 $, klar über dem Julitief. Im Dezember stieg sie über das Oktoberhoch von rund 258 $.",
+    "Erst über dem Julihoch bei 311.80 $ wäre die Abwärtsstruktur ganz gebrochen."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom Juni",
+   "text": "Hier drehte IBM im Juni nach oben. Der Kurs liegt 16.8 % darüber. Erste Stütze ist das Oktoberhoch bei rund 258 $.",
+   "marke_label": "JUNITIEF",
+   "marke": "243.68 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Schliesst eine Woche darunter, ist die Erholung in Frage gestellt. Nächste Haltestellen sind das Julitief bei 199.19 $ und die Range von Juli bis August 2024 bei 189.12 $ bis 202.13 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann bleibt die Erholung intakt. Ein Wochenschluss über dem Julihoch bei 311.80 $ wäre für mich ein Zeichen, dass der Absturz verdaut ist."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Erholt, aber noch nicht befreit",
+   "absaetze": [
+    "Die Software wuchs im dritten Quartal um 8 %. Im Dezember half ein Aufruf der US-Behörde NSA zu quantensicherer Verschlüsselung: Am 3. Dezember stieg IBM um 8.7 %.",
+    "Für mich bleibt IBM solide mit viel Cashflow, aber hohen Schulden. Ich beobachte, was die Zahlen im Januar zur Software sagen."
+   ],
+   "frage": "Erholung verdient oder nur Quanten-Hype? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "IBM verlor am 14. Juli an einem Tag 25 % und liegt heute 42.8 % über dem Jahrestief. Im dritten Quartal wuchs der Umsatz um 5 %, die Software um 8 %. Im Chart entscheidet jetzt das Junitief bei 243.68 $.",
+ "hashtags": [
+  "#ibm",
+  "#aktien",
+  "#börse",
+  "#ampelcheck",
+  "#ibmaktie"
+ ]
+}
