@@ -643,6 +643,10 @@
    "instagram": {
     "id": "18114050456457899",
     "zeit": "2026-12-30T07:30:36+01:00"
+   },
+   "instagram_reel": {
+    "fehler": "Reel-Upload: 400 {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+    "zeit": "2026-12-30T18:01:55+01:00"
    }
   }
  },
