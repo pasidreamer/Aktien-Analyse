@@ -1,6 +1,16 @@
 {
  "karussells": [
   {
+   "datum": "2026-12-31",
+   "ticker": "LOW",
+   "name": "Lowe's",
+   "thema": "Ampel-Check",
+   "titel": "Minus 10 % seit Dezember: Kippt Lowe's wieder?",
+   "bilder": 7,
+   "caption": "Lowe's hat seit dem Hoch Anfang Dezember 10 % verloren und liegt 2026 bisher 10.6 % im Minus. Im dritten Quartal stieg der Umsatz um 9.3 %, ein Teil des Gewinns kam aber aus zurückgezahlten Zöllen. Im Chart entscheidet jetzt der Oktoberschluss bei 209.07 $.\n\nPersönliche Meinung, keine Anlageberatung. Mach deine eigene Recherche.\n\n#lowes #aktien #börse #ampelcheck #low",
+   "eigene_position": false
+  },
+  {
    "datum": "2026-12-30",
    "ticker": "IBM",
    "name": "IBM",
