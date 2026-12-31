@@ -1,0 +1,146 @@
+{
+ "datum": "2026-12-31",
+ "ticker": "LOW",
+ "name": "Lowe's",
+ "thema": "Ampel-Check",
+ "stand": "30.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "LOWE'S · AMPEL-CHECK",
+   "titel": "Minus 10 % seit Dezember: Kippt Lowe's wieder?",
+   "text": "Nach den Zahlen im November stieg Lowe's bis am 4. Dezember auf 239.53 $. Seither hat die Aktie 10 % verloren. Heute ein Blick auf Zahlen und Chart.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "215.55 $"
+    },
+    {
+     "label": "SEIT DEM DEZEMBERHOCH",
+     "wert": "−10.0 %",
+     "ton": "rot"
+    },
+    {
+     "label": "SEIT JAHRESBEGINN",
+     "wert": "−10.6 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Baumarkt für Haus und Garten",
+   "text": "Lowe's ist nach Home Depot die zweitgrösste Baumarktkette der USA. Mit den Zukäufen FBM und ADG will Lowe's mehr Handwerker und Bauunternehmer als Kunden gewinnen.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Mooresville, USA"
+    },
+    {
+     "label": "Filialen",
+     "wert": "1762"
+    },
+    {
+     "label": "Umsatz Q3",
+     "wert": "22.8 Mrd. $"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Mehr Umsatz, weniger Marge",
+   "quelle": "Quelle: Lowe's, Q3-Zahlen vom 18.11.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "August bis Oktober, mit Zukäufen",
+     "wert": "+9.3 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Vergleichbare Verkäufe",
+     "sub": "gleiche Filialen wie im Vorjahr",
+     "wert": "+1.8 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Bruttomarge",
+     "sub": "32.95 % nach 34.19 %",
+     "wert": "−1.2 Pkt.",
+     "ton": "rot"
+    },
+    {
+     "k": "Gewinn pro Aktie",
+     "sub": "bereinigt 3.10 $, davon 0.34 $ aus Zöllen",
+     "wert": "+1.3 %",
+     "ton": "orange"
+    }
+   ],
+   "erklaerung": "Lowe's bekam rund 250 Mio. $ an US-Zöllen zurück. Ohne diesen Einmaleffekt läge der Gewinn bei rund 2.76 $, unter dem Vorjahr von 3.06 $."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Gute Rendite, hohe Schulden",
+   "name": "Qualität",
+   "wert": 47,
+   "punkte": [
+    "Die Rendite auf das eingesetzte Kapital liegt bei rund 22 %. Das ist gut, sie sinkt aber seit 2023.",
+    "Die Zukäufe kosteten viel Geld. Die Nettoschulden sind rund 3-mal so hoch wie der Betriebsgewinn vor Abschreibungen.",
+    "Beim heutigen Kurs zahlt man das 17.6-fache des erwarteten Jahresgewinns von 12.25 $. Die Dividende bringt 2.3 % im Jahr."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Erholung unter Druck",
+   "name": "Timing",
+   "wert": 39,
+   "punkte": [
+    "Vom Hoch im Februar bei 293.06 $ fiel Lowe's bis Ende September auf 178.45 $. Das Aprilhoch bei 257.10 $ lag schon tiefer. Das ist eine Abwärtsstruktur.",
+    "Danach stieg die Aktie um 34 % auf 239.53 $. Letzte Woche fiel sie unter das Tief vom November 2025 bei 218.80 $.",
+    "Erst über dem Aprilhoch wäre die Abwärtsstruktur gebrochen."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Der Schluss vom Oktober",
+   "text": "Von hier startete Lowe's Anfang November nach oben. Der Kurs liegt 3.1 % darüber.",
+   "marke_label": "OKTOBERSCHLUSS",
+   "marke": "209.07 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Schliesst eine Woche darunter, ist die Erholung gescheitert. Erste Haltestelle ist die Range von Ende August bis Mitte Oktober bei 180.80 $ bis 198.68 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann bleibt die Range bis 239.53 $ intakt. Ein Wochenschluss darüber wäre für mich ein Zeichen, dass die Käufer zurück sind."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Solide Firma, zähe Phase",
+   "absaetze": [
+    "Lowe's verkauft in den gleichen Filialen wieder etwas mehr und hob den Umsatz-Ausblick auf 92.5 Mrd. $. Ein Teil des Gewinns war aber einmalig.",
+    "Solange Hausbesitzer teure Umbauten aufschieben, fehlt für mich der Schub. Ich beobachte die Marke bei 209.07 $."
+   ],
+   "frage": "Kommt der Heimwerker-Boom zurück, wenn die Zinsen sinken? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Lowe's hat seit dem Hoch Anfang Dezember 10 % verloren und liegt 2026 bisher 10.6 % im Minus. Im dritten Quartal stieg der Umsatz um 9.3 %, ein Teil des Gewinns kam aber aus zurückgezahlten Zöllen. Im Chart entscheidet jetzt der Oktoberschluss bei 209.07 $.",
+ "hashtags": [
+  "#lowes",
+  "#aktien",
+  "#börse",
+  "#ampelcheck",
+  "#low"
+ ]
+}
