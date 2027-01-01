@@ -1,0 +1,146 @@
+{
+ "datum": "2027-01-01",
+ "ticker": "KO",
+ "name": "Coca-Cola",
+ "thema": "Ampel-Check",
+ "stand": "31.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "COCA-COLA · AMPEL-CHECK",
+   "titel": "Plus 33 % im Jahr 2026: Wie viel Durst bleibt?",
+   "text": "Coca-Cola hatte 2026 ein Jahr wie eine Wachstumsaktie. Seit dem Hoch im November ist die Aktie 6.3 % tiefer. Heute ein Blick auf Zahlen und Chart.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "93.24 $"
+    },
+    {
+     "label": "IM JAHR 2026",
+     "wert": "+33.4 %",
+     "ton": "gruen"
+    },
+    {
+     "label": "SEIT DEM HOCH",
+     "wert": "−6.3 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Sirup für die ganze Welt",
+   "text": "Coca-Cola verkauft vor allem Konzentrat an Abfüller. Diese stellen die Getränke her und bringen sie in die Läden. Zur Firma gehören neben Coca-Cola auch Marken wie Sprite und Fanta.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Atlanta, USA"
+    },
+    {
+     "label": "Umsatz Q3",
+     "wert": "13.4 Mrd. $"
+    },
+    {
+     "label": "Dividende",
+     "wert": "64 Jahre erhöht"
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Mehr Menge, mehr Marge",
+   "quelle": "Quelle: Coca-Cola, Q3-Zahlen vom 27.10.2026",
+   "zeilen": [
+    {
+     "k": "Umsatz",
+     "sub": "13.4 Mrd. $ im dritten Quartal",
+     "wert": "+7 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Verkaufte Menge",
+     "sub": "weltweit, Nordamerika ±0 %",
+     "wert": "+5 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Operative Marge",
+     "sub": "33.4 % nach 32.0 %",
+     "wert": "+1.4 Pkt.",
+     "ton": "gruen"
+    },
+    {
+     "k": "Gewinn pro Aktie",
+     "sub": "bereinigt 0.91 $, 2 Pkt. aus Währungen",
+     "wert": "+11 %",
+     "ton": "gruen"
+    }
+   ],
+   "erklaerung": "Den Ausblick für den Gewinn pro Aktie 2026 hob Coca-Cola auf mindestens +11 %. Schwach blieb Nordamerika."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Starke Marge, stolzer Preis",
+   "name": "Qualität",
+   "wert": 72,
+   "punkte": [
+    "Von jedem Dollar Umsatz bleiben rund 33 Cent als Betriebsgewinn. Das schaffen nur wenige Konsumfirmen.",
+    "Die Dividende wurde 64 Jahre in Folge erhöht. Beim heutigen Kurs bringt sie 2.3 % im Jahr.",
+    "Teuer ist sie trotzdem: Das KGV (Kurs geteilt durch den Gewinn) lag schon im Oktober über dem eigenen Schnitt."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Aufwärtstrend macht Pause",
+   "name": "Timing",
+   "wert": 53,
+   "punkte": [
+    "Seit dem Tief im September 2025 bei 65.67 $ macht Coca-Cola höhere Hochs und höhere Tiefs. Das ist eine Aufwärtsstruktur.",
+    "Im Mai stieg die Aktie über das Februarhoch bei 81.56 $. Das Schlusshoch kam am 16. November bei 99.48 $.",
+    "Im Dezember pendelte der Kurs zwischen 92.78 $ und 97.05 $, ohne klare Richtung."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Das Tief vom Oktober",
+   "text": "Von hier startete der letzte Anstieg bis auf 99.48 $. Der Kurs liegt 8.9 % darüber.",
+   "marke_label": "OKTOBERTIEF",
+   "marke": "85.65 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Schliesst eine Woche darunter, wäre das erste tiefere Tief seit über einem Jahr. Erste Haltestelle ist das alte Februarhoch bei 81.56 $, danach das Tief vom April bei 74.63 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann bleibt die Aufwärtsstruktur intakt. Ein Schluss über 99.48 $ wäre für mich ein Zeichen, dass der Trend weiterläuft."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Solide, aber nicht billig",
+   "absaetze": [
+    "Coca-Cola hat 2026 mehr verkauft und mehr verdient als erwartet. Nach 33 % Plus ist davon aber schon viel im Kurs.",
+    "Ich beobachte, ob die Menge in Nordamerika wieder wächst und ob die Marke bei 85.65 $ hält. Mit den Zahlen zum vierten Quartal kommt auch der Ausblick für 2027."
+   ],
+   "frage": "Ist Coca-Cola für dich eine Aktie zum Liegenlassen? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Coca-Cola ist 2026 um 33.4 % gestiegen, für eine Getränkefirma ein seltenes Jahr. Im dritten Quartal wuchs der Umsatz um 7 %, der bereinigte Gewinn pro Aktie um 11 %. Seit dem Hoch im November ist die Aktie 6.3 % tiefer, im Chart entscheidet jetzt das Oktobertief bei 85.65 $.",
+ "hashtags": [
+  "#cocacola",
+  "#aktien",
+  "#börse",
+  "#ampelcheck",
+  "#ko"
+ ]
+}
