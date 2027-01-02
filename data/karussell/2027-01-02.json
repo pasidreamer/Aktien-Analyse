@@ -1,0 +1,146 @@
+{
+ "datum": "2027-01-02",
+ "ticker": "HOOD",
+ "name": "Robinhood",
+ "thema": "Wochenrückblick",
+ "stand": "31.12.2026",
+ "slides": [
+  {
+   "typ": "hook",
+   "kicker": "ROBINHOOD · WOCHENRÜCKBLICK",
+   "titel": "Minus 8.7 % in einer Woche: Was ist los bei Robinhood?",
+   "text": "Robinhood schloss das Jahr am Donnerstag bei 69.96 $. In der letzten Woche verlor die Aktie 8.7 %, im ganzen Jahr 2026 sind es 38.1 %.",
+   "kpis": [
+    {
+     "label": "KURS",
+     "wert": "69.96 $"
+    },
+    {
+     "label": "DIESE WOCHE",
+     "wert": "−8.7 %",
+     "ton": "rot"
+    },
+    {
+     "label": "JAHR 2026",
+     "wert": "−38.1 %",
+     "ton": "rot"
+    }
+   ]
+  },
+  {
+   "typ": "firma",
+   "kicker": "WAS DIE FIRMA MACHT",
+   "titel": "Die Trading-App für Privatanleger",
+   "text": "Mit der App von Robinhood handeln Privatanleger Aktien, Optionen und Kryptowährungen. Geld verdient die Firma mit Gebühren von Handelsplätzen, Zinsen auf Kundengelder und dem Abo Robinhood Gold.",
+   "fakten": [
+    {
+     "label": "Sitz",
+     "wert": "Menlo Park, USA"
+    },
+    {
+     "label": "Kunden mit Guthaben",
+     "wert": "28.7 Mio."
+    },
+    {
+     "label": "Gold-Abonnenten",
+     "wert": "5.2 Mio."
+    }
+   ]
+  },
+  {
+   "typ": "zahlen",
+   "kicker": "WAS DIE ZAHLEN ZEIGEN",
+   "titel": "Rekordumsatz, weniger Krypto",
+   "quelle": "Quelle: Robinhood Q3-Bericht vom 27.10.2026",
+   "zeilen": [
+    {
+     "k": "Woche",
+     "sub": "von 76.64 auf 69.96 $",
+     "wert": "−8.7 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Umsatz Q3 2026",
+     "sub": "1.42 Mrd. $, Rekord",
+     "wert": "+12 %",
+     "ton": "gruen"
+    },
+    {
+     "k": "Krypto-Umsatz",
+     "sub": "120 Mio. $",
+     "wert": "−55 %",
+     "ton": "rot"
+    },
+    {
+     "k": "Prognosemärkte",
+     "sub": "173 Mio. $",
+     "wert": "6-fach",
+     "ton": "gruen"
+    }
+   ],
+   "erklaerung": "Prognosemärkte sind Wetten auf Ereignisse wie Sportresultate. Sie bringen schon mehr Umsatz als Krypto."
+  },
+  {
+   "typ": "skala",
+   "kicker": "AMPEL 1: QUALITÄT",
+   "titel": "Wachstum mit Gewinndelle",
+   "name": "Qualität",
+   "wert": 64,
+   "punkte": [
+    "Umsatz im 3. Quartal: 1.42 Mrd. $, plus 12 %. Das Abo Gold wuchs um 34 % auf 5.2 Mio. Kunden.",
+    "Der Gewinn pro Aktie sank um 16 % auf 0.51 $, weil die Kosten um 16 % stiegen.",
+    "Krypto-Umsatz minus 55 %, Zinseinnahmen minus 9 %. Beides hängt an Markt und Leitzins."
+   ]
+  },
+  {
+   "typ": "skala",
+   "kicker": "STRUKTUR IM WOCHENCHART",
+   "titel": "Range nach dem Absturz",
+   "name": "Timing",
+   "wert": 55,
+   "punkte": [
+    "Nach dem Hoch von 126.74 $ im September fiel der Kurs unter die Tiefs von Juli und April. Tief im November: 61.26 $.",
+    "Seit Oktober läuft eine Range zwischen 62.17 und 84.99 $. Der Kurs steht im unteren Drittel.",
+    "Diese Woche prallte die Aktie an der alten Zone von 73.64 bis 77.14 $ aus dem Frühling ab."
+   ]
+  },
+  {
+   "typ": "marke",
+   "kicker": "DIE ENTSCHEIDENDE MARKE",
+   "titel": "Der tiefste Schluss 2026",
+   "text": "Tiefster Schlusskurs 2026, erreicht am 20. November. Heute liegt der Kurs 12.5 % darüber.",
+   "marke_label": "SCHLUSS 20.11.2026",
+   "marke": "62.17 $",
+   "szenarien": [
+    {
+     "art": "bruch",
+     "titel": "Bricht sie",
+     "text": "Dann geht der Abwärtstrend weiter. Haltestellen: 49.88 $ (Hoch März 2025), danach 37.54 bis 41.67 $."
+    },
+    {
+     "art": "halten",
+     "titel": "Hält sie",
+     "text": "Dann bleibt die Range intakt. Ein Wochenschluss über 77.14 $ wäre für mich ein erstes Zeichen für einen Boden."
+    }
+   ]
+  },
+  {
+   "typ": "fazit",
+   "kicker": "MEIN FAZIT",
+   "titel": "Stark, aber launisch",
+   "absaetze": [
+    "Robinhood wächst und verdient viel Geld. Der Gewinn hängt aber stark an der Handelslust der Anleger und am Kryptomarkt.",
+    "Für mich zählt jetzt die Marke bei 62.17 $. Bis zu den nächsten Zahlen beobachte ich."
+   ],
+   "frage": "Robinhood: Chance oder zu viel Krypto? Deine Meinung in die Kommentare."
+  }
+ ],
+ "caption": "Robinhood verlor in der letzten Woche des Jahres 8.7 % und schliesst 2026 mit einem Minus von 38.1 %. Im dritten Quartal stieg der Umsatz um 12 % auf 1.42 Mrd. $, der Gewinn pro Aktie sank aber um 16 %. Im Chart entscheidet jetzt der tiefste Schlusskurs des Jahres bei 62.17 $.",
+ "hashtags": [
+  "#robinhood",
+  "#aktien",
+  "#börse",
+  "#wochenrückblick",
+  "#hood"
+ ]
+}
