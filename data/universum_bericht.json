@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-26",
- "anzahl": 1815,
+ "stand": "2027-01-02",
+ "anzahl": 2007,
  "indizes": [
   {
    "index": "S&P 500",
@@ -45,8 +45,15 @@
   },
   {
    "index": "SMIM",
-   "anzahl": 0,
-   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
+   "anzahl": 28,
+   "beispiele": [
+    "ACLN.SW",
+    "ADEN.SW",
+    "AVOL.SW",
+    "BARN.SW",
+    "BEAN.SW",
+    "CLN.SW"
+   ]
   },
   {
    "index": "DAX",
@@ -74,8 +81,15 @@
   },
   {
    "index": "FTSE 100",
-   "anzahl": 0,
-   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
+   "anzahl": 100,
+   "beispiele": [
+    "III.L",
+    "ABDN.L",
+    "ADM.L",
+    "AAF.L",
+    "AMC.L",
+    "ALW.L"
+   ]
   },
   {
    "index": "FTSE 250",
@@ -115,13 +129,27 @@
   },
   {
    "index": "BEL 20",
-   "anzahl": 0,
-   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
+   "anzahl": 20,
+   "beispiele": [
+    "ABI.BR",
+    "ACKB.BR",
+    "AED.BR",
+    "AGS.BR",
+    "ARGX.BR",
+    "APAM.BR"
+   ]
   },
   {
    "index": "FTSE MIB",
-   "anzahl": 0,
-   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
+   "anzahl": 40,
+   "beispiele": [
+    "A2A.MI",
+    "AMP.MI",
+    "AVIO.MI",
+    "AZM.MI",
+    "BGN.MI",
+    "BMED.MI"
+   ]
   },
   {
    "index": "IBEX 35",
@@ -149,15 +177,8 @@
   },
   {
    "index": "OMX Copenhagen 25",
-   "anzahl": 25,
-   "beispiele": [
-    "MAERSK.CO",
-    "MAERSK.CO",
-    "ALSYDB.CO",
-    "AMBU.CO",
-    "CARL.CO",
-    "COLO.CO"
-   ]
+   "anzahl": 0,
+   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "index": "OMX Helsinki 25",
@@ -207,8 +228,15 @@
   },
   {
    "index": "Straits Times",
-   "anzahl": 0,
-   "fehler": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
+   "anzahl": 30,
+   "beispiele": [
+    "A17U.SI",
+    "C38U.SI",
+    "9CI.SI",
+    "C09.SI",
+    "D05.SI",
+    "D01.SI"
+   ]
   },
   {
    "index": "S&P/ASX 200",
@@ -245,7 +273,7 @@
     "closing level",
     "change in index in points",
     "change in index in %",
-    41
+    42
    ],
    [
     "milestone (closing)[13]",
