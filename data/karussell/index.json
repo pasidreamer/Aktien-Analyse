@@ -1,6 +1,16 @@
 {
  "karussells": [
   {
+   "datum": "2027-01-02",
+   "ticker": "HOOD",
+   "name": "Robinhood",
+   "thema": "Wochenrückblick",
+   "titel": "Minus 8.7 % in einer Woche: Was ist los bei Robinhood?",
+   "bilder": 7,
+   "caption": "Robinhood verlor in der letzten Woche des Jahres 8.7 % und schliesst 2026 mit einem Minus von 38.1 %. Im dritten Quartal stieg der Umsatz um 12 % auf 1.42 Mrd. $, der Gewinn pro Aktie sank aber um 16 %. Im Chart entscheidet jetzt der tiefste Schlusskurs des Jahres bei 62.17 $.\n\nPersönliche Meinung, keine Anlageberatung. Mach deine eigene Recherche.\n\n#robinhood #aktien #börse #wochenrückblick #hood",
+   "eigene_position": false
+  },
+  {
    "datum": "2027-01-01",
    "ticker": "KO",
    "name": "Coca-Cola",
@@ -588,16 +598,6 @@
    "titel": "Weniger Autos, mehr Gewinn: Bricht Ferrari jetzt aus?",
    "bilder": 7,
    "caption": "Ferrari liefert weniger Autos aus und verdient trotzdem 14 % mehr pro Aktie. In Mailand fiel die Aktie nach den Zahlen zeitweise, in New York schloss sie fast 3 % höher. Seit August läuft sie in einer Range zwischen 388 und 420 $ und steht jetzt nahe an der Oberkante. Wisch durch für Zahlen, Struktur und beide Szenarien.\n\nPersönliche Meinung, keine Anlageberatung. Mach deine eigene Recherche.\nOffenlegung: Ich halte diese Aktie.\n\n#ferrari #aktien #börse #quartalszahlen #marktstruktur",
-   "eigene_position": true
-  },
-  {
-   "datum": "2026-11-03",
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "thema": "Quartalszahlen",
-   "titel": "Rekord-Absturz nach den Zahlen: Wo liegt der Boden?",
-   "bilder": 7,
-   "caption": "Alphabet ist nach den Quartalszahlen so stark gefallen wie noch nie, obwohl sich die Cloud verdoppelt hat. Jetzt steht die Aktie genau auf dem Strukturtief vom März, dem Startpunkt des letzten grossen Anstiegs. Bricht es, sind tiefere Preise offen. Hält es, kann sich eine Range bilden, und genau dort entscheidet sich, ob ein Boden entsteht. Wisch durch für Zahlen, Struktur und beide Szenarien.\n\nPersönliche Meinung, keine Anlageberatung. Mach deine eigene Recherche.\nOffenlegung: Ich halte diese Aktie.\n\n#alphabet #google #aktien #börse #marktstruktur",
    "eigene_position": true
   }
  ]
